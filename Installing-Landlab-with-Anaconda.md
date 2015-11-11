@@ -1,4 +1,12 @@
-  <p>
+  [Landlab](http://landlab.github.io) | 
+[[About |About]] |
+[[Examples |Examples]] |
+[[User Guide | User-Guide]] |
+[Developer API](http://landlab.readthedocs.org/en/latest/#developer-documentation) |
+[[Tutorials| Tutorials ]] |
+[[FAQs |FAQs]] 
+
+<p>
     This should work for <a href="https://www.continuum.io/downloads">Anaconda</a> users with Windows 7+, Mac OS 10.6+, or Ubuntu
     Linux (only the latest version has been tested).
   </p>
