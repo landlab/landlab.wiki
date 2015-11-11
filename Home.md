@@ -1,4 +1,4 @@
-<img https://raw.githubusercontent.com/landlab/landlab-logo/master/landlab-header.png>
+<img src="https://raw.githubusercontent.com/landlab/landlab-logo/master/landlab-header.png">
 <img height="175px" src="https://raw.githubusercontent.com/landlab/landlab-logo/master/landlab-logo-pic-color.png">
 
 ###A python toolkit for modeling earth surface processes
