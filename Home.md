@@ -1,5 +1,5 @@
 
-<img src="https://raw.githubusercontent.com/landlab/landlab-logo/master/Landlab-logo-pic-color.png" width="200px"/>
+<img src="https://raw.githubusercontent.com/landlab/landlab-logo/master/landlab-logo-pic-color.png" width="200px"/>
 
 ###A python toolkit for modeling earth surface processes
 
