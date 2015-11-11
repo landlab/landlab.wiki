@@ -1,4 +1,4 @@
-The [Landlab tutorials](https://github.com/landlab/tutorials) repository contains iPython notebooks that are both unexpanded (so you can run them in an iPython notebook viewer) and expanded (so you can read them like a regular text tutorial) along with code examples. The tutorials repo can also be accessed from [nbviewer](http://nbviewer.ipython.org/github/landlab/tutorials). 
+The [Landlab tutorials](https://github.com/landlab/tutorials) repository contains iPython notebooks that are both unexpanded (so you can run them in an iPython notebook viewer) and expanded (so you can read them like a regular text tutorial) along with code examples. Landlab's tutorials repo can also be accessed from [nbviewer](http://nbviewer.ipython.org/github/landlab/tutorials). 
 
 A suggested introduction to Landlab follows roughly this order:
 
