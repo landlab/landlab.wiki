@@ -17,7 +17,5 @@ Name:<br>
 <input type="text" name="name" value="your name"><br>
 E-mail:<br>
 <input type="text" name="mail" value="your email"><br>
-Comment:<br>
-<input type="text" name="comment" value="I'd like to join the Landlab User Group on Slack" size="50"><br><br>
-<input type="submit" value="Send">
+<input type="submit" value="Join Slack User Group">
 </form>
