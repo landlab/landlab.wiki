@@ -18,4 +18,5 @@ Name:<br>
 E-mail:<br>
 <input type="text" name="mail" value="your email"><br>
 <input type="submit" value="Join Slack User Group">
+<button>Join Landlab User Group</button>
 </form>
