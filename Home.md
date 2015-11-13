@@ -12,4 +12,4 @@ Landlab is a Python-based library that allows scientists and students to build n
     
 Landlab provides components to compute flows (such as water, sediment, glacial ice, volcanic material, or landslide debris) across a gridded terrain. With its robust, reusable components, Landlab allows scientists to quickly build landscape model experiments and compute mass balance across scales.
 
-<a href="MAILTO:knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join Landlab User Group">Join Landlab User Group</a>
+<a href="MAILTO:knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join the Landlab User Group">Join Landlab User Group</a>
