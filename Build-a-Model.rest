@@ -129,7 +129,7 @@ In both cases, we advocate a two step process: creating a NumPy array of the dat
 
 .. code-block:: python
 
-    mg = RasterModelGrid(10,10,1.)  # make a grid
+    mg = RasterModelGrid((10, 10), 1.)  # make a grid
     z = np.zeros(100, dtype=float)  # make a flat surface, elev 0
     # or…
     z = mg.node_y*0.01  # a flat surface dipping shallowly south
