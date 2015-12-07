@@ -10,8 +10,8 @@ The [Landlab tutorials](https://github.com/landlab/tutorials) repository contain
 
 A suggested introduction to Landlab follows roughly this order:
 
-* [Introduction to Python and NumPy](https://github.com/landlab/tutorials/tree/master/python_intro)
-* [Introductory fault scarp tutorial](https://github.com/landlab/tutorials/tree/master/fault_scarp_notebook)
+* [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
+* [Introductory fault scarp tutorial](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp-EXPANDED.ipynb)
 * [Introduction to using the Landlab component library](https://github.com/landlab/tutorials/tree/master/component_tutorial)
 
 Notebook tutorials on Landlab's components include:
