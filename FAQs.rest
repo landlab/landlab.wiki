@@ -1,3 +1,8 @@
+What is the difference between a cell and a node?
+-----------------------------------------------------
+
+A cell is a polygon surrounding a node. Nodes on the grid perimeter do not have cells. Cells have area, nodes have coordinates. 
+
 Why is my node data a 1d array? I'm using a raster...
 -----------------------------------------------------
 
