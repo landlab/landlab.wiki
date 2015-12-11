@@ -6,7 +6,6 @@
 [[Tutorials| Tutorials ]] |
 [[FAQs |FAQs]] 
 
-# User Guide
 For an introduction to Landlab, follow this general progression: 
 
 ## Python-Based
