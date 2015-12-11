@@ -10,7 +10,7 @@
 For an introduction to Landlab, follow this general progression: 
 
 ## Python-Based
-If you are new to scientific programming, start with an intro to the nuts and bolts of Landlab:
+If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
 [[Python, NumPy, SciPy, and Cython |Python,-NumPy,-SciPy,-Cython]]
 
 ## The Grid
