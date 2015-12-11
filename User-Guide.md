@@ -17,7 +17,7 @@ An explanation of Landlab's Grid can be found here:
 [[Landlab's Gridding Library|Grid]]
 
 ## How to Model with Landlab
-Build a model with information about components and drivers:
+Build a model and learn how to create components and drivers:
 [[Building a Model |Build a Model]]
 
 ## CellLab-CTS
