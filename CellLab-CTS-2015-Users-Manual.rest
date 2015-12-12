@@ -1,8 +1,5 @@
 .. _celllab:
 
-CellLab-CTS 2015 Users Manual
-=============================
-
 Created: August 2015, Greg Tucker
 
 Last updated: September 2015
