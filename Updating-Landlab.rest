@@ -1,0 +1,77 @@
+As Landlab is still relatively early in its development cycle, the code will update 
+fairly often and new release versions will become available.
+To take advantage of new features and new library additions, we recommend you
+**update Landlab** fairly frequently.
+
+.. note::
+
+    Whenever you update Landlab, we **strongly** recommend you also update your
+    Python package! For Anaconda, use the conda package manager from a
+    command prompt:
+
+    > conda update --all #(two dashes)
+
+    (From Canopy, use the GUI to update all the available new packages listed.)
+
+If you installed Landlab through the instructions on `this page <https://github.com/landlab/landlab/wiki/Installing-Landlab-with-Anaconda>`_, this is trivial.
+Simply use pip again to update, like so::
+
+    > pip install landlab --upgrade
+
+
+However, if you have ever used another method to install Landlab on your machine,
+this might not be adequate (i.e., pip will give you error messages).
+The first thing to do in such a case is to try a full uninstall and reinstall::
+
+    > pip uninstall landlab
+    > pip install landlab
+
+
+Still having problems? This probably means that some time early in our 
+development cycle you installed Landlab with one of our old procedures. The clue
+will be that you still have a (very out of date!) copy of the Landlab code
+base somewhere on your machine. Another possibility is that you've previously
+tried a `developer install <http://landlab.readthedocs.org/en/latest/dev_guide_install.html>`_.
+This procedure will also work in this case.
+
+Try this:
+
+In a terminal, navigate to the top level directory of
+that old code, the one that contains the file *setup.py*.
+This is likely to be *your_home_dir*/landlab, if you installed with git
+and left all the defaults as is.
+Then::
+
+    > pip uninstall landlab #just to be on the safe side, may get errors again
+    > python setup.py develop -u
+
+This should remove the install, **if** you installed as a developer.
+
+Still getting error messages? This means we're going to have to excise the
+old Landlab install "by hand". You're looking to remove any reference to
+Landlab that lives inside *your_python_install*/lib/python2.7/site-packages.
+**Do this only after you've exhausted other possibilities, above**, as
+packages like pip will get annoyed with you if you start manually deleting
+their files if they installed them in the first place. To minimize the risk,
+onc again make sure you have just run::
+
+    > pip uninstall landlab
+
+Then find your Python directory with::
+
+    > which python
+
+Find that folder, ignoring everything after and including the subfolder 
+*bin*. Instead, go to *your_install*/lib/python2.7/site-packages. In here,
+you should find one (or more) folders referring to Landlab, e.g.,
+*landlab* or *landlab.egg-link*, or some other reference to 
+*landlab.egg*. Delete these. Leave everything else as it is!
+
+Now try another pip install::
+
+    > pip install landlab
+
+This should now take. *Still* having problems? This is probably multiple
+versions of Python on your machine interfering with each other. Solve
+that problem first, then return to trying to install Landlab.
+See `here <https://github.com/landlab/landlab/wiki/Correcting-Python-Version>`_ for some help. 
