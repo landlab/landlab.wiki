@@ -1,7 +1,7 @@
 What is the difference between a cell and a node?
 -----------------------------------------------------
 
-A cell is a polygon surrounding a node. Nodes on the grid perimeter do not have cells. Cells have area, nodes have coordinates. 
+A cell is a polygon surrounding a node. Nodes on the grid perimeter do not have cells. Cells have area, nodes have coordinates.
 
 Why is my node data a 1d array? I'm using a raster...
 -----------------------------------------------------
@@ -60,7 +60,7 @@ See also:
 Can I import Landlab output into ParaView or VisIt?
 ---------------------------------------------------
 
-See `How do I get netCDF output? <https://github.com/landlab/landlab/wiki/FAQ#how-do-i-get-netcdf-output>`_ below.
+See `How do I get netCDF output? <https://github.com/landlab/landlab/wiki/FAQs#how-do-i-get-netcdf-output>`_ below.
 
 How do I get netCDF output?
 ---------------------------
@@ -81,10 +81,10 @@ How do I assign values from nodes to links?
 
 Suppose you have a set of values, such as water depths, that are defined at nodes. How do
 you figure out what the corresponding values would be at the links, so you can multiply
-these by some other quantity (such as water-surface slope) that is defined on links? Here 
+these by some other quantity (such as water-surface slope) that is defined on links? Here
 are some options:
 
-(1) To assign the *average* 
+(1) To assign the *average*
 (2) To assign the upstream value
 (3) to assign the downstream value
 (4) ...
@@ -106,13 +106,13 @@ The way to do this is:
     elif isinstance(mg, VoronoiDelaunayGrid):
         print('Doing it the other way')
     else:
-        raise TypeError('Landlab did not recognise your grid type!')
+        raise TypeError('Landlab did not recognize your grid type!')
 
 
 How do I modify boundary conditions for part of the grid where I know the coordinates?
 --------------------------------------------------------------------------------------
 
-See https://github.com/landlab/drivers/blob/master/notebooks/boundary_conds/set_BCs_from_xy.ipynb.
+See http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/boundary_conds/set_BCs_from_xy-EXPANDED.ipynb.
 
 
 Why are there no other FAQs besides these few?
