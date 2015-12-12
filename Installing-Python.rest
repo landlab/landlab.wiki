@@ -1,4 +1,4 @@
-If you have used a decent amount of scientific software on  your machine before, it is 
+    If you have used a decent amount of scientific software on  your machine before, it is 
     likely that some of this software will have already installed some "pieces" of Python
     onto your system. Nevertheless, we *strongly* recommend that if you haven't before, 
     you download a whole Python distribution, as this will ensure that all of the Python 
