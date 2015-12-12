@@ -7,7 +7,7 @@
     on machines. Common symptoms are running the python setup commands at the end of this
     file, but then not being able to load landlab.
     If you suspect this might be happening to you after you've installed one
-    of the distributions described below, click `here <dan installs on linux>`_.
+    of the distributions described below, click `here <A-Rough-Guide-to-Python-on-Linux>`_.
 
 On all platforms (Linux, Windows 7 or greater, and MacOS X), we recommend a
 preassembled scientific python distribution. In all cases, we recommend `Continuum IO's 
@@ -24,7 +24,7 @@ which you can work, making coding, running code, and debugging relatively easy.
 
 On Linux systems, you can also install Python and the Landlab dependencies
 from your package manager. If you're running Linux but aren't that familiar
-with handling Python packages in it, `this <dan_installs_on_linux>`_
+with handling Python packages in it, `this <A-Rough-Guide-to-Python-on-Linux>`_
 might help.
 
 (Landlab uses `setuptools <https://pypi.python.org/pypi/setuptools>`_ for
