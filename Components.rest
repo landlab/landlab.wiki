@@ -9,9 +9,7 @@ Landlab offers an ever-growing library of components that aim to describe indivi
 
 Landlab components exist as classes, and can be imported from *landlab.components*.
 
-.. note::
-
-    We emphasize that at the moment most Landlab components are under active development, and it is possible that changes may occur to e.g. input argument format with little or no warning. Please let the Landlab development team know if you’re making heavy use of a component, so we can avoid unnecessarily breaking your code in future Landlab releases! Components are presented as-is, and in this essentially beta release we don't make any guarantees about the stability or otherwise of the implementations.
+    We emphasize that at the moment most Landlab components are under active development, and it is possible that    changes may occur to e.g. input argument format with little or no warning. Please let the Landlab development team know if you’re making heavy use of a component, so we can avoid unnecessarily breaking your code in future Landlab releases! Components are presented as-is, and in this essentially beta release we don't make any guarantees about the stability or otherwise of the implementations.
 
 
 Available Landlab components
