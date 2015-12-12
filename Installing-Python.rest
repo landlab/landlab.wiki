@@ -9,7 +9,7 @@
     on machines. Common symptoms are running the python setup commands at the end of this
     file, but then not being able to load landlab.
     If you suspect this might be happening to you after you've installed one
-    of the distributions described below, click `here <correcting_python_version>`.
+    of the distributions described below, click `here <correcting_python_version>`_.
 
 On all platforms (Linux, Windows 7 or greater, and MacOS X), we recommend a
 preassembled scientific python distribution. In all cases, we recommend `Continuum IO's 
