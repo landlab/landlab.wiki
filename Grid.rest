@@ -336,12 +336,6 @@ four-row by five-column grid created by RasterModelGrid. The edges of the grid
 are composed of nodes and links. Only the inner six nodes have cells around
 them; the remaining 14 nodes form the perimeter of the grid.
 
-Python is `my favourite programming language`__.
-
-.. _Python: http://www.python.org/
-
-__ Python_
-
 .. _raster4x5:
 
 .. figure:: images/example_raster_grid.png
@@ -359,11 +353,11 @@ perimeter of the grid are automatically tagged as boundary nodes. Nodes on the
 inside are *core* by default, but it is possible to tag some of them as
 *boundary* instead (this would be useful, for example, if you wanted to
 represent an irregular region, such as a watershed, inside a regular grid). In the example
-shown in `Figure 2 <raster4x5>`__, all the interior nodes are *core*, and all
+shown in `Figure 2 <https://github.com/landlab/landlab/wiki/Grid#id17>`_, all the interior nodes are *core*, and all
 perimeter nodes are *open boundary*.
 
 Boundary nodes are flagged as either *open* or *closed*, and links are tagged as
-either *active* or *inactive* (`Figure 3 <raster4x5openclosed>`_).
+either *active* or *inactive* (Figure 3).
 
 .. _raster4x5openclosed:
 
