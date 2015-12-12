@@ -24,8 +24,8 @@ a **parameter file**. This file supplies the components with the additional
 parameter and setup information they need. Landlab parameter files are text
 files ``.txt``, have fixed format, and for convenience (so you only have to
 specify the minimum of path information in the file name) should be placed in
-the same folder as the driver file. Find out more about parameter files [[here |
-Components#input]]. However, if you’re not using components, there’s little need
+the same folder as the driver file. Find out more about parameter files [[ here |
+Components#input ]]. However, if you’re not using components, there’s little need
 to create a parameter file; you can just directly other parameters to the grid
 in the driver.
 
@@ -167,7 +167,7 @@ An example might be:
 3. Load/create data in fields
 +++++++++++++++++++++++++++++
 
-([[See this section | Grid#fields ]] if you don’t know what a Landlab field is)
+([[See this section | Grid##adding-data-to-a-landlab-grid-element-using-fields ]] if you don’t know what a Landlab field is)
 
 Now we need some data to work with. Here we’ll assume that you’re going to be
 working with a DEM-style elevation map across the nodes of the grid, but similar
