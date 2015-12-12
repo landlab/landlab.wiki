@@ -131,7 +131,7 @@ component.var_mapping		  a dict with var_name keys, giving ‘node’, ‘link�
 component.var_definitions	  a dict with var_name keys, giving short descriptions
 ============================  ======================================================
 
-See `the tutorials <http://nbviewer.ipython.org/github/landlab/drivers/blob/master/notebooks/component_tutorial.ipynb>`_ for examples of use cases with one, two and more coupled components.
+See `the tutorials <https://github.com/landlab/landlab/wiki/Tutorials>`_ for examples of use cases with one, two and more coupled components.
 
 
 .. _standard_names:
@@ -143,13 +143,13 @@ Landlab Standard Naming Conventions
 
     We are currently in the process of improving the Landlab-wide standardization of our naming conventions. Currently in use standard field names may change suddenly in the near future! Note we will however be making efforts to maintain backward compatibility with names currently in use.
 
-The Landlab component library attempts to make use of a relatively standardized set of names across the various components, in order to maximize ease of component coupling. If you’re familiar with the concept of the `CSDMS standard naming conventions <http://csdms.colorado.edu/wiki/CSDMS_Standard_Names>`_, note that we have tried to strike a balance between the rigor and uniqueness of those names and a more user-friendly, succinct approach. Nonetheless, you may recognise the basic style of the names:
+The Landlab component library attempts to make use of a relatively standardized set of names across the various components, in order to maximize ease of component coupling. If you’re familiar with the concept of the `CSDMS standard naming conventions <http://csdms.colorado.edu/wiki/CSDMS_Standard_Names>`_, note that we have tried to strike a balance between the rigor and uniqueness of those names and a more user-friendly, succinct approach. Nonetheless, you may recognize the basic style of the names:
 
 	**thing_described__what_is_described**
 
 e.g., *topographic__elevation*, *water_surface__gradient*, *water__volume_flux*
 
- You can see a list of the names currently in use here: :ref:`Landlab Standard Names <standard_name_list>`
+ You can see a list of the names currently in use here: `Landlab Standard Names <http://landlab.readthedocs.org/en/latest/standard_names.html>`_
 
 
 Dealing with nonstandard names
