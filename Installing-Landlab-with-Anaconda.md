@@ -12,7 +12,7 @@
   </p>
 
   <p>
-    Once you have <a href="http://landlab.readthedocs.org/en/latest/install.html#installing-python">a full Python distribution on your machine</a>, it is vital to
+    Once you have <a href="https://github.com/landlab/landlab/wiki/Installing-Python">a full Python distribution on your machine</a>, it is vital to
     check that it has been successfully set as the default copy of Python on
     your system. Open a command prompt (Terminal on a Mac, or Command Prompt
     on a PC) and type the lines below (note the <code>></code> indicates that you are on a
