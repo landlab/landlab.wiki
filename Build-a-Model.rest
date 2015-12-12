@@ -95,10 +95,7 @@ suspect you’ll need from outside Landlab:
 
 Also useful can be:
 
-* the Python module *time*, to time various parts of your code elements from
-* *SciPy*, the scientific computing library. Lots of useful methods (e.g.,
-* matrix solutions, curve fitting) can be found in here, to avoid reinventing
-* the wheel.
+* the Python module *time*, to time various parts of your code elements from *SciPy*, the scientific computing library. Lots of useful methods (e.g., matrix solutions, curve fitting) can be found in here, to avoid reinventing the wheel.
 
 From inside Landlab, you’ll also need:
 
@@ -130,21 +127,7 @@ instantiate will be the grid.
 Check the docstrings for each class (grid, component) you want to instantiate
 for a detailed description of what you need to supply as arguments.
 
-* For a RasterModelGrid, this will be ``((i, j), [node_spacing])``. Here, ``(i,
-* j)`` is a tuple where *i* is the number of rows and *j* the number of columns,
-* and ``node_spacing`` is an optional second tuple or float - using a tuple to
-* specify ``(dy, dx)`` if you want them to be different (see below). Spacing
-* will default to (1., 1.). [Landlab also recognises an older style of
-* RasterModelGrid signature, which looks like ``(number_of_node_rows,
-* number_of_node_columns, node_spacing(optional))``, and is clever enough to
-* work out this is what you're doing if your arguments are of this form.]
-
-* For a VoronoiDelaunayGrid, the signature will be ``(array_of_node_x_coords,
-* array_of_node_y_coords)``.
-
-* For a generic component, it will typically be ``(ModelGrid,
-* ‘path_to_parameter_file.txt’)``, though there may be some variation, and
-* optional inputs may also be available.
+For a RasterModelGrid, this will be ``((i, j), [node_spacing])``. Here, ``(i, j)`` is a tuple where *i* is the number of rows and *j* the number of columns, and ``node_spacing`` is an optional second tuple or float - using a tuple to specify ``(dy, dx)`` if you want them to be different (see below). Spacing will default to (1., 1.). [Landlab also recognises an older style of RasterModelGrid signature, which looks like ``(number_of_node_rows, number_of_node_columns, node_spacing(optional))``, and is clever enough to work out this is what you're doing if your arguments are of this form.] For a VoronoiDelaunayGrid, the signature will be ``(array_of_node_x_coords, array_of_node_y_coords)``. For a generic component, it will typically be ``(ModelGrid, ‘path_to_parameter_file.txt’)``, though there may be some variation, and optional inputs may also be available.
 
 Give each object you instantiate a variable name. We like ``mg`` for ModelGrid
 objects, and some appropriate abbreviation for a component.
@@ -362,7 +345,7 @@ Plot the data
 ^^^^^^^^^^^^^
 
 Landlab has a fairly comprehensive suite of built in plotting functions; read
-more about them [[ here | Grid#plotting]].
+more about them [[ here | Grid#plotting-and-visualization]].
 
 You also of course have the option of using the `matplotlib plotting library
 <http://matplotlib.org>`_ of Python for things like cross-sections.
