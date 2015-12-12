@@ -226,9 +226,9 @@ The following gives an overview of the commands you can use to interact with the
 Field initialization
 ^^^^^^^^^^^^^^^^^^^^
 
-* grid.add_empty(group, name, units=’-’)
-* grid.add_ones(group, name, units=’-’)
-* grid.add_zeros(group, name, units=’-’)
+* ``grid.add_empty(group, name, units=’-’)``
+* ``grid.add_ones(group, name, units=’-’)``
+* ``grid.add_zeros(group, name, units=’-’)``
 
 “group” is one of ‘node’, ‘link’, ‘cell’, ‘face’, ‘corner’, ‘junction’, ‘patch’
 
@@ -240,7 +240,7 @@ Field initialization
 Field creation from existing data
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* grid.add_field(group, name, value_array, units=’-’, copy=False, noclobber=False)
+* ``grid.add_field(group, name, value_array, units=’-’, copy=False, noclobber=False)``
 
 Arguments as above, plus:
 
@@ -254,13 +254,13 @@ Arguments as above, plus:
 Field access
 ^^^^^^^^^^^^
 
-* grid.at_node or grid[‘node’]
-* grid.at_cell or grid[‘cell’]
-* grid.at_link or grid[‘link’]
-* grid.at_face or grid[‘face’]
-* grid.at_corner or grid[‘corner’]
-* grid.at_junction or grid[‘junction’]
-* grid.at_patch or grid[‘patch’]
+* ``grid.at_node`` or ``grid[‘node’]``
+* ``grid.at_cell`` or ``grid[‘cell’]``
+* ``grid.at_link`` or ``grid[‘link’]``
+* ``grid.at_face`` or ``grid[‘face’]``
+* ``grid.at_corner`` or ``grid[‘corner’]``
+* ``grid.at_junction`` or ``grid[‘junction’]``
+* ``grid.at_patch`` or ``grid[‘patch’]``
 
 Each of these is then followed by the field name as a string in square brackets, e.g.,
 
@@ -268,7 +268,7 @@ Each of these is then followed by the field name as a string in square brackets,
 >>> grid[‘node’][‘my_field_name’]
 
 You can also use these commands to create fields from existing arrays,
-as long as you don’t want to take advantage of the added control “add_field()” gives you.
+as long as you don’t want to take advantage of the added control ``add_field()`` gives you.
 
 
 Representing Gradients in a Landlab Grid
@@ -397,11 +397,11 @@ Boundary condition details and methods
 A call to mg.node_status returns the codes representing the boundary condition
 of each node in the grid. There are 5 possible types:
 
-* CORE (Type 0)
-* OPEN FIXED VALUE (Type 1)
-* OPEN FIXED GRADIENT (Type 2)
-* OPEN LOOPED (Type 3)
-* CLOSED (Type 4)
+* CORE_NODE (Type 0)
+* FIXED_VALUE_BOUNDARY (Type 1)
+* FIXED_GRADIENT_BOUNDARY (Type 2)
+* TRACKS_CELL_BOUNDARY (Type 3, used for looped boundaries)
+* CLOSED_BOUNDARY (Type 4)
 
 A number of different methods are available to you to interact with (i.e., set and
 update) boundary conditions at nodes. Landlab is smart enough to automatically
@@ -412,10 +412,10 @@ the boundary conditions.
 If you are working with a simple Landlab raster where all interior nodes are core and
 all perimeter nodes are boundaries, you will find useful the set of commands:
 
-* mg.set_closed_boundaries_at_grid_edges(bottom, left, top, right)
-* mg.set_fixed_value_boundaries_at_grid_edges(bottom, left, top, right)
-* mg.set_fixed_gradient_boundaries(bottom, left, top, right, gradient_in=nan, gradient_of=’topographic__elevation’)
-* mg.set_looped_boundaries(top_bottom_are_looped, left_right_are_looped)
+* ``mg.set_closed_boundaries_at_grid_edges(bottom, left, top, right)``
+* ``mg.set_fixed_value_boundaries_at_grid_edges(bottom, left, top, right)``
+* ``mg.set_fixed_link_boundaries_at_grid_edges(bottom, left, top, right, link_value=None)``
+* ``mg.set_looped_boundaries(top_bottom_are_looped, left_right_are_looped)``
 
 Where bottom, left, top, right are all booleans. See the relevant docstring for each
 method for more detailed information.
@@ -423,7 +423,7 @@ method for more detailed information.
 If you are working with an imported irregularly shaped raster grid, you can close nodes
 which have some fixed NODATA value in the raster using:
 
-* mg.set_nodata_nodes_to_closed(node_data, nodata_value)
+* ``mg.set_nodata_nodes_to_closed(node_data, nodata_value)``
 
 Note that all of these commands will treat the status of node links as slave to the
 status of the nodes, as indicated in Figure 3.
@@ -431,11 +431,27 @@ Links will be set to active or inactive according to what you set the node bound
 conditions as, when you call each method.
 
 If you are working on an irregular grid, or want to do something more complicated
-with your raster boundary conditions, you will need to modify the grid.node_status
-array by hand, using indexes to node IDs. When you’re done, be sure to call
-`landlab.grid.base.ModelGrid.update_links_nodes_cells_to_new_BCs <http://landlab.readthedocs.org/en/latest/manual_index_alt_format.html#landlab.grid.base.ModelGrid.update_links_nodes_cells_to_new_BCs>`_
-to ensure internal consistency between
-the boundary conditions of the various grid elements.
+with your raster boundary conditions, you will need to modify the
+``grid.status_at_node`` array by hand, using indexes to node IDs. Simply import the
+boundary types from landlab then set the node statuses. The links will be updated
+alongside these changes automatically:
+
+>>> from landlab import CLOSED_BOUNDARY
+>>> mg = RasterModelGrid((5,5))
+>>> mg.set_closed_boundaries_at_grid_edges(False, True, False, True)
+>>> mg.number_of_active_links
+18
+>>> mg.status_at_node[[6, 8]] = CLOSED_BOUNDARY
+>>> mg.status_at_node.reshape((5,5))
+array([[1, 1, 1, 1, 1],
+       [4, 4, 0, 4, 4],
+       [4, 0, 0, 0, 4],
+       [4, 0, 0, 0, 4],
+       [1, 1, 1, 1, 1]], dtype=int8)
+>>> mg.number_of_active_links  # links were inactivated automatically when we closed nodes
+12
+
+
 
 Note that while setting Landlab boundary conditions on the grid is straightforward, it
 is up to the individual developer of each Landlab component to ensure it is compatible
