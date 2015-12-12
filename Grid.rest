@@ -63,7 +63,7 @@ Basic Grid Elements
     (Note that not all links and atches are shown, and only one representative cell is
     shaded.)
 
-`*Figure 1* <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_ illustrates
+`Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_ illustrates
 how **ModelGrid** represents a simulation grid. The
 grid contains a set of *(x,y)* points called *nodes*. In a typical
 finite-difference or finite-volume model, nodes are the locations at which one tracks
@@ -77,20 +77,20 @@ runs from one node (known as its *from-node* or *tail-node*) to another
 (its *to-node* or *head-node*).
 
 Every node in the grid interior is associated with a polygon known as a *cell* (illustrated,
-for example, by the shaded square region in `*Figure 1a* <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Each cell is
+for example, by the shaded square region in `Figure 1a <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Each cell is
 bounded by a set of line segments known as *faces*, which it shares with its neighboring
 cells.
 
 In the simple case of a regular (raster) grid, the cells are square, the nodes
-are the center points of the cells (`*Figure 1* <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_), and the links and faces have
+are the center points of the cells (`Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_), and the links and faces have
 identical length (equal to the node spacing). In a Voronoi-Delaunay grid, the
 cells are Voronoi polygons (also known as Theissen polygons)
-(`*Figure 1* <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). In this case, each cell represents the surface area that
+(`Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). In this case, each cell represents the surface area that
 is closer to its own node than to any other node in the grid. The faces then
 represent locations that are equidistant between two neighboring nodes. Other grid
 configurations are possible as well. The spring 2015 version of Landlab includes
 support for hexagonal and radial grids, which are specialized versions of the
-Voronoi-Delaunay grid shown in `*Figure 1* <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_`. Note that the node-link-cell-face
+Voronoi-Delaunay grid shown in `Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_`. Note that the node-link-cell-face
 topology is general enough to represent other types of grid; for example, one could use
 **ModelGrid's** data structures to implement a quad-tree grid,
 or a Delaunay-Voronoi grid in which cells are triangular elements with
@@ -291,10 +291,10 @@ flow is possible (see boundary conditions below).
 Other Grid Elements
 -------------------
 
-The cell vertices are called *corners* (`*Figure 1,* solid squares <grid>`).
+The cell vertices are called *corners* (`Figure 1, solid squares <grid>`).
 Each face is therefore a line segment connecting two corners. The intersection
 of a face and a link (or directed edge) is known as a *junction*
-(`*Figure 1,* open diamonds <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Often, it is useful to calculate scalar
+(`Figure 1, open diamonds <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Often, it is useful to calculate scalar
 values (say, ice thickness in a glacier) at nodes, and vector values (say, ice
 velocity) at junctions. This approach is sometimes referred to as a
 staggered-grid scheme. It lends itself naturally to finite-volume methods, in
@@ -303,7 +303,7 @@ maintains conservation of mass within cells.  (In the spring 2015 version of Lan
 there are no supporting functions for the use of junctions, but support is imminent.)
 
 Notice that the links also enclose a set of polygons that are offset from the
-cells. These secondary polygons are known as *patches* (`*Figure 1,*
+cells. These secondary polygons are known as *patches* (`Figure 1,
 dotted <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). This means that any grid comprises two complementary tesselations: one
 made of cells, and one made of patches. If one of these is a Voronoi
 tessellation, the other is a Delaunay triangulation. For this reason, Delaunay
@@ -311,9 +311,9 @@ triangulations and Voronoi diagrams are said to be dual to one another: for any
 given Delaunay triangulation, there is a unique corresponding Voronoi diagram.
 With **ModelGrid,** one can
 create a mesh with Voronoi polygons as cells and Delaunay triangles as patches
-(`*Figure 1b* <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Alternatively, with a raster grid, one simply has
+(`Figure 1b <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Alternatively, with a raster grid, one simply has
 two sets of square elements that are offset by half the grid spacing
-(`*Figure 1a* <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Whatever the form of the tessellation, **ModelGrid** keeps
+(`Figure 1a <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Whatever the form of the tessellation, **ModelGrid** keeps
 track of the geometry and topology of the grid. patches can be useful for processes
 like calculating the mean gradient at a node, incorporating influence from its
 neighbors.
@@ -331,7 +331,7 @@ portions of the grid perimeter, so that they effectively act as walls.
 
 Let's look first at how ModelGrid treats its own geometrical boundaries. The
 outermost elements of a grid are nodes and links (as opposed to corners and
-faces). For example, `*Figure 2* <raster4x5>`_ shows a sketch of a regular
+faces). For example, `Figure 2 <raster4x5>`_ shows a sketch of a regular
 four-row by five-column grid created by RasterModelGrid. The edges of the grid
 are composed of nodes and links. Only the inner six nodes have cells around
 them; the remaining 14 nodes form the perimeter of the grid.
@@ -353,11 +353,11 @@ perimeter of the grid are automatically tagged as boundary nodes. Nodes on the
 inside are *core* by default, but it is possible to tag some of them as
 *boundary* instead (this would be useful, for example, if you wanted to
 represent an irregular region, such as a watershed, inside a regular grid). In the example
-shown in `*Figure 2* <raster4x5>`_, all the interior nodes are *core*, and all
+shown in `Figure 2 <raster4x5>`_, all the interior nodes are *core*, and all
 perimeter nodes are *open boundary*.
 
 Boundary nodes are flagged as either *open* or *closed*, and links are tagged as
-either *active* or *inactive* (`*Figure 3* <raster4x5openclosed>`).
+either *active* or *inactive* (`Figure 3 <raster4x5openclosed>`_).
 
 .. _raster4x5openclosed:
 
@@ -377,7 +377,7 @@ by some boundary condition rule, updated at the end of each timestep.
 
 An *active link*
 is one that joins either two core nodes, or one *core* and one
-*open boundary* node (:ref:`Figure 3 <raster4x5openclosed>`). You can use this
+*open boundary* node (`Figure 3 <raster4x5openclosed>`_). You can use this
 distinction in models to implement closed boundaries by performing flow
 calculations only on active links, as seen in `this tutorial
 <http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp-EXPANDED.ipynb>`_.
@@ -420,7 +420,7 @@ which have some fixed NODATA value in the raster using:
 * mg.set_nodata_nodes_to_closed(node_data, nodata_value)
 
 Note that all of these commands will treat the status of node links as slave to the
-status of the nodes, as indicated in `*Figure 3* <raster4x5openclosed>`.
+status of the nodes, as indicated in `Figure 3 <raster4x5openclosed>`_.
 Links will be set to active or inactive according to what you set the node boundary
 conditions as, when you call each method.
 
