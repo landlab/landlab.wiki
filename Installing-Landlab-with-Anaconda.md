@@ -41,7 +41,7 @@
   </p>
   <p>
     If you don’t see reference to your newly installed
-    distribution (i.e., <code>/anaconda</code>), <a href="http://landlab.readthedocs.org/en/latest/correcting_python_version.html#correcting-python-version">click here</a> to resolve the problem.
+    distribution (i.e., <code>/anaconda</code>), <a href="https://github.com/landlab/landlab/wiki/Correcting-Python-Version">click here</a> to resolve the problem.
   </p>
 
   <p>
@@ -59,7 +59,7 @@
     Alternatively you can open a standard terminal window, such as an
     xterm (X11.app) or terminal window (Terminal.app) on a Mac, or a command
     prompt on a Windows machine. If you do use a standard terminal and run into
-    problems, make sure you have <a href="http://landlab.readthedocs.org/en/latest/correcting_python_version.html#correcting-python-version">resolved your path issues.</a>
+    problems, make sure you have <a href="https://github.com/landlab/landlab/wiki/Correcting-Python-Version">resolved your path issues.</a>
   </p>
 
   <p>
