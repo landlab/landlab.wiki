@@ -90,7 +90,7 @@ is closer to its own node than to any other node in the grid. The faces then
 represent locations that are equidistant between two neighboring nodes. Other grid
 configurations are possible as well. The spring 2015 version of Landlab includes
 support for hexagonal and radial grids, which are specialized versions of the
-Voronoi-Delaunay grid shown in `Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_`. Note that the node-link-cell-face
+Voronoi-Delaunay grid shown in `Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_. Note that the node-link-cell-face
 topology is general enough to represent other types of grid; for example, one could use
 **ModelGrid's** data structures to implement a quad-tree grid,
 or a Delaunay-Voronoi grid in which cells are triangular elements with
