@@ -1,9 +1,5 @@
 .. _correcting_python_version:
 
-==================================
-Dealing with Python on your system
-==================================
-
 Known issues, and their symptoms
 ================================
 
