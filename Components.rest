@@ -18,7 +18,7 @@ Available Landlab components
 The current library includes the following components in essentially full working order:
 
 * linear diffusion: `landlab.components.diffusion.diffusion.LinearDiffuser <http://landlab.readthedocs.org/en/latest/landlab.components.diffusion.html#landlab.components.diffusion.diffusion.LinearDiffuser>`_
-* nonlinear hillslope diffusion: `landlab.components.nonlinear_diffusion.Perron_nl_diffuse.PerronNLDiffuse <http://landlab.readthedocs.org/en/latest/users_guide.html#landlab.components.nonlinear_diffusion.Perron_nl_diffuse.PerronNLDiffuse>_`
+* nonlinear hillslope diffusion: `landlab.components.nonlinear_diffusion.Perron_nl_diffuse.PerronNLDiffuse <http://landlab.readthedocs.org/en/latest/users_guide.html#landlab.components.nonlinear_diffusion.Perron_nl_diffuse.PerronNLDiffuse>`_
 * a fire generator: `landlab.components.fire_generator.generate_fire.FireGenerator <http://landlab.readthedocs.org/en/latest/landlab.components.fire_generator.html#landlab.components.fire_generator.FireGenerator>`_
 * a simple lithospheric flexure model: `landlab.components.flexure.flexure.FlexureComponent <http://landlab.readthedocs.org/en/latest/users_guide.html#landlab.components.flexure.flexure.FlexureComponent>`_
 * a more complex flexural model, incorporating A. Wickert’s gFlex code: `landlab.components.gflex.flexure.gFlex <http://landlab.readthedocs.org/en/latest/landlab.components.gflex.html#module-landlab.components.gflex>`_
