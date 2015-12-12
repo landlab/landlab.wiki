@@ -17,7 +17,7 @@ at a given time.
 
 Other causes of this problem may occur if you have ever messed about with your `.profile`,
 `.bash_profile`, or `.bashrc` files (Mac/Linux) or your Environment Variables (PC).
-In such situations, you're likely to need `The Hard Way <the_hard_way>`_.
+In such situations, you're likely to need `The Hard Way <https://github.com/landlab/landlab/wiki/Correcting-Python-Version#the-hard-way>`_.
 
 These kind of issues will also almost always happen if you're not running bash
 (the most commonly used UNIX shell). Find out which you're running with
@@ -70,8 +70,8 @@ If you are trying to install Canopy, you're in luck; you can also do this after 
 Go to `Preferences`. Under `General`, you will see text telling you Canopy is not the
 default environment, with a button to push saying `Set as default`. Press it.
 
-Unfortunately, in Anaconda, you have to set this up more yourself. See :ref:`The Hard Way
-<the_hard_way>`.
+Unfortunately, in Anaconda, you have to set this up more yourself. See `The Hard Way
+<https://github.com/landlab/landlab/wiki/Correcting-Python-Version#the-hard-way>`_.
 
 .. _the_hard_way:
 
