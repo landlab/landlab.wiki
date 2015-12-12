@@ -344,7 +344,7 @@ __ Python_
 
 .. _raster4x5:
 
-__raster4x5_
+__ raster4x5_
 
 .. figure:: images/example_raster_grid.png
     :figwidth: 80%
