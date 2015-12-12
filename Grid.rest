@@ -377,7 +377,7 @@ by some boundary condition rule, updated at the end of each timestep.
 
 An *active link*
 is one that joins either two core nodes, or one *core* and one
-*open boundary* node (`Figure 3 <raster4x5openclosed>`_). You can use this
+*open boundary* node (Figure 3). You can use this
 distinction in models to implement closed boundaries by performing flow
 calculations only on active links, as seen in `this tutorial
 <http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp-EXPANDED.ipynb>`_.
@@ -420,7 +420,7 @@ which have some fixed NODATA value in the raster using:
 * mg.set_nodata_nodes_to_closed(node_data, nodata_value)
 
 Note that all of these commands will treat the status of node links as slave to the
-status of the nodes, as indicated in `Figure 3 <raster4x5openclosed>`_.
+status of the nodes, as indicated in Figure 3.
 Links will be set to active or inactive according to what you set the node boundary
 conditions as, when you call each method.
 
