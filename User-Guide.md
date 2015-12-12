@@ -8,22 +8,22 @@
 
 For an introduction to Landlab, follow this general progression: 
 
-## Basics of Python
+## 1. Basics of Python
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
 [[Python, NumPy, SciPy, and Cython |Python,-NumPy,-SciPy,-Cython]]
 
-## Landlab's Grid
+## 2. Landlab's Grid
 An explanation of Landlab's Grid can be found here:
 [[Landlab's Gridding Library|Grid]]
 
-## How to Model with Landlab
+## 3. How to Model with Landlab
 Build a model and learn how to create components and drivers:
 [[Building a Model |Build a Model]]
 
-## Cellular Automaton functionality
+## 4. Cellular Automaton Functionality
 Build a model using Landlab's CellLab-CTS module:
 [[CellLab-CTS User Guide |CellLab CTS 2015 Users Manual]]
 
-## Tutorials
+## 5. Tutorials
 Learn more through tutorials: 
 [[Tutorials |Tutorials]]
