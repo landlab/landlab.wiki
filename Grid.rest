@@ -336,6 +336,12 @@ four-row by five-column grid created by RasterModelGrid. The edges of the grid
 are composed of nodes and links. Only the inner six nodes have cells around
 them; the remaining 14 nodes form the perimeter of the grid.
 
+Python_ is `my favourite 
+programming language`__.
+.. _Python: http://www.python.org/
+
+__ Python_
+
 .. _raster4x5:
 
 .. figure:: images/example_raster_grid.png
