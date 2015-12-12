@@ -65,10 +65,10 @@ with these input files. Create an MPD object by using the input file as the argu
 the ModelParameterDictionary. Once you have this object, it not only behaves as a Python
 dictionary with the variable names as the keys and the values as the values, but also
 provides a specialized set of property methods 
-(:func:`~landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_float`, 
-:func:`~landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_int`, 
-:func:`~landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_bool`, 
-:func:`~landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_string`), 
+(`landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_float <http://landlab.readthedocs.org/en/latest/landlab.core.html#landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_float>`_, 
+`landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_int <http://landlab.readthedocs.org/en/latest/landlab.core.html#landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_int>`_, 
+`landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_bool <http://landlab.readthedocs.org/en/latest/landlab.core.html#landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_bool>`_, 
+`landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_string <http://landlab.readthedocs.org/en/latest/landlab.core.html#landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_string>`_), 
 which allow you to test for type while reading the variables.
 A value of the wrong type *that cannot be cast to the correct type* will result in a 
 ParameterValueError.
