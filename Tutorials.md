@@ -12,13 +12,14 @@ A suggested introduction to Landlab follows roughly this order:
 
 * [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro_EXPANDED.ipynb)
 * [Introductory fault scarp tutorial](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp-EXPANDED.ipynb)
-* [Introduction to using the Landlab component library](https://github.com/landlab/tutorials/tree/master/component_tutorial)
+* [Introduction to using the Landlab component library](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
 
 Notebook tutorials on Landlab's components include:
 
-* [flexure](https://github.com/landlab/tutorials/tree/master/flexure)
-* [overland flow](https://github.com/landlab/tutorials/tree/master/overland_flow)
-* [ecohydrology](https://github.com/landlab/tutorials/tree/master/ecohydrology)
+* [flexure](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
+* [overland flow](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
+* [ecohydrology with flat surface](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
+* [ecohydrology with DEM](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
 
 
 If you write a Landlab tutorial or Gist, please add a link to it here:
