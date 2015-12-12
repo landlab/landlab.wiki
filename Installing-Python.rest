@@ -1,6 +1,3 @@
-Installing Python
-=================
-
 .. note::
 
     If you have used a decent amount of scientific software on  your machine before, it is 
@@ -53,5 +50,3 @@ operating system. For instance, Dan's Macbook Pro gives::
 
 If you *don't* see reference to your newly installed distribution, click `here 
 <correcting_python_version>`_ to resolve the problem.
-
-.. _landlab-install:
