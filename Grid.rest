@@ -165,7 +165,7 @@ It is also possible, and indeed, often quite useful, to initialize a field from 
 existing numpy array of data. You can do this with the
 `landlab.field.grouped.ModelDataFields.add_field <http://landlab.readthedocs.org/en/latest/landlab.field.html#landlab.field.grouped.ModelDataFields.add_field>`_   method.
 This method also allows slightly more granular control over how the method gets created,
-e.g., you can force a copy of the data to be made, or you can assign units to the field.
+e.g., you can force a copy of the data to be made, or you can assign units to the field. Note that the *noclobber* argument here would prevent you from accidentally overwriting an existing field using this method.
 
 >>> import numpy as np
 >>> elevs_in = np.random.rand(mg.number_of_nodes)
