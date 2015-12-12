@@ -274,7 +274,7 @@ evaluated between pairs of adjacent nodes. ModelGrid makes these calculations
 easier for programmers by providing built-in functions to calculate gradients
 along links, and allowing applications to associate an array of gradient values
 with their corresponding links or edges. The `tutorial examples
-<http://nbviewer.ipython.org/github/landlab/drivers/tree/master/notebooks/>`_
+<http://nbviewer.ipython.org/github/landlab/tutorials/tree/master/>`_
 illustrate how this capability can be used to create models of processes
 such as diffusion and overland flow.
 
