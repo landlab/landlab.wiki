@@ -1,6 +1,6 @@
 .. _landlab_components_page:
 
-For a tutorial introduction to using the component library, see `here <http://nbviewer.ipython.org/github/landlab/drivers/blob/master/notebooks/component_tutorial.ipynb>`_.
+For a tutorial introduction to using the component library, see `here <http://http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_.
 
 The Landlab Component Library
 -----------------------------
