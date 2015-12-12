@@ -24,8 +24,7 @@ a **parameter file**. This file supplies the components with the additional
 parameter and setup information they need. Landlab parameter files are text
 files ``.txt``, have fixed format, and for convenience (so you only have to
 specify the minimum of path information in the file name) should be placed in
-the same folder as the driver file. Find out more about parameter files [[ here |
-Components#input ]]. However, if you’re not using components, there’s little need
+the same folder as the driver file. Find out more about parameter files `here <http://landlab.readthedocs.org/en/latest/landlab_components.html#input-files>`_. However, if you’re not using components, there’s little need
 to create a parameter file; you can just directly other parameters to the grid
 in the driver.
 
@@ -103,15 +102,9 @@ Also useful can be:
 
 From inside Landlab, you’ll also need:
 
-* A **grid** class. Choose from `landlab.grid.raster.RasterModelGrid
-* <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_,
-* `landlab.grid.voronoi.VoronoiDelaunayGrid
-* <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_,
-* or some of the more specialized classes Any **components** you want to run Any
-* Landlab **utilities** you need, like the plotters
-* (`landlab.plot.imshow.imshow_node_grid
-* <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.plot.imshow.imshow_node_grid>`_)
-* or **io** functions
+* A **grid** class. Choose from `landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_, `landlab.grid.voronoi.VoronoiDelaunayGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_, or some of the more specialized classes 
+* Any **components** you want to run 
+* Any Landlab **utilities** you need, like the plotters (`landlab.plot.imshow.imshow_node_grid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.plot.imshow.imshow_node_grid>`_) or **io** functions
 
 A specific example might be:
 
