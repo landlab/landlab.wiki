@@ -331,7 +331,7 @@ portions of the grid perimeter, so that they effectively act as walls.
 
 Let's look first at how ModelGrid treats its own geometrical boundaries. The
 outermost elements of a grid are nodes and links (as opposed to corners and
-faces). For example, `Figure 2 <raster4x5>`__ shows a sketch of a regular
+faces). For example, `Figure 2 <https://github.com/landlab/landlab/wiki/Grid#id17>`_ shows a sketch of a regular
 four-row by five-column grid created by RasterModelGrid. The edges of the grid
 are composed of nodes and links. Only the inner six nodes have cells around
 them; the remaining 14 nodes form the perimeter of the grid.
@@ -343,8 +343,6 @@ Python is `my favourite programming language`__.
 __ Python_
 
 .. _raster4x5:
-
-__ raster4x5_
 
 .. figure:: images/example_raster_grid.png
     :figwidth: 80%
