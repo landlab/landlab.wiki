@@ -13,7 +13,7 @@ taking advantage of codes that have already been written.
 Acknowledgements
 ----------------
 
-Citing Landlab 
+Citing Landlab: 
 
 Tucker, G.E., Gasparini, N.M., Istanbulluoglu, E., Hobley, D.E.J., Nudurupati, S.S., Adams, J.M., and Hutton, E. (2013). Landlab v0.1. http://landlab.github.io.
 
