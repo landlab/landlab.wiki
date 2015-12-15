@@ -1,14 +1,14 @@
-### Peer-reviewed journal articles:
+### Peer-reviewed journal articles
 
 Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. (in review) CellLab-CTS 2015: A Python library for continuous-time stochastic cellular automaton modeling using Landlab. Submitted to _Geoscientific Model Development_, September 2015.
 
 
-### Peer-reviewed conference proceedings:
+### Peer-reviewed conference proceedings
 
 Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tucker, G.E., and Istanbulluoglu, E. (2014) Landlab: Sustainable Software Development in Practice. Proceedings of 2nd Workshop on Sustainable Software for Science: Practice and Experiences. 
 
 
-### Conference presentations:
+### Conference presentations
 
 Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015.
 
