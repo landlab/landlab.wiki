@@ -1,0 +1,39 @@
+## Peer-reviewed journal articles:
+
+Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. (in review) CellLab-CTS 2015: A Python library for continuous-time stochastic cellular automaton modeling using Landlab. Submitted to _Geoscientific Model Development_, September 2015.
+
+
+## Peer-reviewed conference proceedings:
+
+Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tucker, G.E., and Istanbulluoglu, E. (2014) Landlab: Sustainable Software Development in Practice. Proceedings of 2nd Workshop on Sustainable Software for Science: Practice and Experiences. 
+
+
+## Conference presentations:
+
+Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015.
+
+Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
+
+Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Istanbulluoglu, E., Adams, J.M., Nudurupati, S.S., and Hutton, E. (2014) A Comparison of the CHILD and Landlab Computational Landscape Evolution Models and Examples of Best Practices in Numerical Modeling of Surface Processes. Paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
+
+Hobley, D.E.J., Sinclair, H., Gasparini, N.M., Tucker, G.E., Cowie, P., Adams, J.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S. (2014) Elevated Channel Concavities Arising from Sediment-Flux Effects in Natural Rivers. Paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
+
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D.E.J., Gasparini, N.M., Tucker, G.E., Hutton, E. (2014) Modeling Elevation and Aspect Controls on Emerging Ecohydrologic Processes and Ecosystem Patterns Using the Component-based Landlab Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
+
+Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Modeling critical-zone processes with Landlab. Paper presented at Critical Zone Observatories Annual Meeting, Fish Camp, California, September 2014.
+
+Tucker, G.E., Hobley, D.E.J., and McCoy, S.W. (2014) A model for the geomorphic development of normal-fault facets. Invited paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
+
+Gasparini, N.M., Tucker, G.E., Istanbulluoglu, E., Hutton, E., Hobley, D.E.J., and Nudurupati, S. (2013) Landlab: a component-based software modeling environment for computational Earth-surface processes modeling. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, March 2013.
+
+Hobley, D.E.J., Tucker, G.E., Adams, J.M., Gasparini, N.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2013) Landlab – a new, open-source, modular, Python-based tool for modeling landscape dynamics. Paper presented at Geological Society of America annual meeting, Denver, Colorado, October 2013.
+
+Hobley, D.E.J., Tucker, G.E., Adams, J.M., Gasparini, N.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2013) Modeling impact cratering as a geomorphic process using the novel landscape evolution model Landlab. Paper presented at American Geophysical Union fall meeting, San Francisco, December 2013.
+
+Nudurupati, S.S., Istanbulluoglu, E., Tucker, G.E., Gasparini, N.M., Hutton, E., and Hobley, D.E.J. (2013) Integration of an ‘Eco-hydrologic Component’ to a Generic Gridding Engine for 2D Modeling of Earth-Surface Dynamics. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, March 2013.
+
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Gasparini, N.M., Tucker, G.E., Hutton, E., and Hobley, D.E.J. (2013) Landlab ecohydrology: a component-based computational environment for ecohydrologic modeling and its illustrations through model building. Paper presented at American Geophysical Union fall meeting, San Francisco, December 2013.
+
+Tucker, G.E., Gasparini, N.M., Istanbulluoglu, E., Hutton, E., Hobley, D.E.J. (2013) A generic “gridding engine” for 2D modeling of earth-surface dynamics. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, March 2013.
+
+Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Hutton, E., Istanbulluoglu, E., Nudurupati, S.S., and Adams, J. (2013) Create computing with Landlab: open-source Python software for building and exploring 2D models of earth-surface dynamics. Paper presented at American Geophysical Union fall meeting, San Francisco, December 2013.
