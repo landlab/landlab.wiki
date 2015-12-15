@@ -14,6 +14,8 @@ Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupa
 
 Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2015) Elevation Control on Vegetation Organization in a Semiarid Ecosystem in Central New Mexico. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. http://bit.ly/1NPAuY5
 
+Strauch, R., Istanbulluoglu, E., and Nudurupati, S.S. (2015) Landslide Hazard from Coupled Inherent and Dynamic Probabilities. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. http://bit.ly/1P5ct05
+
 Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
 
 Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Istanbulluoglu, E., Adams, J.M., Nudurupati, S.S., and Hutton, E. (2014) A Comparison of the CHILD and Landlab Computational Landscape Evolution Models and Examples of Best Practices in Numerical Modeling of Surface Processes. Paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
