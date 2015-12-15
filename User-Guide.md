@@ -34,3 +34,5 @@ Learn more through tutorials:
 Frequently asked questions, read other's questions, ask your own: 
 [[FAQs |FAQs]]
 
+To join the Landlab user's group on slack, send an email to request and invitation:
+<a href="MAILTO:knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join the Landlab User Group">Join Landlab User Group</a>
