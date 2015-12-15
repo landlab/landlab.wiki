@@ -29,3 +29,8 @@ Build a model using Landlab's CellLab-CTS module:
 ## 5. Tutorials
 Learn more through tutorials: 
 [[Tutorials |Tutorials]]
+
+## 6. FAQs
+Frequently asked questions: 
+[[FAQs |FAQs]]
+
