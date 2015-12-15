@@ -119,7 +119,7 @@ How do I keep in touch with Landlab developments?
 
 .. _Join the Landlab User Group: knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join the Landlab User Group
 
-There are a few ways to keep up with Landlab developments. You can follow Landlab on `Twitter <https://twitter.com/landlabtoolkit>`_  @landlabtoolkit, you can 'Join the Landlab User Group <knuth@colorado.edu?subject=Landlab%20User%20Group&body=Please send me an invite to join the Landlab User Group>`, follow releases at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_, or you can 'watch' landlab's GitHub repository, file a pull request or an issue at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_.
+There are a few ways to keep up with Landlab developments. You can follow Landlab on `Twitter <https://twitter.com/landlabtoolkit>`_  @landlabtoolkit, you can 'Join the Landlab User Group <knuth@colorado.edu?subject=Landlab%20User%20Group&body=Please%20send%20me%20an%20invite%20to%20join%20the%20Landlab%20User%20 Group>`, follow releases at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_, or you can 'watch' landlab's GitHub repository, file a pull request or an issue at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_.
 
 Why are there no other FAQs besides these few?
 ----------------------------------------------
