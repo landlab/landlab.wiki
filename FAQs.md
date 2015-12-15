@@ -34,6 +34,7 @@ open boundaries. For a raster grid, if you want to make one or more sides
 closed boundaries, use the grid method `landlab.grid.Raster.RasterModelGrid.set_closed_boundaries_at_grid_edges <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.RasterModelGrid.set_closed_boundaries_at_grid_edges>`_.
 
 The following code snippet sets the southern boundary nodes to be closed.
+::
 
   >>> import landlab
   >>> grid = landlab.RasterModelGrid(3, 4)
@@ -42,6 +43,7 @@ The following code snippet sets the southern boundary nodes to be closed.
   array([4, 4, 4, 4, 1, 0, 0, 1, 1, 1, 1, 1], dtype=int8)
 
 It's also possible to set the boundary conditions "by hand", if you know the ID of the element you're trying to change:
+::
 
   >>> from landlab import CLOSED_BOUNDARY, FIXED_VALUE_BOUNDARY
   >>> mynodes_to_close = z < 0.  # if z is some elevation field
