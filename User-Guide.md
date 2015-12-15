@@ -37,5 +37,3 @@ Frequently asked questions, read other's questions, ask your own:
 ## Landlab User Group
 To join the Landlab User Group on Slack, send an email request to:
 <a href="MAILTO:knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join the Landlab User Group">Join Landlab User Group</a>
-
-Continue on with [[ Python, NumPy, SciPy, and Cython -> |Python,-NumPy,-SciPy,-Cython]]
