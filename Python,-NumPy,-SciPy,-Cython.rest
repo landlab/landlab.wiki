@@ -10,15 +10,15 @@ Getting to know Python
 
 We recommend you approach Landlab with a basic working knowledge of the Python coding language. A good, concise, complete beginner’s guide that will get you to enough knowledge to be able to get started can be found here. We like `the Software Carpentry intro <http://software-carpentry.org/v4/python/>`_  and `these Python notebooks <http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/tree/master/>`_ as more comprehensive introductions to Python.
 
-    If you know MatLab…
-    ^^^^^^^^^^^^^^^^^^^^^^
+If you know MatLab…
+^^^^^^^^^^^^^^^^^^^^^^
 
-    If you’re already familiar with Matlab, you will probably feel at home with Python fairly quickly. However,     there are some critical differences. Important things to remember are:
+If you’re already familiar with Matlab, you will probably feel at home with Python fairly quickly. However,     there are some critical differences. Important things to remember are:
 Python’s indexing is inclusive at the start and exclusive at the end (in contrast to Matlab). e.g.,
 
-    >>> numpy.arange(0,100)
+>>> numpy.arange(0,100)
     
-    will give an array of 100 numbers, starting at 0 and ending at 99.
+will give an array of 100 numbers, starting at 0 and ending at 99.
     
 Python doesn’t use parentheses or brackets to delimit code blocks (functions, loops, if statements, etc). Instead it uses a colon to declare the start of a code block, then spaced indenting (normally 4 spaces) to demark which lines of code belong in the block. e.g.,
 
