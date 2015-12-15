@@ -31,6 +31,6 @@ Learn more through tutorials:
 [[Tutorials |Tutorials]]
 
 ## 6. FAQs
-Frequently asked questions: 
+Frequently asked questions, read other's questions, ask your own: 
 [[FAQs |FAQs]]
 
