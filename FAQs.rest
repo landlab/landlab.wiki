@@ -117,7 +117,9 @@ See http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/boundary_co
 How do I keep in touch with Landlab developments?
 --------------------------------------------------------------------------------------
 
-There are a few ways to keep up with Landlab developments. You can follow Landlab on `Twitter <https://twitter.com/landlabtoolkit>`_  @landlabtoolkit, you can 'Join the Landlab User Group <MAILTO:knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join the Landlab User Group>`_, follow releases at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_, or you can 'watch' landlab's GitHub repository or file a pull request or an issue at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_.
+.. _Join the Landlab User Group: knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join the Landlab User Group
+
+There are a few ways to keep up with Landlab developments. You can follow Landlab on `Twitter <https://twitter.com/landlabtoolkit>`_  @landlabtoolkit, you can 'Join the Landlab User Group`_, follow releases at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_, or you can 'watch' landlab's GitHub repository or file a pull request or an issue at `https://github.com/landlab/landlab <https://github.com/landlab/landlab>`_.
 
 Why are there no other FAQs besides these few?
 ----------------------------------------------
