@@ -122,4 +122,4 @@ There are a few ways to keep up with Landlab developments. You can contribute qu
 Why are there no other FAQs besides these few?
 ----------------------------------------------
 
-Because we need your questions. Please feel free to add your own questions to this wiki using the ``Edit`` button above.
+Because we need your questions. Please feel free to add your own questions to this wiki page using the ``Edit`` button above.
