@@ -69,12 +69,11 @@ At present, Landlab can write output to a netCDF file if you are using a raster 
 `Discovering Landlab's Tools and Tricks <http://landlab.readthedocs.org/en/latest/tutorial.html#landlab-tools-and-tricks>`_.  To create netCDF output, use the function
 `landlab.io.netcdf.write_netcdf <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.io.netcdf.write_netcdf>`_. This function will write to file
 
-1. the grid geometry, and
-2. any data arrays that are linked to the grid
+(1) the grid geometry, and
+(2) any data arrays that are linked to the grid
 
 this will automatically include any arrays that you created with functions
-such as `landlab.grid.base.ModelGrid.add_zeros <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.base.ModelGrid.add_zeros>`_, as long as you
-provided a name for the array as one of the arguments.
+such as `landlab.grid.base.ModelGrid.add_zeros <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.base.ModelGrid.add_zeros>`_, as long as you provided a name for the array as one of the arguments.
 
 
 How do I assign values from nodes to links?
@@ -85,9 +84,9 @@ you figure out what the corresponding values would be at the links, so you can m
 these by some other quantity (such as water-surface slope) that is defined on links? Here
 are some options:
 
-(1) To assign the *average*
-(2) To assign the upstream value
-(3) to assign the downstream value
+(1) assign the *average*
+(2) assign the upstream value
+(3) assign the downstream value
 (4) ...
 
 
