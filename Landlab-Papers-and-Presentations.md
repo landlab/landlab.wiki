@@ -1,16 +1,18 @@
-## Peer-reviewed journal articles:
+### Peer-reviewed journal articles:
 
 Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. (in review) CellLab-CTS 2015: A Python library for continuous-time stochastic cellular automaton modeling using Landlab. Submitted to _Geoscientific Model Development_, September 2015.
 
 
-## Peer-reviewed conference proceedings:
+### Peer-reviewed conference proceedings:
 
 Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tucker, G.E., and Istanbulluoglu, E. (2014) Landlab: Sustainable Software Development in Practice. Proceedings of 2nd Workshop on Sustainable Software for Science: Practice and Experiences. 
 
 
-## Conference presentations:
+### Conference presentations:
 
 Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015.
+
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2015) Elevation Control on Vegetation Organization in a Semiarid Ecosystem in Central New Mexico. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015.
 
 Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, December 2014.
 
