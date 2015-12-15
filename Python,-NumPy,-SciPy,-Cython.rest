@@ -10,15 +10,15 @@ Getting to know Python
 
 We recommend you approach Landlab with a basic working knowledge of the Python coding language. A good, concise, complete beginner’s guide that will get you to enough knowledge to be able to get started can be found here. We like `the Software Carpentry intro <http://software-carpentry.org/v4/python/>`_  and `these Python notebooks <http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/tree/master/>`_ as more comprehensive introductions to Python.
 
-If you know MatLab, some key differences
-^^^^^^^^^^^^^^^^^^^^^^
+    If you know MatLab…
+    ^^^^^^^^^^^^^^^^^^^^^^
 
-If you’re already familiar with Matlab, you will probably feel fairly at home with Python fairly quickly. However, there are some critical differences. Important things to remember are:
+    If you’re already familiar with Matlab, you will probably feel at home with Python fairly quickly. However,     there are some critical differences. Important things to remember are:
 Python’s indexing is inclusive at the start and exclusive at the end (in contrast to Matlab). e.g.,
 
->>> numpy.arange(0,100)
+    >>> numpy.arange(0,100)
     
-will give an array of 100 numbers, starting at 0 and ending at 99.
+    will give an array of 100 numbers, starting at 0 and ending at 99.
     
 Python doesn’t use parentheses or brackets to delimit code blocks (functions, loops, if statements, etc). Instead it uses a colon to declare the start of a code block, then spaced indenting (normally 4 spaces) to demark which lines of code belong in the block. e.g.,
 
@@ -29,11 +29,11 @@ Python doesn’t use parentheses or brackets to delimit code blocks (functions, 
 ...         print “The input parameter wasn’t a string.”
 ...         print “It was actually " + str(type(input_param))
     
-Lines don’t need to end with the semicolon to suppress output; Python won’t print output unless you explicitly call print.
+Lines don’t need to end with the semicolon to suppress output; Python won’t print output unless you explicitly call ``print``.
 
 Finally, but importantly, Python doesn't use the hat ``^`` as its raise-to-the-power symbol. Instead, it uses a double star ``**``. Simple, but typically very frustrating for a day or two during transition! There's also the NumPy method, ``np.square``, which if you're using arrays typically outperforms the ``**`` operator.
 
-We have a very short tutorial on Python and NumPy from the point of view of Landab (and the key differences with Matlab) `here <http://nbviewer.ipython.org/github/landlab/drivers/blob/master/notebooks/Python_intro.ipynb>`_.
+We have a very short tutorial on Python and NumPy from the point of view of Landlab (and the key differences with Matlab) `here <http://nbviewer.ipython.org/github/landlab/drivers/blob/master/notebooks/Python_intro.ipynb>`_.
 
 Landlab is also written in an object-oriented coding style. Many of the elements of Landlab that you will interact with - grids, components, utilities - are Python objects, which means they contain both data that describe the object and functions that you can call that operate on the object. Think of the object as a container in which is stored everything relevant to that part of the code, so it can be accessed easily. You can read a bit more about Python objects `here <http://learnpythonthehardway.org/book/ex40.html>`_ for general information. We give more detail on what this means in terms of running our code [[later in this guide | Build-a-Model]].
 
