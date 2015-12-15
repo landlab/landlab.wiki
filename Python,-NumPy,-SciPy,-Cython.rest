@@ -53,13 +53,13 @@ Don’t! Try to develop a coding style where each line operates on the whole arr
 
 >>> myoutputarray += myarray
 
-In particular, it can be very tempting to use loops to apply a condition over a whole array. Try not to do this! e.g.,
+In particular, it can be very tempting to use loops to apply a condition over a whole array. Try not to do this! Instead of
 
 >>> for i in myarray:
         if i < 0:
             i=0
             
-This will be really slow. Do this instead:
+which will be really slow. Do this:
 
 >>> myarray[myarray<0] = 0
 
