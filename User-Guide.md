@@ -19,6 +19,7 @@ An explanation of Landlab's Grid can be found here:
 ## 3. How to Model with Landlab
 Build a model and learn how to create components and drivers:
 [[Building a Model |Build a Model]]
+
 Understanding Landlab's components [[Components |Components]]
 
 ## 4. Cellular Automaton Functionality
