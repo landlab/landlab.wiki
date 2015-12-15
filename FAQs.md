@@ -6,9 +6,7 @@ A cell is a polygon surrounding a node. Nodes on the grid perimeter do not have 
 Why is my node data a 1d array? I'm using a raster...
 -----------------------------------------------------
 
-All Landlab data structures have to be compatible with both regular and irregular grids. A 2d structure for node data might make sense for a raster, but it wouldn't work for an irregular grid - and moreover, there is also no sensible way to represent link data as a 2d raster either, even for a raster. Thus, instead, Landlab stores all data in an order set by *node ID number*. For a raster, IDs begin at zero in the bottom left corner of the grid, then run along each row in turn. For links, the IDs also start in the bottom left and run across then up, but in this case all vertical links are listed, then all horizontal links. Here's a sketch summary of this scheme for a 4x5 raster:
-
-::
+All Landlab data structures have to be compatible with both regular and irregular grids. A 2d structure for node data might make sense for a raster, but it wouldn't work for an irregular grid - and moreover, there is also no sensible way to represent link data as a 2d raster either, even for a raster. Thus, instead, Landlab stores all data in an order set by *node ID number*. For a raster, IDs begin at zero in the bottom left corner of the grid, then run along each row in turn. For links, the IDs also start in the bottom left and run across then up, but in this case all vertical links are listed, then all horizontal links. Here's a sketch summary of this scheme for a 4x5 raster::
 
     NODES:                                    LINKS:
     15------16------17------18------19        *--27-->*--28-->*--29-->*--30-->*
@@ -33,8 +31,7 @@ By default, the boundary nodes around the perimeter of a grid are all
 open boundaries. For a raster grid, if you want to make one or more sides
 closed boundaries, use the grid method `landlab.grid.Raster.RasterModelGrid.set_closed_boundaries_at_grid_edges <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.RasterModelGrid.set_closed_boundaries_at_grid_edges>`_.
 
-The following code snippet sets the southern boundary nodes to be closed.
-::
+The following code snippet sets the southern boundary nodes to be closed::
 
   >>> import landlab
   >>> grid = landlab.RasterModelGrid(3, 4)
