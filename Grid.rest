@@ -203,12 +203,21 @@ no cells around the edge of a grid, there are fewer cells than nodes:
 As you can see, fields are convenient because you don't have to keep track of how many nodes, links, cells, etc.
 there are on the grid. It is easy for any part of the code to query what data are already associated with the grid and operate on these data.
 
-You are free to call your fields whatever you want. However, they are more useful if standardized. If you are writing a Landlab component
+You are free to call your fields whatever you want. However, field names are more useful if standardized across components. If you are writing a Landlab component
 you should use `Landlab’s standard names <http://landlab.readthedocs.org/en/latest/standard_names.html>`_.
-The standard names required can be
-accessed individually for each component with the properties
+Standard names for fields in a particular component can be
+accessed individually through the properties
 *component_instance._input_var_names* and *component_instance._output_var_names*
-(returned as dictionaries), and should also be listed in the docstring for each component.
+(returned as dictionaries), and are listed in the docstring for each component.
+
+>>> from landlab.components.flexure import FlexureComponent
+>>> flexer = FlexureComponent(rg)
+>>> flexer._input_var_names
+{'lithosphere__elevation',
+ 'lithosphere__overlying_pressure',
+ 'planet_surface_sediment__deposition_increment'}
+>>> flexer._output_var_names
+{'lithosphere__elevation', 'lithosphere__elevation_increment'}
 
 We also maintain this list of all the `Landlab standard names <http://landlab.readthedocs.org/en/latest/standard_names.html>`_.
 
@@ -280,7 +289,7 @@ Finite-difference and finite-volume models usually need to calculate spatial
 gradients in one or more scalar variables, and often these gradients are
 evaluated between pairs of adjacent nodes. ModelGrid makes these calculations
 easier for programmers by providing built-in functions to calculate gradients
-along links, and allowing applications to associate an array of gradient values
+along links and allowing applications to associate an array of gradient values
 with their corresponding links or edges. The `tutorial examples
 <http://nbviewer.ipython.org/github/landlab/tutorials/tree/master/>`_
 illustrate how this capability can be used to create models of processes
