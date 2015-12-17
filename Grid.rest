@@ -128,11 +128,11 @@ of grid elements. Fields are convenient because 1) fields create data arrays of 
 the associated data type and 2) fields attach these data to the grid, so that any piece of code that has
 access to the grid also has access to the data stored in fields. Suppose you would like like to
 track the elevation at each node. The following code creates a data field (array) called *elevation* and
-the number of elements in the array is the number of nodes:
+the number of elements in the array is equal to the number of nodes:
 
 >>> z = mg.add_zeros('node', 'elevation')
 
-Here *z* is an array of zeros.  You can that *z* has the same length as the number of nodes:
+Here *z* is an array of zeros.  You can also see that *z* has the same length as the number of nodes:
 
 >>> z.size  #or len(z)
 400
