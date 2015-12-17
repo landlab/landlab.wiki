@@ -58,9 +58,9 @@ Basic Grid Elements
     and faces.
     Less commonly used elements include corners, patches, and junctions. In the
     spring 2015 version of Landlab, **ModelGrid** can implement raster (a) and
-    Voronoi-Delaunay (b) grids. Ordered subtypes of Voronoi-Delaunay grids - radial
-    and hexagonal - are also available.
-    (Note that not all links and atches are shown, and only one representative cell is
+    Voronoi-Delaunay (b) grids. Ordered subtypes of Voronoi-Delaunay grids—radial
+    and hexagonal—are also available.
+    (Note that not all links and patches are shown, and only one representative cell is
     shaded.)
 
 `Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_ illustrates
@@ -73,8 +73,8 @@ or temperature.
 Each adjacent pair of nodes is connected by a line segment known as
 a *link*. A link has both a position in space, denoted
 by the coordinates of the two bounding nodes, and a direction: a link
-runs from one node (known as its *from-node* or *tail-node*) to another
-(its *to-node* or *head-node*).
+runs from one node (known as its *from-node* or *tail-node*) to another node
+(known as its *to-node* or *head-node*).
 
 Every node in the grid interior is associated with a polygon known as a *cell* (illustrated,
 for example, by the shaded square region in `Figure 1a <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Each cell is
@@ -86,7 +86,7 @@ are the center points of the cells (`Figure 1 <https://github.com/landlab/landla
 identical length (equal to the node spacing). In a Voronoi-Delaunay grid, the
 cells are Voronoi polygons (also known as Theissen polygons)
 (`Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). In this case, each cell represents the surface area that
-is closer to its own node than to any other node in the grid. The faces then
+is closer to its own node than to any other node in the grid. The faces
 represent locations that are equidistant between two neighboring nodes. Other grid
 configurations are possible as well. The spring 2015 version of Landlab includes
 support for hexagonal and radial grids, which are specialized versions of the
@@ -96,9 +96,12 @@ topology is general enough to represent other types of grid; for example, one co
 or a Delaunay-Voronoi grid in which cells are triangular elements with
 nodes at their circumcenters.
 
+Creating a Grid
+--------------------------------------------------
+
 Creating a grid is easy.  The first step is to import Landlab's
-`landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_ class (this
-assumes you have installed Landlab and are working in your favorite Python environment):
+`RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_ class (this
+assumes you have [[installed Landlab | Installing Landlab]] and are working in your favorite [[Python environment| Istalling Python]]):
 
 >>> from landlab import RasterModelGrid
 
