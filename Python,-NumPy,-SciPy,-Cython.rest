@@ -15,8 +15,9 @@ Landlab is also written in an object-oriented coding style. Many of the elements
 If you know MatLab…
 ^^^^^^^^^^^^^^^^^^^^^^
 
-If you’re already familiar with Matlab, you will probably feel at home with Python fairly quickly. However,     there are some critical differences. Important things to remember are:
-Python’s indexing is inclusive at the start and exclusive at the end (in contrast to Matlab). e.g., in Python
+If you’re already familiar with Matlab, you will probably feel at home with Python fairly quickly. However,     there are some critical differences. Important things to remember include:
+
+Python’s indexing is inclusive at the start and exclusive at the end (in contrast to Matlab). For example, in Python
 
 >>> numpy.arange(0,100)
     
