@@ -13,15 +13,7 @@ To take advantage of new features and new library additions, we recommend you
 
     (From Canopy, use the GUI to update all the available new packages listed.)
 
-If you installed Landlab through the instructions on `this page <https://github.com/landlab/landlab/wiki/Installing-Landlab-with-Anaconda>`_, this is trivial.
-Simply use pip again to update, like so::
-
-    > pip install landlab --upgrade
-
-
-However, if you have ever used another method to install Landlab on your machine,
-this might not be adequate (i.e., pip will give you error messages).
-The first thing to do in such a case is to try a full uninstall and reinstall::
+To upgrade your version of Landlab, try a full uninstall and reinstall::
 
     > pip uninstall landlab
     > pip install landlab
