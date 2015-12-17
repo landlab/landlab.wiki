@@ -31,7 +31,7 @@ Learn more through tutorials:
 [[Tutorials |Tutorials]]
 
 ## 6. FAQs
-Frequently asked questions, read other's questions, ask your own: 
+Read other's frequently asked questions or ask your own: 
 [[FAQs |FAQs]]
 
 ## Landlab User Group
