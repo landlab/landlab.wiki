@@ -129,7 +129,7 @@ the associated grid element, and 2) fields attach these data to the grid, so tha
 access to the grid also has access to the data stored in fields. 
 
 Suppose you would like like to
-track the elevation at each node. The following code creates a data field (array) called *elevation*. In this case, we'll use the grid method *add_zeros* to create a field and initially set all values in the field to zero (we'll explain how to read in elevation values from a file in the section on [[DEMs below | Grid#importing-a-dem]]). We pass the *add_zeros* method two arguments: the name of the grid element (in this case, *node*) and a name we choose for the value in the data field (here we'll just call it *elevation*). Each *elevation* value in the data field will then be associated with a specific grid node. The data field is just a NumPy array whose length is equal to the number of nodes in the grid. 
+track the elevation at each node. The following code creates a data field (array) called *elevation*. In this case, we'll use the grid method *add_zeros* to create a field that initially sets all values in the field to zero (we'll explain how to read in elevation values from a file in the section on [[DEMs below | Grid#importing-a-dem]]). The *add_zeros* method takes two arguments: the name of the grid element (in this case, *node*) and a name we choose for the value in the data field (here we'll just call it *elevation*). Each *elevation* value in the data field is then associated with a specific grid node. The data field is just a NumPy array whose length is equal to the number of nodes in the grid. 
 
 >>> z = mg.add_zeros('node', 'elevation')
 
@@ -138,8 +138,8 @@ Here *z* is an array of zeros. We can verify that *z* has the same length as the
 >>> z.size  #or len(z)
 400
 
-Note that *z* is a reference to the data stored in the model field.  This means that if you change z, you
-also change the data in the ModelGrid's elevation field.  Therefore, you can access and manipulate data in the field either through the variable *z* or through the grid, as in the following examples:
+Note that *z* is a reference to the data stored in the model field. This means that if you change z, you
+also change the data in the ModelGrid's elevation field. Therefore, you can access and manipulate data in the field either through the variable *z* or through the grid, as in the following examples:
 
 >>> mg.at_node['elevation'][5] = 1000.
 
@@ -148,9 +148,9 @@ or the alternative notation:
 >>> mg['node']['elevation'][5]
 1000.
 
-Now the sixth element in the model's elevation field array, or in *z*, is equal to 1000.  (Remember that the first element of a Python array has an index of 0 (zero).
+Now the sixth element in the model's elevation field array, or in *z*, is equal to 1000.  (Remember that the first element of a Python array has an index of 0 (zero)).
 
-You can see all of the field data at the nodes on *mg* with the following:
+You can see all of the field data available at the nodes on *mg* with the following:
 
 >>> mg.at_node.keys()
 ['elevation']
@@ -158,16 +158,15 @@ You can see all of the field data at the nodes on *mg* with the following:
 You may recognize this as a dictionary-type structure, where
 the keys are the names (as strings) of the data arrays.
 
-There are currently no data assigned to the links, as apparent by the following:
+There are currently no data values (fields) assigned to the links, as shown by the following:
 
 >>> mg.at_link.keys()
 []
 
 It is also possible, and indeed, often quite useful, to initialize a field from an
-existing numpy array of data. You can do this with the
-`landlab.field.grouped.ModelDataFields.add_field <http://landlab.readthedocs.org/en/latest/landlab.field.html#landlab.field.grouped.ModelDataFields.add_field>`_   method.
-This method also allows slightly more granular control over how the method gets created,
-e.g., you can force a copy of the data to be made, or you can assign units to the field. Note that the *noclobber* argument here would prevent you from accidentally overwriting an existing field using this method.
+existing NumPy array of data. You can do this with the
+`add_field <http://landlab.readthedocs.org/en/latest/landlab.field.html#landlab.field.grouped.ModelDataFields.add_field>`_   method.
+This method also allows slightly more granular control over how the field gets created. In addition to the grid element and field name, this method takes an array of values to assign to the field. Optional arguments include: ``units = `` to assign a unit of measurement to the value, ``copy = ``a boolean to determine whether to make a copy of the data, and ``noclobber = `` a boolean that prevents accidentally overwriting an existing field. 
 
 >>> import numpy as np
 >>> elevs_in = np.random.rand(mg.number_of_nodes)
