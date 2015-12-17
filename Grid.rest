@@ -166,7 +166,7 @@ There are currently no data values (fields) assigned to the links, as shown by t
 It is also possible, and indeed, often quite useful, to initialize a field from an
 existing NumPy array of data. You can do this with the
 `add_field <http://landlab.readthedocs.org/en/latest/landlab.field.html#landlab.field.grouped.ModelDataFields.add_field>`_   method.
-This method allows slightly more granular control over how the field gets created. In addition to the grid element and field name, this method takes an array of values to assign to the field. Optional arguments include: `` units = `` to assign a unit of measurement to the value, `` copy = ``a boolean to determine whether to make a copy of the data, and `` noclobber = `` a boolean that prevents accidentally overwriting an existing field. 
+This method allows slightly more granular control over how the field gets created. In addition to the grid element and field name, this method takes an array of values to assign to the field. Optional arguments include: ``units =`` to assign a unit of measurement to the value, ``copy =`` a boolean to determine whether to make a copy of the data, and ``noclobber =`` a boolean that prevents accidentally overwriting an existing field. 
 
 >>> import numpy as np
 >>> elevs_in = np.random.rand(mg.number_of_nodes)
