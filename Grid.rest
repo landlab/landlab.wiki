@@ -139,8 +139,7 @@ Here *z* is an array of zeros. We can verify that *z* has the same length as the
 400
 
 Note that *z* is a reference to the data stored in the model field.  This means that if you change z, you
-also change the data in the ModelGrid's elevation field.  You can also change values directly in the ModelGrid's
-elevation field:
+also change the data in the ModelGrid's elevation field.  Therefore, you can access and manipulate data in the field either through the variable *z* or through the grid, as in the following examples:
 
 >>> mg.at_node['elevation'][5] = 1000.
 
@@ -149,8 +148,7 @@ or the alternative notation:
 >>> mg['node']['elevation'][5]
 1000.
 
-Now the sixth element in the model's elevation field array, or in *z*, is equal to 1000.  (Remember that the first
-element of a Python array has an index of 0 (zero).
+Now the sixth element in the model's elevation field array, or in *z*, is equal to 1000.  (Remember that the first element of a Python array has an index of 0 (zero).
 
 You can see all of the field data at the nodes on *mg* with the following:
 
