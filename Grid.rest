@@ -127,8 +127,7 @@ Landlab has a data structure called *fields* that will store data associated wit
 of grid elements. Fields are convenient because 1) fields create data arrays of the proper length for
 the associated data type and 2) fields attach these data to the grid, so that any piece of code that has
 access to the grid also has access to the data stored in fields. Suppose you would like like to
-track the elevation at each node. The following code creates a data field (array) called *elevation* and
-the number of elements in the array is equal to the number of nodes:
+track the elevation at each node. We'll start by creating an array of elevation values, initially all set to zero. The following code creates a data field (array) on the group of *nodes* called *elevation*. The number of elements in the array is equal to the number of nodes:
 
 >>> z = mg.add_zeros('node', 'elevation')
 
