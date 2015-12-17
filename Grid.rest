@@ -52,7 +52,7 @@ Basic Grid Elements
 
 .. figure:: images/grid_schematic_ab.png
     :figwidth: 80%
-    :align: center
+    :align: left
 
     *Figure 1*: Elements of a model grid. The main grid elements are nodes, links, cells,
     and faces.
