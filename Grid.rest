@@ -38,7 +38,7 @@ Some of the Landlab capabilities that work with **ModelGrid** to enable easy num
 - Use models built by others from process components
 
 
-This document provides a basic introduction to building applications using
+This document provides a basic introduction to building applications using Landlab's
 **ModelGrid**. It covers: (1) how grids are represented, and (2) a set of tutorial examples
 that illustrate how to build models using simple scripts.
 
