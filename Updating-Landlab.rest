@@ -13,7 +13,7 @@ To take advantage of new features and new library additions, we recommend you
 
     (From Canopy, use the GUI to update all the available new packages listed.)
 
-To upgrade your version of Landlab, follow the instructions here: `http://landlab.github.io/#update <http://landlab.github.io/#update>`_.
+To upgrade your version of Landlab, follow the instructions here: `http://landlab.github.io/#/#update <http://landlab.github.io/#/#update>`_.
 
 Still having problems? This probably means that some time early in our 
 development cycle you installed Landlab with one of our old procedures. The clue
