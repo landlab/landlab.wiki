@@ -126,8 +126,10 @@ Adding Data to a Landlab Grid Element using Fields
 Landlab has a data structure called *fields* that will store data associated with different types
 of grid elements. Fields are convenient because 1) fields create data arrays of the proper length for
 the associated grid element, and 2) fields attach these data to the grid, so that any piece of code that has
-access to the grid also has access to the data stored in fields. Suppose you would like like to
-track the elevation at each node. The following code creates a data field (array) called *elevation*. The array values will initially all be set to zero (later we'll explain how to read in elevation values from a file). The elevation values will be associated with grid nodes: the field is just a NumPy array whose length is equal to the number of nodes in the grid, so that there is one elevation value for each node. To create the elevation field, we use the grid method *add_zeros*, passing it the name of the grid element to which they should be attached (in this case nodes) and a name that we choose for the field:
+access to the grid also has access to the data stored in fields. 
+
+Suppose you would like like to
+track the elevation at each node. The following code creates a data field (array) called *elevation*. In this case, the array values will initially all be set to zero (we'll explain how to read in elevation values from a file). The elevation values will be associated with grid nodes: the field is just a NumPy array whose length is equal to the number of nodes in the grid, so that there is one elevation value for each node. To create the elevation field, we use the grid method *add_zeros*, passing it the name of the grid element to which they should be attached (in this case nodes) and a name that we choose for the field:
 
 >>> z = mg.add_zeros('node', 'elevation')
 
