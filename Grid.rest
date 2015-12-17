@@ -12,13 +12,13 @@ and output operations, and  providing library functions that handle common numer
 operations such as calculating a field of gradients for a particular state variable.
 By taking care of much of the overhead involved in writing grid-management code,
 **ModelGrid** is designed to help you build 2D models quickly and efficiently, freeing you
-to concentration on the science behind the code.
+to concentrate on the science behind the code.
 
 Some of the things you can do with **ModelGrid** include:
 
 - Create and configure a structured or unstructured grid in a one or a few lines of code
 - Create various data arrays attached to the grid
-- Easily implement staggered-grid finite-difference / finite-volume schemes
+- Easily implement staggered-grid finite-difference/finite-volume schemes
 - Calculate gradients in state variables in a single line
 - Calculate net fluxes in/out of grid cells in a single line
 - Set up and run "link-based" cellular automaton models
