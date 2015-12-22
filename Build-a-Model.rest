@@ -51,18 +51,25 @@ descriptions.
 
 At the time of writing, the existing library contains the following components:
 
-* Detachment limited/stream power channel incision Transport limited channel
-* incision Linear (hillslope) diffusion Nonlinear hillslope diffusion D8/Dn (D8
-* generalized to Voronoi) flow routing Simple and not-so-simple crustal flexure
-* A simple fire simulator A thin-ice glacial approximation
-* Precipitation/evapotranspiration A relatively simple router for overland flow
-* A radiative intensity calculator A generalized framework for cellular automata
+* Detachment limited/stream power channel incision 
+* Transport limited channel incision 
+* Linear (hillslope) diffusion 
+* Nonlinear hillslope diffusion D8/Dn (D8 generalized to Voronoi) flow routing 
+* Simple and not-so-simple crustal flexure
+* A simple fire simulator 
+* A thin-ice glacial approximation
+* Precipitation/evapotranspiration 
+* A relatively simple router for overland flow
+* A radiative intensity calculator 
+* A generalized framework for cellular automata
 * A hillslope particle cellular automaton
 
 And under active development are:
 
-* A vegetation cellular automaton An impact cratering simulator Divergent and
-* mixed convergent-divergent flow routers A deltaic simulator
+* A vegetation cellular automaton 
+* An impact cratering simulator 
+* Divergent and mixed convergent-divergent flow routers 
+* A deltaic simulator
 
 Note that not all components will run under all conditions, but that any
 limitations should be made clear in the inline documentation associated with
