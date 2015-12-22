@@ -99,11 +99,13 @@ Landlab handles a lot like NumPy, and like NumPy you’ll need to import the
 various libraries and functions that you’ll want to use. At the very least, we
 suspect you’ll need from outside Landlab:
 
-* *NumPy* itself rudimentary Pylab plotting routines: *plot*, *show*, *figure*
+* *NumPy* itself 
+* rudimentary Pylab plotting routines: *plot*, *show*, *figure*
 
 Also useful can be:
 
-* the Python module *time*, to time various parts of your code elements from *SciPy*, the scientific computing library. Lots of useful methods (e.g., matrix solutions, curve fitting) can be found in here, to avoid reinventing the wheel.
+* the Python module *time*, to time various parts of your code elements 
+* from *SciPy*, the scientific computing library. Lots of useful methods (e.g., matrix solutions, curve fitting) can be found in here, to avoid reinventing the wheel.
 
 From inside Landlab, you’ll also need:
 
