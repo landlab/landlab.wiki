@@ -14,10 +14,10 @@ Typically, a driver file will consist of six distinct sections:
 
 * **Import** the Python and Landlab libraries you’ll need to run your model
 * **Instantiate** the Landlab elements (grid and, if using them, components)
-* **Load** any necessary data into the grid fields Set the **boundary
-* conditions** **Run** the model, typically by creating a for loop or using a
-* Landlab generator (see below) **Finalize** and handle the data (e.g., plot,
-* export)
+* **Load** any necessary data into the grid fields 
+* Set the **boundary conditions** 
+* **Run** the model, typically by creating a for loop or using a Landlab generator (see below) 
+* **Finalize** and handle the data (e.g., plot, export)
 
 Beyond the driver, if you’re using Landlab components, you’ll probably also need
 a **parameter file**. This file supplies the components with the additional
@@ -37,8 +37,9 @@ off-the-shelf library of pre-designed process descriptions that you can use in
 your drivers. We call these process simulators Landlab **components**. The
 intention is that each component be:
 
-* Plug-and-play Interoperable with all other components Implementable in your
-* driver in only one or two lines of code
+* Plug-and-play 
+* Interoperable with all other components 
+* Implementable in your driver in only one or two lines of code
 
 Note that by no means is using the component library necessary or even always
 desirable when working with Landlab. However, we hope that their availability
