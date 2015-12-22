@@ -149,7 +149,7 @@ An example might be:
 .. code-block:: python
 
     mg = RasterModelGrid((10, 10), (1., 2.))  # 100 nodes, dy=1., dx=2. 
-    fr = FlowRouter(mg, './params.txt') # ...this assumes params.txt is in the current directory
+    fr = FlowRouter(mg, './params.txt') # this assumes params.txt is in the current directory
 
 3. Load/create data in fields
 +++++++++++++++++++++++++++++
@@ -161,22 +161,25 @@ working with a DEM-style elevation map across the nodes of the grid, but similar
 considerations would apply for any other type of data.
 
 You will likely be in one of two situations regarding the initial data you want
-to put on the grid–either you will have some external data source that you want
+to put on the grid—either you will have some external data source that you want
 to load in and use as your initial conditions (e.g., a DEM of some basin, or
 some other real topography), or you want to set up some simple analytical
 initial condition like a flat surface with noise or an inclined surface.
 
 In both cases, we advocate a two step process: creating a NumPy array of the
-data, then loading it into the grid as a field. We can illustrate for both of
+data, then loading it into the grid as a field. We can illustrate both of
 the above cases:
 
 .. code-block:: python
 
-    mg = RasterModelGrid((10, 10), 1.)  # make a grid z = np.zeros(100,
-    dtype=float)  # make a flat surface, elev 0 # or… z = mg.node_y*0.01  # a
-    flat surface dipping shallowly south # add a little noise to the surface: z +=
-    np.random.rand(100.)/10000. # create the field: mg.add_field('node',
-    'topographic__elevation', z, units='m')
+    mg = RasterModelGrid((10, 10), 1.)  # make a grid 
+    z = np.zeros(100, dtype=float)  # make a flat surface, elev 0 
+    # or… 
+    z = mg.node_y*0.01  # a flat surface dipping shallowly south 
+    # add a little noise to the surface: 
+    z += np.random.rand(100.)/10000. 
+    # create the field: 
+    mg.add_field('node', 'topographic__elevation', z, units='m')
 
 Alternatively, we can use the specialized Landlab function
 `landlab.io.esri_ascii.read_esri_ascii
