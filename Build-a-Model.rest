@@ -252,14 +252,19 @@ while statement, either:
 
 .. code-block:: python
 
-    dt = 10. for tstep in xrange(100): #...do the thing for one timestep dt
+    dt = 10. 
+    for tstep in xrange(100): 
+        #...do the thing for one timestep dt
 
 or:
 
 .. code-block:: python
 
-    dt = 10. accumulated_time = 0. while accumulated_time<1000.: #...do the
-    thing for one timestep dt accumulated_time += dt
+    dt = 10. 
+    accumulated_time = 0. 
+    while accumulated_time<1000.: 
+        #...do the thing for one timestep dt 
+        accumulated_time += dt
 
 Both produce 1000 time units of run, with an explicit timestep of 10. Notice
 that the latter technique is particularly amenable to situations where your
