@@ -148,9 +148,8 @@ An example might be:
 
 .. code-block:: python
 
-    mg = RasterModelGrid((10, 10), (1., 2.))  # 100 nodes, dy=1., dx=2. fr =
-    FlowRouter(mg, './params.txt') # ...this assumes params.txt is in the
-    current directory
+    mg = RasterModelGrid((10, 10), (1., 2.))  # 100 nodes, dy=1., dx=2. 
+    fr = FlowRouter(mg, './params.txt') # ...this assumes params.txt is in the current directory
 
 3. Load/create data in fields
 +++++++++++++++++++++++++++++
