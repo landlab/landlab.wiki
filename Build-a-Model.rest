@@ -282,12 +282,13 @@ This means producing a storm series in Landlab is also very easy:
 .. code-block:: python
 
     from landlab.components.uniform_precip import PrecipitationDistribution
-    time_to_run = 500000. precip_perturb =
+    time_to_run = 500000. 
+    precip_perturb =
     PrecipitationDistribution(input_file=input_file_string, total_t=time_to_run)
-    for (interval_duration, rainfall_rate) in \
-    precip_perturb.yield_storm_interstorm_duration_intensity(): if rainfall_rate !=
-    0.: # ...do the thing, making sure to pass it the current #
-    interval_duration and rainfall_rate
+    for (interval_duration, rainfall_rate) in \precip_perturb.yield_storm_interstorm_duration_intensity(): 
+        if rainfall_rate != 0.: 
+            # ...do the thing, making sure to pass it the current 
+            # interval_duration and rainfall_rate
 
 Notice that the advantage of the generator is that it just stops when the
 desired number of events/time duration has expired! See the end of `this
