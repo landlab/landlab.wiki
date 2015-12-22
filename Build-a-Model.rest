@@ -89,7 +89,7 @@ Implementing a Landlab driver
 -----------------------------
 
 As noted above, the process of creating a driver is essentially equivalent
-whether you want to implement Landlab components, purely use your own code, or some
+whether you want to implement Landlab components, purely use your own code, or combine some
 mixture of the two. Here we take a closer look at the various steps.
 
 1. Import the libraries and functions you need
