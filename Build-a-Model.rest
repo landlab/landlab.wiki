@@ -361,10 +361,10 @@ and ``load`` and ``loadtxt`` can be called on any NumPy array, including those
 saved as fields. Save and load use the NumPy specific ``.npy`` file format;
 ``savetxt`` and ``loadtxt`` use ``textfiles``. Use them like this::
 
-    >>> np.save('savename.npy', mg.at_node['my_field']) >>>
-    mg.at_node['my_field'] = np.load('savename.npy') >>>
-    np.savetxt('savename.txt', mg.at_node['my_field']) >>>
-    mg.at_node['my_field'] = np.loadtxt('savename.txt')
+    >>> np.save('savename.npy', mg.at_node['my_field']) 
+    >>> mg.at_node['my_field'] = np.load('savename.npy') 
+    >>> np.savetxt('savename.txt', mg.at_node['my_field']) 
+    >>> mg.at_node['my_field'] = np.loadtxt('savename.txt')
 
 Plot the data
 ^^^^^^^^^^^^^
@@ -383,12 +383,17 @@ Instead, you can try something like:
 
 .. code-block:: python
 
-    import plot dt = 10. accumulated_time = 0. last_accumulated_time_remainder =
-    0. while accumulated_time<1000.: #...do the thing for one timestep dt
-    accumulated_time += dt if last_accumulated_time_remainder <
-    accumulated_time%100.:  # output every 100.
-    plot(mg.node_vector_to_raster(z)[mg.number_of_node_rows//2,:])  # a cross
-    section last_accumulated_time_remainder = accumulated_time%100. show()
+    import plot 
+    dt = 10. 
+    accumulated_time = 0. 
+    last_accumulated_time_remainder = 0. 
+    while accumulated_time<1000.: 
+         #...do the thing for one timestep dt
+         accumulated_time += dt 
+    if last_accumulated_time_remainder < accumulated_time%100.:  # output every 100.
+         plot(mg.node_vector_to_raster(z)[mg.number_of_node_rows//2,:])  # a cross section       
+         last_accumulated_time_remainder = accumulated_time%100. 
+    show()
 
 Note that if you’re running inside an interactive Python session like iPython,
 all the variables and objects (both grid and component) that you’ve used in your
