@@ -71,7 +71,7 @@ And under active development are:
 * Divergent and mixed convergent-divergent flow routers 
 * A deltaic simulator
 
-Note that not all components will run under all conditions, but that any
+Note that not all components will run under all conditions, but any
 limitations should be made clear in the inline documentation associated with
 that component (access help either through the indices you can find `on this
 site
@@ -81,15 +81,15 @@ particular, some components may demand you are running on a regular grid. It
 should probably also be emphasized that most of these components are still under
 active development within this beta release of Landlab, and may behave in
 idiosyncratic ways or be subject to sudden changes with little or no warning. In
-all cases, we’d recommend contacting the original coder of the component to let
-them know they have external users to think about before setting out on any
-major research challenges using it!
+all cases, before setting out on any
+major research challenges using a component, we’d recommend contacting the original coder of the component to let
+them know they have external users to think about!
 
 Implementing a Landlab driver
 -----------------------------
 
 As noted above, the process of creating a driver is essentially equivalent
-whether you want to implement Landlab components, purely your own code, or some
+whether you want to implement Landlab components, purely use your own code, or some
 mixture of the two. Here we take a closer look at the various steps.
 
 1. Import the libraries and functions you need
