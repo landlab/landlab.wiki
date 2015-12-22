@@ -188,9 +188,10 @@ to import an ascii raster that can be output from ARC. Note this function both
 creates the grid for you and loads the data as a field if you provide ``name``.
 If not, you’ll have to load the data output (*z*, below) manually::
 
-    >>> from landlab.io import read_esri_ascii >>> mg, z =
-    read_esri_ascii('my_ARC_output.asc', name='topographic__elevation') >>>
-    np.all(mg.at_node['topographic__elevation'] == z) True
+    >>> from landlab.io import read_esri_ascii 
+    >>> mg, z = read_esri_ascii('my_ARC_output.asc', name='topographic__elevation') 
+    >>> np.all(mg.at_node['topographic__elevation'] == z) 
+    True
 
 Note that if you don’t want to use any Landlab components, you can continue to
 work with data as “free floating” NumPy arrays, and can ignore the fields (e.g.,
