@@ -318,14 +318,15 @@ and all its fields. Save your raster like this:
 
 .. code-block:: python
 
-    rmg.save('my_savename.asc', names=['field1','field2']) # for esri ascii,
-    only saving the fields 1 and 2
+    rmg.save('my_savename.asc', names=['field1','field2']) 
+    # for esri ascii, only saving the fields 1 and 2
 
 or:
 
 .. code-block:: python
 
-    rmg.save('my_savename.nc') # save as netCDF3, saving all fields by default
+    rmg.save('my_savename.nc') 
+    # save as netCDF3, saving all fields by default
 
 The former way will give two save files, ``my_savename_field1.asc`` and
 ``my_savename_field2.asc``. The latter will just give ``my_savename.nc``.
@@ -334,8 +335,8 @@ To reload a netCDF file, use the Landlab io function
 `landlab.io.netcdf.read_netcdf
 <http://landlab.readthedocs.org/en/latest/landlab.io.netcdf.html#landlab.io.netcdf.read_netcdf>`_ ::
 
-    >>> from landlab.io.netcdf import read_netcdf >>> mg =
-    read_netcdf('my_savename.nc')
+    >>> from landlab.io.netcdf import read_netcdf 
+    >>> mg = read_netcdf('my_savename.nc')
 
 Note all the original fields you had will automatically be repopulated.
 
@@ -343,10 +344,12 @@ If you’re using an irregular grid, the simple grid save function is not yet
 operational (though is under development). Instead, we recommend using Pickle, a
 native Python way of saving (“pickling”) any Python object. It works like this::
 
-    >>> import cPickle as pickle  # cPickle is a lot faster than normal pickle >>>
-    pickle.dump( mg, open('my_savename.pickle', 'wb') ) # ...save the grid, and
-    all its fields >>> mg = pickle.load( open('my_savename.pickle', 'rb') ) #
-    ...load the grid and fields back into a grid object
+    >>> import cPickle as pickle  
+    # cPickle is a lot faster than normal pickle 
+    >>> pickle.dump( mg, open('my_savename.pickle', 'wb') ) 
+    # ...save the grid, and all its fields 
+    >>> mg = pickle.load( open('my_savename.pickle', 'rb') ) 
+    # ...load the grid and fields back into a grid object
 
 Unfortunately, the power of pickle comes somewhat at the expense of both disk
 space and speed. Saves this way can be slow and, if the grid is big, memory
