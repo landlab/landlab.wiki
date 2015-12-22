@@ -207,8 +207,8 @@ pre-existing imported data, this is very straightforward using the built in
 RasterModelGrid functions. For a raster where only the edges are to be boundary
 nodes::
 
-    >>> mg.set_fixed_value_boundaries_at_grid_edges(False, True, False, True) >>>
-    mg.set_closed_boundaries_at_grid_edges(True, False, True, False)
+    >>> mg.set_fixed_value_boundaries_at_grid_edges(False, True, False, True) 
+    >>> mg.set_closed_boundaries_at_grid_edges(True, False, True, False)
 
 This will give a grid with fixed value boundaries at the left and right edges,
 and closed boundaries at the top and bottom.
@@ -216,8 +216,7 @@ and closed boundaries at the top and bottom.
 If you’re working with, say, an ARC imported array with a null value on the
 closed nodes (e.g., -9999), you can do this::
 
-    >>> mg.set_nodata_nodes_to_closed(mg.at_node['topographic__elevation'],
-    -9999)
+    >>> mg.set_nodata_nodes_to_closed(mg.at_node['topographic__elevation'], -9999)
 
 (Note though that you’re still likely to have to reopen an outlet node manually!
 In which case you’ll also need to follow the instructions below.)
@@ -229,16 +228,18 @@ Fortunately, Landlab uses some Python magic to make sure that when you update,
 for example, the status of a node, the statuses of attached links and cells
 change concomitantly. For example::
 
-    >>> # import the BC values we'll need: >>> from landlab import FIXED_LINK,
-    FIXED_GRADIENT_BOUNDARY >>> # find the ID of the lowest elevation core node. >>> #
-    we'll make this a fixed gradient outlet: >>> outlet_id =
-    mg.core_nodes[np.argmin(
-    mg.at_node['topographic__elevation'][mg.core_nodes])] >>> # show there are
-    no FIXED_LINK boundary conditions in the grid yet: >>>
-    np.any(mg.status_at_link==FIXED_LINK) False >>> # update the outlet node: >>>
-    mg.status_at_node[outlet_id] = FIXED_VALUE_BOUNDARY >>>
-    np.any(mg.status_at_link==FIXED_LINK) True >>> # the corresponding link has
-    been automatically updated.
+    >>> # import the BC values we'll need: 
+    >>> from landlab import FIXED_LINK, FIXED_GRADIENT_BOUNDARY 
+    >>> # find the ID of the lowest elevation core node. 
+    >>> # we'll make this a fixed gradient outlet: 
+    >>> outlet_id = mg.core_nodes[np.argmin(mg.at_node['topographic__elevation'][mg.core_nodes])] 
+    >>> # show there are no FIXED_LINK boundary conditions in the grid yet: 
+    >>> np.any(mg.status_at_link==FIXED_LINK) False 
+    >>> # update the outlet node: 
+    >>> mg.status_at_node[outlet_id] = FIXED_VALUE_BOUNDARY 
+    >>> np.any(mg.status_at_link==FIXED_LINK) 
+    True 
+    >>> # the corresponding link has been automatically updated.
 
 5. Run the model
 ++++++++++++++++
