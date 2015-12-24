@@ -15,13 +15,13 @@ If you are new to Python or scientific programming, start with an intro to the n
 
   - [[ Why Python? | Python,-NumPy,-SciPy,-Cython#cython#why-python ]]
 
-  - [[ Getting to know Python | Python%2C-NumPy%2C-SciPy%2C-Cython#getting-to-know-python ]]
+  - [[ Getting to know Python | PPython,-NumPy,-SciPy,-Cython#getting-to-know-python ]]
 
-    - [[ If you know MatLab… | Python%2C-NumPy%2C-SciPy%2C-Cython#if-you-know-matlab ]]
+    - [[ If you know MatLab… | Python,-NumPy,-SciPy,-Cython#if-you-know-matlab ]]
 
-  - [[ NumPy, SciPy, and efficient coding style | Python%2C-NumPy%2C-SciPy%2C-Cython#numpy-scipy-and-efficient-coding-style ]]
+  - [[ NumPy, SciPy, and efficient coding style | Python,-NumPy,-SciPy,-Cython#numpy-scipy-and-efficient-coding-style ]]
 
-  - [[ Cython | Python%2C-NumPy%2C-SciPy%2C-Cython#cython ]]
+  - [[ Cython | Python,-NumPy,-SciPy,-Cython#cython ]]
 
 ## 2. Landlab's Grid
 An explanation of Landlab's Grid can be found here:
