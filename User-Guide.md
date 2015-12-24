@@ -56,7 +56,15 @@ Build a model and learn how to create components and drivers:
     - [[ Save or export the data | Build-a-Model#save-or-export-the-data ]]
     - [[ Plot the data | Build-a-Model#plot-the-data ]]
 
-Understanding Landlab's components: [[Components |Components]]
+Understanding Landlab's components:
+[[Components |Components]]
+- [[ The Landlab component library | Components#the-landlab-component-library ]]
+- [[ Available Landlab components | Components#available-landlab-components ]]
+- [[ Input files | Components#input-files ]]
+- [[ Implementing a component | Components#implementing-a-component ]]
+- [[ Component standard properties | Components#component-standard-properties ]]
+- [[ Landlab standard naming conventions | Components#landlab-standard-naming-conventions ]]
+  - [[ Dealing with nonstandard names | Components#dealing-with-nonstandard-names ]]
 
 ## 4. Cellular Automaton Functionality
 Build a model using Landlab's CellLab-CTS module:
