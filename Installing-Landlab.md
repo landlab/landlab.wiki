@@ -1,4 +1,4 @@
-For a quick install, go here: http://landlab.github.io/#/#install
+For a quick install, go here: http://landlab.github.io/#install
 
 If you need to first install a complete Python distribution, go [[here|Installing Python]]
 
