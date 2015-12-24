@@ -20,6 +20,8 @@ An explanation of Landlab's Grid can be found here:
 Build a model and learn how to create components and drivers:
 [[Building a Model |Build a Model]]
 
+Understanding Landlab's components: [[Components |Components]]
+
 ## 4. Cellular Automaton Functionality
 Build a model using Landlab's CellLab-CTS module:
 [[CellLab-CTS User Guide |CellLab CTS 2015 Users Manual]]
@@ -27,3 +29,11 @@ Build a model using Landlab's CellLab-CTS module:
 ## 5. Tutorials
 Learn more through tutorials: 
 [[Tutorials |Tutorials]]
+
+## 6. FAQs
+Read other's frequently asked questions or ask your own: 
+[[FAQs |FAQs]]
+
+## Landlab User Group
+To join the Landlab User Group on Slack, send an email request to:
+<a href="MAILTO:knuth@colorado.edu?subject=Landlab User Group&body=Please send me an invite to join the Landlab User Group">Join Landlab User Group</a>
