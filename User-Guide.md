@@ -43,7 +43,18 @@ An explanation of Landlab's Grid can be found here:
 
 ## 3. How to Model with Landlab
 Build a model and learn how to create components and drivers:
-[[Building a Model |Build a Model]]
+
+[[ Building a Model | Build a Model ]]
+- [[ What goes into a Landlab model? | Build-a-Model#what-goes-into-a-landlab-model ]]
+- [[ A brief introduction to components | Build-a-Model#a-brief-introduction-to-components ]]
+- [[ Implementing a Landlab driver | Build-a-Model#implementing-a-landlab-driver ]]
+  - [[ Import the libraries and functions you need | Build-a-Model#1-import-the-libraries-and-functions-you-need ]]
+  - [[ Instantiate objects | Build-a-Model#2-instantiate-objects ]]
+  - [[ Load/create data fields | Build-a-Model#3-loadcreate-data-in-fields ]]
+  - [[ Set boundary conditions | Build-a-Model#4-set-the-boundary-conditions ]]
+  - [[ Finalize and handle the data | Build-a-Model#6-finalize-and-handle-the-data ]]
+    - [[ Save or export the data | Build-a-Model#save-or-export-the-data ]]
+    - [[ Plot the data | Build-a-Model#plot-the-data ]]
 
 Understanding Landlab's components: [[Components |Components]]
 
