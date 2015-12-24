@@ -57,7 +57,18 @@ Learn more through tutorials:
 
 ## 6. FAQs
 Read other's frequently asked questions or ask your own:
+
 [[FAQs |FAQs]]
+- [[ What is the difference between a cell and a node? | FAQs#What-is-the-difference-between-a-cell-and-a-node ]]
+- [[ Why is my node data a 1d array? | FAQs#why-is-my-node-data-a-1d-array-im-using-a-raster ]]
+- [[ How do I set the boundary codes for the edges of a grid? | FAQs#how-do-i-set-the-boundary-codes-for-the-edges-of-a-grid ]]
+- [[ Can I import Landlab output into ParaView or VisIt? | FAQs#can-i-import-landlab-output-into-paraview-or-visit ]]
+- [[ How do I get netCDF output? | FAQs#how-do-i-get-netcdf-output ]]
+- [[ How do I assign values from nodes to links? | FAQs#how-do-i-assign-values-from-nodes-to-links ]]
+- [[ How do I test whether my grid is regular or irregular? | FAQs#how-do-i-test-whether-my-grid-is-regular-or-irregular ]]
+- [[ How do I modify boundary conditions for part of the grid where I know the coordinates? | FAQs#how-do-i-modify-boundary-conditions-for-part-of-the-grid-where-i-know-the-coordinates]]
+- [[ How do I keep in touch with Landlab developments? | FAQs#how-do-i-keep-in-touch-with-landlab-developments ]]
+
 
 ## Landlab User Group
 To join the Landlab User Group on Slack, send an email request to:
