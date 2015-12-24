@@ -20,7 +20,26 @@ If you are new to Python or scientific programming, start with an intro to the n
 
 ## 2. Landlab's Grid
 An explanation of Landlab's Grid can be found here:
-[[Landlab's Gridding Library|Grid]]
+
+[[ Landlab's Gridding Library | Grid ]]
+  - [[ How a grid is represented | Grid#how-a-grid-is-represented ]]
+      - [[ Basic grid elements | Grid#basic-grid-elements ]]
+      - [[ Creating a grid | Grid#creating-a-grid ]]
+      - [[ Using fields | Grid#adding-data-to-a-landlab-grid-element-using-fields ]]
+        - [[ Field initialization | Grid#field-initialization ]]
+        - [[ Field creationg from existing data | Grid#field-creation-from-existing-data ]]
+        - [[ Field access | Grid#field-access ]]
+      - [[ Representing gradients | Grid#representing-gradients-in-a-landlab-grid ]]
+      - [[ Other grid elements | Grid#other-grid-elements ]]
+    - [[ Managing grid boundaries | Grid#managing-grid-boundaries ]]
+      - [[ Boundary condition details and methods | Grid#boundary-condition-details-and-methods ]]
+    - [[ Using a different grid type | Grid#using-a-different-grid-type ]]
+    - [[ Importing a DEM | Grid#importing-a-dem ]]
+    - [[ Ploting and visualization | Grid#plotting-and-visualization ]]
+      - [[ Visualizing a grid | Grid#visualizing-a-grid ]]
+      - [[ Visualizing transects through your data | Grid#visualizing-transects-through-your-data ]]
+      - [[ Visualizing river profiles | Grid#visualizing-river-profiles ]]
+      - [[ Making movies | Grid#making-movies ]]
 
 ## 3. How to Model with Landlab
 Build a model and learn how to create components and drivers:
