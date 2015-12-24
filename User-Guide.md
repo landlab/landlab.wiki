@@ -8,7 +8,7 @@
 
 For an introduction to Landlab, follow this general progression:
 
-## 1. Basics of Python
+## Basics of Python
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
 
 [[Python, NumPy, SciPy, and Cython | Python,-NumPy,-SciPy,-Cython ]]
@@ -18,10 +18,10 @@ If you are new to Python or scientific programming, start with an intro to the n
   - [[ NumPy, SciPy, and efficient coding style | Python,-NumPy,-SciPy,-Cython#numpy-scipy-and-efficient-coding-style ]]
   - [[ Cython | Python,-NumPy,-SciPy,-Cython#cython ]]
 
-## 2. Landlab's Grid
+## Landlab's grid
 An explanation of Landlab's Grid can be found here:
 
-[[ Landlab's Gridding Library | Grid ]]
+[[ Landlab's Gridding Library | grid ]]
   - [[ How a grid is represented | Grid#how-a-grid-is-represented ]]
       - [[ Basic grid elements | Grid#basic-grid-elements ]]
       - [[ Creating a grid | Grid#creating-a-grid ]]
@@ -41,8 +41,8 @@ An explanation of Landlab's Grid can be found here:
       - [[ Visualizing river profiles | Grid#visualizing-river-profiles ]]
       - [[ Making movies | Grid#making-movies ]]
 
-## 3. How to Model with Landlab
-Build a model and learn how to create components and drivers:
+## How to Model with Landlab
+Build a model and learn how to create and use components and drivers:
 
 [[ Building a Model | Build a Model ]]
 - [[ What goes into a Landlab model? | Build-a-Model#what-goes-into-a-landlab-model ]]
@@ -56,8 +56,6 @@ Build a model and learn how to create components and drivers:
     - [[ Save or export the data | Build-a-Model#save-or-export-the-data ]]
     - [[ Plot the data | Build-a-Model#plot-the-data ]]
 
-Understanding Landlab's components:
-
 [[Components |Components]]
 - [[ The Landlab component library | Components#the-landlab-component-library ]]
 - [[ Available Landlab components | Components#available-landlab-components ]]
@@ -67,7 +65,7 @@ Understanding Landlab's components:
 - [[ Landlab standard naming conventions | Components#landlab-standard-naming-conventions ]]
   - [[ Dealing with nonstandard names | Components#dealing-with-nonstandard-names ]]
 
-## 4. Cellular Automaton Functionality
+## Cellular Automaton Functionality
 Build a model using Landlab's CellLab-CTS module:
 
 [[ CellLab-CTS User Guide | CellLab CTS 2015 Users Manual ]]
@@ -90,12 +88,9 @@ Build a model using Landlab's CellLab-CTS module:
 - [[ Reference information | CellLab-CTS-2015-Users-Manual#reference-information ]]
 - [[ References | CellLab-CTS-2015-Users-Manual#references ]]
 
-## 5. Tutorials
-Learn more through tutorials:
+## [[Tutorials |Tutorials]]
 
-[[Tutorials |Tutorials]]
-
-## 6. FAQs
+## FAQs
 Read other frequently asked questions or ask your own:
 
 [[FAQs |FAQs]]
