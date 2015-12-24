@@ -21,7 +21,7 @@ If you are new to Python or scientific programming, start with an intro to the n
 ## Landlab's grid
 An explanation of Landlab's Grid can be found here:
 
-[[ Landlab's Gridding Library | grid ]]
+[[ Landlab's gridding library | grid ]]
   - [[ How a grid is represented | Grid#how-a-grid-is-represented ]]
       - [[ Basic grid elements | Grid#basic-grid-elements ]]
       - [[ Creating a grid | Grid#creating-a-grid ]]
