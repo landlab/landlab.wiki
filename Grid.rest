@@ -543,7 +543,7 @@ Equivalent methods for output are also available for both esri
 Plotting and Visualization
 ==========================
 
-Visualising a Grid
+Visualizing a Grid
 ------------------
 
 Landlab offers a set of matplotlib-based plotting routines for your data. These exist
