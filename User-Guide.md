@@ -57,6 +57,7 @@ Build a model and learn how to create components and drivers:
     - [[ Plot the data | Build-a-Model#plot-the-data ]]
 
 Understanding Landlab's components:
+
 [[Components |Components]]
 - [[ The Landlab component library | Components#the-landlab-component-library ]]
 - [[ Available Landlab components | Components#available-landlab-components ]]
@@ -68,10 +69,30 @@ Understanding Landlab's components:
 
 ## 4. Cellular Automaton Functionality
 Build a model using Landlab's CellLab-CTS module:
-[[CellLab-CTS User Guide |CellLab CTS 2015 Users Manual]]
+
+[[ CellLab-CTS User Guide | CellLab CTS 2015 Users Manual ]]
+- [[ Introduction | CellLab-CTS-2015-Users-Manual#introduction ]]
+- [[ Writing a Celllab CTS model | CellLab-CTS-2015-Users-Manual#writing-a-celllab-cts-model ]]
+  - [[ What is a Celllab CTS model? | CellLab-CTS-2015-Users-Manual#what-is-a-celllab-cts-model ]]
+  - [[ Basic ingredients of Celllab CTS model | CellLab-CTS-2015-Users-Manual#basic-ingredients-of-a-celllab-cts-model ]]
+  - [[ Types of Celllab CTS model | CellLab-CTS-2015-Users-Manual#types-of-celllab-cts-model ]]
+  - [[ Step 1: Importing Celllab CTS | CellLab-CTS-2015-Users-Manual#step-1-importing-celllab-cts ]]
+    - [[ Setting up transitions | CellLab-CTS-2015-Users-Manual#setting-up-transitions ]]
+    - [[ Defining parameters | CellLab-CTS-2015-Users-Manual#defining-parameters ]]
+  - [[ Step 2: Creating a grid | CellLab-CTS-2015-Users-Manual#step-2-creating-a-grid ]]
+  - [[ Step 3: Create a node-state dictionary | CellLab-CTS-2015-Users-Manual#step-3-create-a-node-state-dictionary ]]
+  - [[ Step 4: Create the transition list | CellLab-CTS-2015-Users-Manual#step-4-create-the-transition-list ]]
+  - [[ Step 5: Create an array with initial node-state values | CellLab-CTS-2015-Users-Manual#step-5-create-an-array-containing-the-initial-node-state-values ]]
+  - [[ Step 6: Instantiate a Celllab CTS object | CellLab-CTS-2015-Users-Manual#step-6-instantiate-a-celllab-cts-object ]]
+  - [[ Step 7: Set up plotting | CellLab-CTS-2015-Users-Manual#step-7-set-up-plotting ]]
+  - [[ Step 8: Run the model | CellLab-CTS-2015-Users-Manual#step-8-run-the-model ]]
+  - [[ Step 9: Clean up | CellLab-CTS-2015-Users-Manual#step-9-cleanup ]]
+- [[ Reference information | CellLab-CTS-2015-Users-Manual#reference-information ]]
+- [[ References | CellLab-CTS-2015-Users-Manual#references ]]
 
 ## 5. Tutorials
 Learn more through tutorials:
+
 [[Tutorials |Tutorials]]
 
 ## 6. FAQs
