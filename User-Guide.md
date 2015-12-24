@@ -10,7 +10,6 @@ For an introduction to Landlab, follow this general progression:
 
 ## 1. Basics of Python
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
-
 [[Python, NumPy, SciPy, and Cython | Python,-NumPy,-SciPy,-Cython ]]
   - [[ Why Python? | Python,-NumPy,-SciPy,-Cython#cython#why-python ]]
   - [[ Getting to know Python | Python,-NumPy,-SciPy,-Cython#getting-to-know-python ]]
@@ -20,7 +19,6 @@ If you are new to Python or scientific programming, start with an intro to the n
 
 ## 2. Landlab's Grid
 An explanation of Landlab's Grid can be found here:
-
 [[ Landlab's Gridding Library | Grid ]]
   - [[ How a grid is represented | Grid#how-a-grid-is-represented ]]
       - [[ Basic grid elements | Grid#basic-grid-elements ]]
