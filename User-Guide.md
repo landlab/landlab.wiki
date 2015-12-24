@@ -12,11 +12,16 @@ For an introduction to Landlab, follow this general progression:
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
 
 [[Python, NumPy, SciPy, and Cython | Python,-NumPy,-SciPy,-Cython ]]
-  [[ Why Python? | Python%2C-NumPy%2C-SciPy%2C-Cython#why-python ]]
-  [[ Getting to know Python | Python%2C-NumPy%2C-SciPy%2C-Cython#getting-to-know-python ]]
-    [[ If you know MatLab… | Python%2C-NumPy%2C-SciPy%2C-Cython#if-you-know-matlab ]]
-  [[ NumPy, SciPy, and efficient coding style | Python%2C-NumPy%2C-SciPy%2C-Cython#numpy-scipy-and-efficient-coding-style ]]
-  [[ Cython | Python%2C-NumPy%2C-SciPy%2C-Cython#cython ]]
+
+  - [[ Why Python? | Python,-NumPy,-SciPy,-Cython#cython#why-python ]]
+
+  - [[ Getting to know Python | Python%2C-NumPy%2C-SciPy%2C-Cython#getting-to-know-python ]]
+
+    - [[ If you know MatLab… | Python%2C-NumPy%2C-SciPy%2C-Cython#if-you-know-matlab ]]
+
+  - [[ NumPy, SciPy, and efficient coding style | Python%2C-NumPy%2C-SciPy%2C-Cython#numpy-scipy-and-efficient-coding-style ]]
+
+  - [[ Cython | Python%2C-NumPy%2C-SciPy%2C-Cython#cython ]]
 
 ## 2. Landlab's Grid
 An explanation of Landlab's Grid can be found here:
