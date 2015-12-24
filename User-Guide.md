@@ -90,6 +90,8 @@ Build a model using Landlab's CellLab-CTS module:
 
 ## [[Tutorials |Tutorials]]
 
+Learn more with [[Tutorials |Tutorials]]
+
 ## FAQs
 Read other frequently asked questions or ask your own:
 
