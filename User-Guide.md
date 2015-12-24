@@ -96,7 +96,7 @@ Learn more through tutorials:
 [[Tutorials |Tutorials]]
 
 ## 6. FAQs
-Read other's frequently asked questions or ask your own:
+Read other frequently asked questions or ask your own:
 
 [[FAQs |FAQs]]
 - [[ What is the difference between a cell and a node? | FAQs#What-is-the-difference-between-a-cell-and-a-node ]]
