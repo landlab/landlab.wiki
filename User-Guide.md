@@ -15,7 +15,7 @@ If you are new to Python or scientific programming, start with an intro to the n
 
   - [[ Why Python? | Python,-NumPy,-SciPy,-Cython#cython#why-python ]]
 
-  - [[ Getting to know Python | PPython,-NumPy,-SciPy,-Cython#getting-to-know-python ]]
+  - [[ Getting to know Python | Python,-NumPy,-SciPy,-Cython#getting-to-know-python ]]
 
     - [[ If you know MatLab… | Python,-NumPy,-SciPy,-Cython#if-you-know-matlab ]]
 
