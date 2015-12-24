@@ -1,4 +1,5 @@
-[ What is the difference between a cell and a node? | FAQ ]
+[[ What is the difference between a cell and a node? | FAQ ]]
+[[ previous section | Grid]]
 
 What is the difference between a cell and a node?
 -----------------------------------------------------
