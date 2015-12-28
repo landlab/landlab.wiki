@@ -20,7 +20,7 @@ Typically, a driver file will consist of six distinct sections:
 * **Finalize** and handle the data (e.g., plot, export)
 
 Beyond the driver, if you’re using Landlab components, you’ll probably also need
-a **parameter file**. This file supplies the components with the additional
+some sort of **parameter file**. This file supplies the components with the additional
 parameter and setup information they need. Landlab parameter files are text
 files ``.txt``, have fixed format, and for convenience (so you only have to
 specify the minimum of path information in the file name) should be placed in
