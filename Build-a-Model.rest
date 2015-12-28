@@ -20,7 +20,7 @@ Typically, a driver file will consist of six distinct sections:
 * **Finalize** and handle the data (e.g., plot, export)
 
 Beyond the driver, if you’re using Landlab components, you’ll probably also need
-some sort of **parameter file**. This file supplies the components with the additional
+a **parameter file**. This file supplies the components with the additional
 parameter and setup information they need. Landlab parameter files are text
 files ``.txt``, have fixed format, and for convenience (so you only have to
 specify the minimum of path information in the file name) should be placed in
@@ -28,7 +28,7 @@ the same folder as the driver file. Find out more about parameter files `here <h
 to create a parameter file; you can just directly other parameters to the grid
 in the driver.
 
-A Brief Introduction to Components
+A brief introduction to components
 ----------------------------------
 
 A key strength of Landlab is that not only is it designed to make implementing
@@ -41,9 +41,8 @@ intention is that each component be:
 * Interoperable with all other components 
 * Implementable in your driver in only one or two lines of code
 
-Note that by no means is using the component library necessary or even always
-desirable when working with Landlab. However, we hope that their availability
-and ease of use will dramatically reduce the time investment needed to implement
+By no means is using the component library necessary or even always
+desirable when working with Landlab. However, we hope that components will dramatically reduce the time investment needed to implement
 a wide variety of modeling scenarios. In particular, components should make
 production of models coupling more than one process significantly easier, as
 existing, off-the-shelf components can be slotted in alongside novel process
