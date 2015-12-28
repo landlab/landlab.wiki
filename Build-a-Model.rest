@@ -108,9 +108,9 @@ Also useful can be:
 
 From inside Landlab, you’ll also need:
 
-* A **grid** class. Choose from `landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_, `landlab.grid.voronoi.VoronoiDelaunayGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_, or some of the more specialized classes 
+* A **grid** class—choose from `landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_, `landlab.grid.voronoi.VoronoiDelaunayGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_, or some of the more specialized classes 
 * Any **components** you want to run 
-* Any Landlab **utilities** you need, like the plotters (`landlab.plot.imshow.imshow_node_grid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.plot.imshow.imshow_node_grid>`_) or **io** functions
+* Any Landlab **utilities** you need, such as plotters (`landlab.plot.imshow.imshow_node_grid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.plot.imshow.imshow_node_grid>`_) or **io** functions
 
 A specific example might be:
 
