@@ -32,7 +32,7 @@ A brief introduction to components
 ----------------------------------
 
 A key strength of Landlab is that not only is it designed to make implementing
-your own process simulations as simple as possible, it also offers an
+your own process simulations as simple as possible, but it also offers an
 off-the-shelf library of pre-designed process descriptions that you can use in
 your drivers. We call these process simulators Landlab **components**. The
 intention is that each component be:
@@ -44,7 +44,7 @@ intention is that each component be:
 By no means is using the component library necessary or even always
 desirable when working with Landlab. However, we hope that components will dramatically reduce the time investment needed to implement
 a wide variety of modeling scenarios. In particular, components should make
-production of models coupling more than one process significantly easier, as
+producing models that couple more than one process significantly easier because
 existing, off-the-shelf components can be slotted in alongside novel process
 descriptions.
 
