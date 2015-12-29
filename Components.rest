@@ -86,11 +86,9 @@ ParameterValueError.
     >>> MPD.read_bool['linear_diffusivity']
     ParameterValueError
 
-.. note::
-
-    The landlab component library will soon be updated so that you can either
-    pass a string giving the file name to your component, or instead in its
-    place you can pass an existing Python dictionary containing the same
+    Update: The Landlab component library will soon be updated so that you can either
+    pass a string giving the file name to your component, or instead, in its
+    place, you can pass an existing Python dictionary containing the same
     information. Backwards compatibility will be maintained, but this will
     give you more and more "pythonic" ways of feeding in instantiation data.
     
