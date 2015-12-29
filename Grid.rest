@@ -661,4 +661,4 @@ then stitching them together
 into, e.g., a gif using external software. Note it’s possible to do this directly from
 Preview on a Mac.
 
-[[ ⬅ Previous topic: Intro to Python | Python,-NumPy,-SciPy,-Cython ]] [[Next topic: Build a Model ➡ | Build-a-Model]]
+[[ ⬅ Previous topic: Intro to Python | Python,-NumPy,-SciPy,-Cython ]]``            `` [[Next topic: Build a Model ➡ | Build-a-Model]]
