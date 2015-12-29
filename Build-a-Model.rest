@@ -1,3 +1,5 @@
+[[ ← Previous topic: the Landlab Grid | Grid ]] |  [[Next topic: Components → | Components ]]
+
 What goes into a Landlab Model?
 ==============================
 
