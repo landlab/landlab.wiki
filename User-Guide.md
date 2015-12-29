@@ -6,7 +6,7 @@
 [[Tutorials| Tutorials ]] |
 [[FAQs |FAQs]]
 
-## [[ Instalation | Installing-Landlab ]]
+## [[ Installation | Installing-Landlab ]]
 
 ## Basics of Python
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
