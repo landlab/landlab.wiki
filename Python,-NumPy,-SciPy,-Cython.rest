@@ -78,4 +78,4 @@ From the user’s perspective, the most important thing to note is that Cython i
 
 However if, as a developer, you intend to modify any of the sections of code that we provide to you, you will probably need to recompile that code on your machine before the changes take effect. See the [[developer installation instructions | http://landlab.readthedocs.org/en/latest/dev_guide_install.html]] for more information on this.
 
-[[ Next topic: the Landlab Grid ➜ | Grid ]]
+[[ Next topic: the Landlab Grid  → | Grid ]]
