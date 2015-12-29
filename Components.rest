@@ -12,7 +12,7 @@
 
 For a tutorial introduction to using the component library, see `here <http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_.
 
-The Landlab Component Library
+The Landlab component library
 -----------------------------
 
 Landlab offers an ever-growing library of components that aim to describe individual or closely associated suites of surface processes. Components are designed to be “plug-and-play” and to interact with each other with the minimum of technical difficulties. Each component makes use of Landlab grid fields to enable the sharing of data between the components, and we aim to have a relatively standardized way of interacting with and using each different one.
@@ -54,7 +54,7 @@ Under active development are:
 
 .. _input_files:
 
-Input Files
+Input files
 -----------
 
 Component input files are all ``.txt`` text files, and all share a format. The contents of 
@@ -102,7 +102,7 @@ place, you can pass an existing Python dictionary containing the same informatio
 give you more and more "pythonic" ways of feeding in instantiation data.
     
 
-Implementing a Component
+Implementing a component
 ------------------------
 
 Although the vagaries of their precise implementation vary due to their development histories, Landlab components tend to share a basic grammar for their usage:
@@ -122,7 +122,7 @@ A component has a primary method, which “does the thing”. The documentation 
 Running one of these methods will update the fields held in common by the single grid object which you linked to all your components during component instantiation. If you look inside the grid fields having run one of these methods, you’ll see the new fields it has created and populated. The docstrings for the component should make it clear which fields the component needs to have in the grid as inputs, and which it modifies and/or creates as outputs. **ALWAYS check the documentation for a component you are about to use!**
 
 
-Component Standard Properties
+Component standard properties
 -----------------------------
 
 As part of our rolling efforts to standardize and improve Landlab, we are also trying to implement a standardized set of properties that all components will have. These give automated information on fields, units, etc. For a fully compliant component, you will find you can call:
@@ -143,7 +143,7 @@ See `the tutorials <https://github.com/landlab/landlab/wiki/Tutorials>`_ for exa
 
 .. _standard_names:
 
-Landlab Standard Naming Conventions
+Landlab standard naming conventions
 -----------------------------------
 
 .. note::
