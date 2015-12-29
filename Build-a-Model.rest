@@ -279,7 +279,7 @@ or:
 
 Both produce 1000 time units of run, with an explicit timestep of 10. Notice
 that the latter technique is particularly amenable to situations where your
-explicit timestep is varying (e.g., a storm sequence).
+explicit timestep is varying (e.g., a storm sequence). (For more on time steps in numerical models see the [[ Time Steps | time-steps]] page.)
 
 Landlab also however has a built in storm generator component,
 `landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution
