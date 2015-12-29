@@ -1,3 +1,5 @@
+[[ ← Previous topic: Build a Model | Build-a-Model ]]
+
 .. _landlab_components_page:
 
 For a tutorial introduction to using the component library, see `here <http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_.
