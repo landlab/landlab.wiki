@@ -217,7 +217,7 @@ closed nodes (e.g., -9999), you can do this::
 
     >>> mg.set_nodata_nodes_to_closed(mg.at_node['topographic__elevation'], -9999)
 
-(Note though that you’re still likely to have to reopen an outlet node manually!
+(Be aware that you’re still likely to have to reopen an outlet node manually!
 In which case you’ll also need to follow the instructions below.)
 
 If you’re working with individual node’s boundary statuses, you’ll need to set
@@ -233,7 +233,8 @@ change concomitantly. For example::
     >>> # we'll make this a fixed gradient outlet: 
     >>> outlet_id = mg.core_nodes[np.argmin(mg.at_node['topographic__elevation'][mg.core_nodes])] 
     >>> # show there are no FIXED_LINK boundary conditions in the grid yet: 
-    >>> np.any(mg.status_at_link==FIXED_LINK) False 
+    >>> np.any(mg.status_at_link==FIXED_LINK) 
+    False 
     >>> # update the outlet node: 
     >>> mg.status_at_node[outlet_id] = FIXED_VALUE_BOUNDARY 
     >>> np.any(mg.status_at_link==FIXED_LINK) 
