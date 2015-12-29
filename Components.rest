@@ -47,7 +47,7 @@ Under active development are:
 Input Files
 -----------
 
-Component input files are all .txt text files, and all share a format. The contents of 
+Component input files are all ``.txt`` text files, and all share a format. The contents of 
 the file form alternating lines, one giving the name of the variable followed by a colon,
 the next giving the value to use for that variable. e.g.,::
 
