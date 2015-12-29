@@ -399,3 +399,5 @@ Note that if you’re running inside an interactive Python session like iPython,
 all the variables and objects (both grid and component) that you’ve used in your
 model will still be available in the environment. Thus, you can play with your
 data for as long as you want!
+
+[[ ← Previous topic: the Landlab Grid | Grid ]] |  [[Next topic: Components → | Components ]]
