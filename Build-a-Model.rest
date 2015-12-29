@@ -8,7 +8,7 @@
 
 [[ ← Previous topic: the Landlab Grid | Grid ]] |  [[Next topic: Components → | Components ]]
 
-What goes into a Landlab Model?
+What goes into a Landlab model?
 ==============================
 
 In the previous section, [[ Grid,| Grid]] we showed you most of the core
