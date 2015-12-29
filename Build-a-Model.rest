@@ -273,7 +273,7 @@ explicit timestep is varying (e.g., a storm sequence).
 Landlab also however has a built in storm generator component,
 `landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution
 <http://landlab.readthedocs.org/en/latest/landlab.components.uniform_precip.html#landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution>`_,
-which (as its module name suggests) actually acts as a true `Python generator
+which (as its name suggests) acts as a true `Python generator
 <http://www.python-course.eu/generators.php>`_. The main method is
 `landlab.components.uniform_precip.generate_uniform_precip
 <http://landlab.readthedocs.org/en/latest/landlab.components.uniform_precip.html#landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution.yield_storm_interstorm_duration_intensity>`_.
@@ -305,7 +305,7 @@ for more information on using the components.
 +++++++++++++++++++++++++++++++
 
 Once the looping is complete, the model is effectively finished. However, you
-will still need to output the data somehow! Some obvious options are:
+will still need to output the data somehow! Some options include:
 
 Save or export the data
 ^^^^^^^^^^^^^^^^^^^^^^^
