@@ -6,8 +6,6 @@
 [[Tutorials| Tutorials ]] |
 [[FAQs |FAQs]]
 
-For an introduction to Landlab, follow this general progression:
-
 ## Basics of Python
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
 
