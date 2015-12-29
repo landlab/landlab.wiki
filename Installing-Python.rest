@@ -1,4 +1,10 @@
-    ::
+`Landlab <http://landlab.github.io>`_ | 
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+`Developer API <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]]
 
     If you have used a decent amount of scientific software on  your machine before, it is 
     likely that some of this software will have already installed some "pieces" of Python
