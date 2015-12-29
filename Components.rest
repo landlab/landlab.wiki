@@ -5,11 +5,11 @@ For a tutorial introduction to using the component library, see `here <http://nb
 The Landlab Component Library
 -----------------------------
 
-Landlab offers an ever-growing library of components that aim to describe individual or closely associated suites of surface processes. Components are designed to be “plug-and-play”, and to interact with each other with the minimum of technical difficulties. Each makes use of Landlab grid fields to enable the sharing of data between the components, and we aim to have a relatively standardized way of interacting with and using each different one.
+Landlab offers an ever-growing library of components that aim to describe individual or closely associated suites of surface processes. Components are designed to be “plug-and-play” and to interact with each other with the minimum of technical difficulties. Each component makes use of Landlab grid fields to enable the sharing of data between the components, and we aim to have a relatively standardized way of interacting with and using each different one.
 
 Landlab components exist as classes, and can be imported from *landlab.components*.
 
-    We emphasize that at the moment most Landlab components are under active development, and it is possible that    changes may occur to e.g. input argument format with little or no warning. Please let the Landlab development team know if you’re making heavy use of a component, so we can avoid unnecessarily breaking your code in future Landlab releases! Components are presented as-is, and in this essentially beta release we don't make any guarantees about the stability or otherwise of the implementations.
+    We emphasize that at the moment most Landlab components are under active development, and it is possible that    changes may occur to things such as input argument format with little or no warning. Please let the Landlab development team know if you’re making heavy use of a component so we can avoid unnecessarily breaking your code in future Landlab releases! Components are presented as-is in this beta release and we don't make any guarantees about the stability or otherwise of the implementations.
 
 
 Available Landlab components
