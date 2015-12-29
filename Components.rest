@@ -63,7 +63,7 @@ the next giving the value to use for that variable. e.g.,::
 Landlab components use a special class called the ModelParameterDictionary to interact
 with these input files. Create an MPD object by using the input file as the argument to
 the ModelParameterDictionary. Once you have this object, it not only behaves as a Python
-dictionary with the variable names as the keys and the values as the values, but also
+dictionary with the variable names as the keys and the values as the values, but it also
 provides a specialized set of property methods 
 (`landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_float <http://landlab.readthedocs.org/en/latest/landlab.core.html#landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_float>`_, 
 `landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_int <http://landlab.readthedocs.org/en/latest/landlab.core.html#landlab.core.model_parameter_dictionary.ModelParameterDictionary.read_int>`_, 
