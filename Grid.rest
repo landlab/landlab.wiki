@@ -667,4 +667,4 @@ Preview on a Mac.
 
 |         |       |
 | ------- | -----:|
-| [[ ← ⬅ Previous topic: Intro to Python | Python,-NumPy,-SciPy,-Cython ]]      |  [[Next topic: Build a Model ➡ → | Build-a-Mode |
+| [[ ← ⬅ Previous topic: Intro to Python | Python,-NumPy,-SciPy,-Cython ]]           |  [[Next topic: Build a Model ➡ → | Build-a-Model]] |
