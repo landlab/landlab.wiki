@@ -153,7 +153,7 @@ An example might be:
 3. Load/create data in fields
 +++++++++++++++++++++++++++++
 
-([[See this section | Grid##adding-data-to-a-landlab-grid-element-using-fields ]] if you don’t know what a Landlab field is)
+([[See this section | Grid##adding-data-to-a-landlab-grid-element-using-fields ]] if you don’t know what a Landlab field is.)
 
 Now we need some data to work with. Here we’ll assume that you’re going to be
 working with a DEM-style elevation map across the nodes of the grid, but similar
