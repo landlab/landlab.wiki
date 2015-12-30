@@ -16,10 +16,10 @@ A suggested introduction to Landlab follows roughly this order:
 
 Notebook tutorials on Landlab's components include:
 
-* [flexure](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
-* [overland flow](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
-* [ecohydrology with flat surface](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
-* [ecohydrology with DEM](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM.ipynb)
+* [Flexure](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
+* [Overland flow](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
+* [Ecohydrology with flat surface](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
+* [Ecohydrology with DEM](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM.ipynb)
 
 Other tutorials and tutorial-like examples:
 
