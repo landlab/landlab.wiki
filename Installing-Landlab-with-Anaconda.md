@@ -117,6 +117,7 @@
     </code>
   </p>
 
+  <h2>Test Landlab import<h2>
   <p>
     Once Landlab has been successfully installed, on the
     Python shell line, check to make sure it is up-to-date (note that those are
