@@ -135,7 +135,7 @@ As of this writing (1/2/2016), the default path for an Anaconda installation on 
 
 If you are using a shell other than bash, you can likely find the correct line of instruction in ``.bash_profile`` and then simply copy it and place it in your shell's profile file. 
 
-**Your goal** is to comment out references to older versions and to have your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``. And, well, that's not so hard after all. 
+**Your goal** is to simply have your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``. And…that's not so hard after all! 
 
 **PC**. On a PC, the same principle of modifying your environment variables applies, but
 you access them differently. Go to the Control Panel, then System. On Windows 8, you then
