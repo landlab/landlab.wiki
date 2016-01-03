@@ -53,13 +53,12 @@ prompt (Terminal on a Mac, or Command Prompt on a PC) and type the lines below (
   > which python
   > which ipython 
 
-In each case, path should be the same (except the (i)python at the 
-end), and it should clearly refer to Anaconda (or Canopy). Details will depend on your
-operating system. For instance, Dan's Macbook Pro gives::
+This will show your default path to Python and iPython. In each case the path to the file you asked for should be the same and it should clearly refer to Anaconda (or Canopy). Details will depend on your
+operating system. For instance, Dan's Macbook Pro shows ``python`` on the path::
 
    /anaconda/bin/python
 
-If you *don't* see reference to your newly installed distribution, click `here 
-<https://github.com/landlab/landlab/wiki/Correcting-Python-Version>`_ to resolve the problem.
+If you *don't* see reference to your newly installed distribution or the file is not found, click [[ here |
+Correcting-Python-Version ]] to resolve the problem.
 
 Once you have installed a complete Python distribution on your machine, follow `these instructions <https://landlab.github.io/#/#install>`_ to install Landlab. 
