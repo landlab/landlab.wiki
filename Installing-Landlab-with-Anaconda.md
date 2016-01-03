@@ -138,7 +138,7 @@
 
    <p>
      The version number is changing rapidly at this point, but it should be
-     something higher than 0.1.18.
+     something higher than 0.2.0.
    </p>
 
    <p>
