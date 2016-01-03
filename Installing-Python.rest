@@ -52,7 +52,7 @@ In each case, path should be the same (except the (i)python at the
 end), and it should clearly refer to Anaconda (or Canopy). Details will depend on your
 operating system. For instance, Dan's Macbook Pro gives::
 
-    /anaconda/bin/python
+   /anaconda/bin/python
 
 If you *don't* see reference to your newly installed distribution, click `here 
 <https://github.com/landlab/landlab/wiki/Correcting-Python-Version>`_ to resolve the problem.
