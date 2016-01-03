@@ -58,7 +58,7 @@ operating system. For instance, Dan's Macbook Pro shows ``python`` on the path::
 
    /anaconda/bin/python
 
-If you *don't* see reference to your newly installed distribution or the file is not found, click [[ here |
-Correcting-Python-Version ]] to resolve the problem.
+If you *don't* see reference to your newly installed distribution or the file is not found, click [[here |
+Correcting-Python-Version]] to resolve the problem.
 
 Once you have installed a complete Python distribution on your machine, follow `these instructions <https://landlab.github.io/#/#install>`_ to install Landlab. 
