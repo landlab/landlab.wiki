@@ -125,15 +125,17 @@ nearer the front of the PATH list get precedence*. So find any references to the
 
 In the rare case that you don't see any reference to Anaconda at all (with Canopy, The
 Easy Way will have already embedded the necessary lines in this file), you will need to
-add the lines yourself. Add the following to the end of the file::
+add the lines yourself. Add, for example, the following to the file::
 
-    export PATH= <path to anaconda>/bin:$PATH
+    export PATH=~/anaconda/bin:$PATH
 
 As of this writing (1/2/2016), the default path for an Anaconda installation on OSX was in the User directory, which means the path command should look something like this::
 
     export PATH="/Users/<your user name here>/anaconda/bin:$PATH"
 
-If you are using a shell other than bash, you can likely find the correct line of instruction in ``.bash_profile`` and then simply place it in your shell's profile file. Your goal is to comment out references to older versions and to have your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``.
+If you are using a shell other than bash, you can likely find the correct line of instruction in ``.bash_profile`` and then simply copy it and place it in your shell's profile file. 
+
+*Your goal* is to comment out references to older versions and to have your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``. 
 
 **PC**. On a PC, the same principle of modifying your environment variables applies, but
 you access them differently. Go to the Control Panel, then System. On Windows 8, you then
