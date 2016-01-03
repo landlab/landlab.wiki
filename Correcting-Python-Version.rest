@@ -110,10 +110,10 @@ If you only have one of `.bash_profile` or `.profile`, open it in an editor and 
 look. You're looking for any obvious references to Python or your distribution on any of the uncommented-out
 lines. You'll probably see several lines that look something like::
 
-    PATH="Users/yourusername/Library/...:${PATH}"
+    PATH="Users/ your-user-name-here /Library/...:${PATH}"
     export PATH
 
-These lines are modifying your environment property PATH, by appending the new path ``Users/yourusername/Library/...`` to the old path ``${PATH}``. ``PATH`` is a big long
+These lines are modifying your environment property PATH, by appending the new path ``Users/ your-user-name-here /Library/...`` to the old path ``${PATH}``. ``PATH`` is a big long
 composite string containing lots of addresses. You can check the path that your machine is actually seeing by typing::
 
     echo $PATH
