@@ -121,7 +121,7 @@ composite string containing lots of addresses. You can check the path that your 
 from the terminal. 
 
 The key here is to understand that *things
-nearer the front of the PATH list get precedence*. So find any references to the distribution you want and make sure they are inserted near the beginning of the path. Alternatively, you can simply put the comment out symbol # in front of the lines that are referring to the path you see when you type ``which python``.
+nearer the front of the PATH list get precedence*. So find any references to the distribution you want and make sure they are inserted near the beginning of the path. Alternatively, you can simply put the comment-out symbol ``#`` in front of the lines that are referring to the path you see when you type ``which python``.
 
 In the rare case that you don't see any reference to Anaconda at all (with Canopy, The
 Easy Way will have already embedded the necessary lines in this file), you will need to
