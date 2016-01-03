@@ -114,7 +114,7 @@ lines. You'll probably see several lines that look something like::
     export PATH
 
 These lines are modifying your environment property PATH, by appending the new path ``Users/<your user name> /Library/...`` to the old path ``${PATH}``. PATH is a big long
-composite string containing lots of addresses that your computer searches—in order—to find the requested file. If you ask for Python (by typing ``python``, for example), it will return the first python it finds in its path. You can check the path that your machine is actually seeing by typing::
+composite string containing lots of addresses that your computer searches—in order—to find the requested file. If you ask for Python, for example, it will return the first python it finds in its path. You can check the path that your machine is actually seeing by typing::
 
     echo $PATH
 
