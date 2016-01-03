@@ -57,4 +57,4 @@ operating system. For instance, Dan's Macbook Pro gives::
 If you *don't* see reference to your newly installed distribution, click `here 
 <https://github.com/landlab/landlab/wiki/Correcting-Python-Version>`_ to resolve the problem.
 
-Once you have installed a complete Python distribution on your machine, follow `these instructions <https://landlab.github.io/#install>`_ to install Landlab. 
+Once you have installed a complete Python distribution on your machine, follow `these instructions <https://landlab.github.io/#/#install>`_ to install Landlab. 
