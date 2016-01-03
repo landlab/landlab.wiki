@@ -38,7 +38,7 @@ for the shell commands to do this will probably also be different in each shell!
 SYMPTOMS:
 >>>>>>>>>
 
-#. Typing ``which python`` and ``which ipython`` gives versions of Python
+#. Typing ``which python`` and ``which ipython``
    point to different locations, the files can't be found, or one or other of these commands gives an error.
 #. The install procedure appeared to go fine, including the test import in the Python
    shell described at the end of the instructions, but now you can't import Landlab from
