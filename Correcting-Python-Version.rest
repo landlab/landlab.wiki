@@ -113,8 +113,8 @@ lines. You'll probably see several lines that look something like::
     PATH="Users/<your user name>/Library/...:${PATH}"
     export PATH
 
-These lines are modifying your environment property PATH, by appending the new path ``Users/<your user name> /Library/...`` to the old path ``${PATH}``. ``PATH`` is a big long
-composite string containing lots of addresses. You can check the path that your machine is actually seeing by typing::
+These lines are modifying your environment property PATH, by appending the new path ``Users/<your user name> /Library/...`` to the old path ``${PATH}``. PATH is a big long
+composite string containing lots of addresses that your computer searches, in order, to find the requested file. If you ask for Python (by typing ``python``, for example), it will return the first python it finds in its path. You can check the path that your machine is actually seeing by typing::
 
     echo $PATH
 
@@ -133,7 +133,7 @@ As of this writing (1/2/2016), the default path for an Anaconda installation on 
 
     export PATH="/Users/<your user name here>/anaconda/bin:$PATH"
 
-If you are using a shell other than bash, you can likely find the correct line of instruction in the ``.bash_profile`` file and then simply place it in your shell's profile file. Your goal is comment out paths to older versions and to have the path to your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``.
+If you are using a shell other than bash, you can likely find the correct line of instruction in``.bash_profile`` and then simply place it in your shell's profile file. Your goal is to comment out references to older versions and to have your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``.
 
 **PC**. On a PC, the same principle of modifying your environment variables applies, but
 you access them differently. Go to the Control Panel, then System. On Windows 8, you then
