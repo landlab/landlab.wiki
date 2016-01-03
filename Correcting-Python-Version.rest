@@ -131,7 +131,7 @@ add the lines yourself. Add the following to the end of the file::
 
 As of this writing (1/2/2016), the default path for an Anaconda installation on OSX was in the User directory, which means the path command should look something like this::
 
-    export PATH="/Users/\<your user name here\>/anaconda/bin:$PATH"
+    export PATH="/Users/<your user name here>/anaconda/bin:$PATH"
 
 If you are using a shell other than bash, you can likely find the correct line of instruction in the ``.bash_profile`` file and then simply place it in your shell's profile file. Your goal is comment out paths to older versions and to have the path to your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``.
 
