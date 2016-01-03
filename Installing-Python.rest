@@ -13,8 +13,9 @@
     modules that Landlab needs to run are definitely present. Most of the bug reports we
     get about problems installing Landlab relate to conflicts with old versions of Python
     on machines. Common symptoms are running the python setup commands at the end of this
-    file, but then not being able to load landlab.
-    If you suspect this might be happening to you after you've installed one
+    file, but then not being able to load landlab. Try [[ the Test | Installing-Python#the-test ]] 
+    to ensure your current distribution with all its dependencies is the default. 
+    If you suspect a path or version problem after you've installed one
     of the distributions described below, click [[ here | Correcting-Python-Version]].
 
 On all platforms (Linux, Windows 7 or greater, and MacOS X), we recommend a
