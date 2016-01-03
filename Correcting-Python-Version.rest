@@ -14,8 +14,8 @@ Known issues, and their symptoms
 Based on our experience of guiding users through the install process so far, we have
 found that the vast majority of technical issues arise due to conflicts between various
 different copies of and versions of Python that tend to accumulate on laptops used
-frequently for scientific computing. Very many scientific computing applications are
-built onto a Python framework (notably various flavours of GIS software), and in some
+frequently for scientific computing. Many scientific computing applications are
+built onto a Python framework (notably various flavors of GIS software), and in some
 cases this can cause your machine to become confused over which version it should be using
 at a given time.
 
@@ -38,8 +38,8 @@ for the shell commands to do this will probably also be different in each shell!
 SYMPTOMS:
 >>>>>>>>>
 
-#. Typing ``which python`` and ``which ipython`` gives versions of Python that appear to
-   point to different locations, or one or other of thses commands gives an error.
+#. Typing ``which python`` and ``which ipython`` gives versions of Python
+   point to different locations, the files can't be found, or one or other of these commands gives an error.
 #. The install procedure appeared to go fine, including the test import in the Python
    shell described at the end of the instructions, but now you can't import Landlab from
    the Python prompt provided inside the Canopy or Anaconda app.
