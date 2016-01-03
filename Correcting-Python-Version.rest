@@ -13,11 +13,8 @@ Known issues, and their symptoms
 
 Based on our experience of guiding users through the install process so far, we have
 found that the vast majority of technical issues arise due to conflicts between various
-different copies of and versions of Python that tend to accumulate on laptops used
-frequently for scientific computing. Many scientific computing applications are
-built onto a Python framework (notably various flavors of GIS software), and in some
-cases this can cause your machine to become confused over which version it should be using
-at a given time.
+copies of and versions of Python that accumulate on computers used
+frequently for scientific computing. With many versions, your machine to become confused over which version it should be using at a given time. The goal is to 
 
 Other causes of this problem may occur if you have ever messed about with your `.profile`,
 `.bash_profile`, or `.bashrc` files (Mac/Linux) or your Environment Variables (PC).
