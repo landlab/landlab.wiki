@@ -31,7 +31,7 @@ your shell, you probably know enough to fix this problem yourself. However, a cl
 to get you started is that you'll need to modify the unix path in the profile file
 for your shell (...which is named differently according to which shell it is—
 get Googling!) so that it also points to your Anaconda binaries. Note the syntax
-for the shell commands to do this will probably also be different in each shell! But since both Anaconda and Canopy assume you are using Bash, another clue will be to start with a copy of the (correct) path they placed in your `.profile` or `.bash_profile` file and place it in the your shell's ``.profile`` or ``.rc`` file as outlined [[ below | Correcting-Python-Version#the-hard-way ]]. 
+for the shell commands to do this will probably also be different in each shell! But since both Anaconda and Canopy assume you are using bash, another clue will be to start with a copy of the (correct) path they placed in your `.profile` or `.bash_profile` file and place it in the ``.profile`` or ``.rc`` file of the shell you are using, as outlined [[ below | Correcting-Python-Version#the-hard-way ]]. 
 
 
 SYMPTOMS:
