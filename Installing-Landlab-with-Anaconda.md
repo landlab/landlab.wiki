@@ -117,7 +117,8 @@
     </code>
   </p>
 
-  <p> Once Landlab has been successfully installed, on the
+  <h3>Test Landlab install</h3>
+<p> Once Landlab has been successfully installed, on the
     Python shell line, check to make sure it is up-to-date (note that those are
     double underscores around version; also note that you may need to close and
     reopen Anaconda before typing the below commands):
