@@ -92,12 +92,16 @@ Have a thorough look at this list. You're looking for files called `.profile` an
 `.bash_profile`. Which you have will depend on your system configuration. If you have
 *both*, this is probably the root cause of your problem; `.bash_profile` overrides
 `.profile` if both are present. In this case, open `.profile` and copy everything you
-find inside across to `.bash_profile`. If you've already tried The Easy Way, profile
+find inside across to `.bash_profile`. 
+
+If you've already tried The Easy Way, profile
 will probably contain several (repeated?) entries clearly referring to Canopy or "EPD"
 having tried to reset itself as default. You can safely delete any repeated text in this
 file. (Remember, # is the "comment out" symbol in the Bash terminal). Make sure you
 don't actually delete anything else, and we recommend you don't actually remove the
-.profile file. Use your favorite Unix editor to make the changes—almost all machines
+.profile file. 
+
+Use your favorite Unix editor to make the changes—almost all machines
 have `nano`, which is super basic, but works. Once you're done, save (Ctrl-X, say yes to
 save in `nano`), then quit and restart any apps that are using Python—including the
 terminal app itself. Test if this solved your problem.
@@ -114,9 +118,10 @@ composite string containing lots of addresses. You can check the path that your 
 
     echo $PATH
 
-from the terminal. The key here is to understand that *things
-nearer the front of the PATH list get precedence*. So find any references to the distribution you want, and make sure they are inserted near the beginning of the path. Alternatively, you can simply put the comment out symbol # in front
-of the lines that are referring to the path you see when you type ``which python``.
+from the terminal. 
+
+The key here is to understand that *things
+nearer the front of the PATH list get precedence*. So find any references to the distribution you want and make sure they are inserted near the beginning of the path. Alternatively, you can simply put the comment out symbol # in front of the lines that are referring to the path you see when you type ``which python``.
 
 In the rare case that you don't see any reference to Anaconda at all (with Canopy, The
 Easy Way will have already embedded the necessary lines in this file), you will need to
@@ -124,9 +129,11 @@ add the lines yourself. Add the following to the end of the file::
 
     export PATH= <path to anaconda>/bin:$PATH
 
-As of this writing (1/2/2016), the default path for an Anaconda installation on OSX was in the User directory which means the path command should look something like this::
+As of this writing (1/2/2016), the default path for an Anaconda installation on OSX was in the User directory, which means the path command should look something like this::
 
     export PATH="/Users/<your user name here>/anaconda/bin:$PATH"
+
+If you are using a shell other than bash, you can likely find the correct line of instruction in the ``.bash_profile`` file and then simply place it in your shell's profile file. Your goal is comment out paths to older versions and to have the path to your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``.
 
 **PC**. On a PC, the same principle of modifying your environment variables applies, but
 you access them differently. Go to the Control Panel, then System. On Windows 8, you then
