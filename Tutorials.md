@@ -1,17 +1,17 @@
-[Landlab](http://landlab.github.io) | 
+[Landlab](http://landlab.github.io) |
 [[About |About]] |
 [[Examples |Examples]] |
 [[User Guide | User-Guide]] |
 [Developer API](http://landlab.readthedocs.org/en/latest/#developer-documentation) |
 [[Tutorials| Tutorials ]] |
-[[FAQs |FAQs]] 
+[[FAQs |FAQs]]
 
-The [Landlab tutorials](https://github.com/landlab/tutorials) repository contains [iPython notebooks](http://ipython.org/notebook.html) that are both unexpanded (so you can run them in an iPython notebook viewer) and expanded (so you can read them like a regular text tutorial) along with code examples. Landlab's tutorials repo can also be accessed from [nbviewer](http://nbviewer.ipython.org/github/landlab/tutorials). 
+The [Landlab tutorials](https://github.com/landlab/tutorials) repository contains [iPython notebooks](http://ipython.org/notebook.html) that are both unexpanded (so you can run them in an iPython notebook viewer) and expanded (so you can read them like a regular text tutorial) along with code examples. Landlab's tutorials repo can also be accessed from [nbviewer](http://nbviewer.ipython.org/github/landlab/tutorials).
 
 A suggested introduction to Landlab follows roughly this order:
 
-* [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro_EXPANDED.ipynb)
-* [Introductory fault scarp tutorial](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp-EXPANDED.ipynb)
+* [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
+* [Introductory fault scarp tutorial](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp.ipynb)
 * [Introduction to using the Landlab component library](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
 
 Notebook tutorials on Landlab's components include:
