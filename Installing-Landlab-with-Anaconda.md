@@ -1,6 +1,6 @@
-  [Landlab](http://landlab.github.io) | 
-[[About |About]] |
-[[Examples |Examples]] |
+[Landlab](http://landlab.github.io) | 
+[[About | About]] |
+[[Examples | Examples]] |
 [[User Guide | User-Guide]] |
 [Developer API](http://landlab.readthedocs.org/en/latest/#developer-documentation) |
 [[Tutorials| Tutorials ]] |
@@ -117,8 +117,8 @@
     </code>
   </p>
 
-  <p>
-    Once Landlab has been successfully installed, on the
+  <h3>Test Landlab install</h3>
+<p> Once Landlab has been successfully installed, on the
     Python shell line, check to make sure it is up-to-date (note that those are
     double underscores around version; also note that you may need to close and
     reopen Anaconda before typing the below commands):
@@ -137,7 +137,7 @@
 
    <p>
      The version number is changing rapidly at this point, but it should be
-     something higher than 0.1.18.
+     something higher than 0.2.0.
    </p>
 
    <p>

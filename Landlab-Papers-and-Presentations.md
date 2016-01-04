@@ -1,3 +1,11 @@
+[Landlab] (http://landlab.github.io) | 
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+[Developer API] (http://landlab.readthedocs.org/en/latest/#developer-documentation) |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]]
+
 ### Peer-reviewed journal articles
 
 Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. (in review) CellLab-CTS 2015: A Python library for continuous-time stochastic cellular automaton modeling using Landlab. Submitted to _Geoscientific Model Development_, September 2015.

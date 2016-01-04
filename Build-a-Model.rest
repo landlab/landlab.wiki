@@ -1,7 +1,17 @@
-What goes into a Landlab Model?
+`Landlab <http://landlab.github.io>`_ | 
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+`Developer API <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]]
+
+[[ ← Previous topic: the Landlab Grid | Grid ]] |  [[Next topic: Components → | Components ]]
+
+What goes into a Landlab model?
 ==============================
 
-In the [[ previous section | Grid]], we showed you most of the core
+In the previous section, [[ Grid,| Grid]] we showed you most of the core
 functionality of the Landlab grid. In this section, we introduce you to how to
 actually use it to build models and work with the Landlab component library.
 
@@ -20,19 +30,19 @@ Typically, a driver file will consist of six distinct sections:
 * **Finalize** and handle the data (e.g., plot, export)
 
 Beyond the driver, if you’re using Landlab components, you’ll probably also need
-a **parameter file**. This file supplies the components with the additional
+a [[ parameter file | Components#input-files ]]. This file supplies the components with the additional
 parameter and setup information they need. Landlab parameter files are text
 files ``.txt``, have fixed format, and for convenience (so you only have to
 specify the minimum of path information in the file name) should be placed in
-the same folder as the driver file. Find out more about parameter files `here <https://github.com/landlab/landlab/wiki/Components#input-files>`_. However, if you’re not using components, there’s little need
-to create a parameter file; you can just directly other parameters to the grid
+the same folder as the driver file. Find out more about parameter files [[ here | Components#input-files ]] . However, if you’re not using components, there’s little need
+to create a parameter file; you can just directly pass other parameters to the grid
 in the driver.
 
-A Brief Introduction to Components
+A brief introduction to components
 ----------------------------------
 
 A key strength of Landlab is that not only is it designed to make implementing
-your own process simulations as simple as possible, it also offers an
+your own process simulations as simple as possible, but it also offers an
 off-the-shelf library of pre-designed process descriptions that you can use in
 your drivers. We call these process simulators Landlab **components**. The
 intention is that each component be:
@@ -41,11 +51,10 @@ intention is that each component be:
 * Interoperable with all other components 
 * Implementable in your driver in only one or two lines of code
 
-Note that by no means is using the component library necessary or even always
-desirable when working with Landlab. However, we hope that their availability
-and ease of use will dramatically reduce the time investment needed to implement
+By no means is using the component library necessary or even always
+desirable when working with Landlab. However, we hope that components will dramatically reduce the time investment needed to implement
 a wide variety of modeling scenarios. In particular, components should make
-production of models coupling more than one process significantly easier, as
+producing models that couple more than one process significantly easier because
 existing, off-the-shelf components can be slotted in alongside novel process
 descriptions.
 
@@ -63,6 +72,7 @@ At the time of writing, the existing library contains the following components:
 * A radiative intensity calculator 
 * A generalized framework for cellular automata
 * A hillslope particle cellular automaton
+* A storm-rainfall generator
 
 And under active development are:
 
@@ -109,9 +119,9 @@ Also useful can be:
 
 From inside Landlab, you’ll also need:
 
-* A **grid** class. Choose from `landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_, `landlab.grid.voronoi.VoronoiDelaunayGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_, or some of the more specialized classes 
+* A **grid** class—choose from `landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_, `landlab.grid.voronoi.VoronoiDelaunayGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_, or some of the more specialized classes 
 * Any **components** you want to run 
-* Any Landlab **utilities** you need, like the plotters (`landlab.plot.imshow.imshow_node_grid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.plot.imshow.imshow_node_grid>`_) or **io** functions
+* Any Landlab **utilities** you need, such as plotters (`landlab.plot.imshow.imshow_node_grid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.plot.imshow.imshow_node_grid>`_) or **io** functions
 
 A specific example might be:
 
@@ -139,7 +149,7 @@ instantiate will be the grid.
 Check the docstrings for each class (grid, component) you want to instantiate
 for a detailed description of what you need to supply as arguments.
 
-For a RasterModelGrid, this will be ``((i, j), [node_spacing])``. Here, ``(i, j)`` is a tuple where *i* is the number of rows and *j* the number of columns, and ``node_spacing`` is an optional second tuple or float—using a tuple to specify ``(dy, dx)`` if you want them to be different (see below). Spacing will default to (1., 1.). [Landlab also recognizes an older style of RasterModelGrid signature, which looks like ``(number_of_node_rows, number_of_node_columns, node_spacing(optional))``, and is clever enough to work with this form.] For a VoronoiDelaunayGrid, the signature will be ``(array_of_node_x_coords, array_of_node_y_coords)``. For a generic component, it will typically be ``(ModelGrid, ‘path_to_parameter_file.txt’)``, though there may be some variation, and optional inputs may also be available.
+For a RasterModelGrid, this will be ``((i, j), [node_spacing])``. Here, ``(i, j)`` is a tuple where *i* is the number of rows and *j* the number of columns, and ``node_spacing`` is an optional second tuple or float. If you want uniform node spacing in the *y* and *x* directions, use a float, otherwise use a tuple to specify ``(dy, dx)`` if you want them to be different (see example immediately below). Spacing will default to (1., 1.). [Landlab also recognizes an older style of RasterModelGrid signature, which looks like ``(number_of_node_rows, number_of_node_columns, node_spacing(optional))``, and is clever enough to work with this form.] For a VoronoiDelaunayGrid, the signature will be ``(array_of_node_x_coords, array_of_node_y_coords)``. For a generic component, it will typically be ``(ModelGrid, ‘path_to_parameter_file.txt’)``, though there may be some variation, and optional inputs may also be available.
 
 Give each object you instantiate a variable name. We like ``mg`` for ModelGrid
 objects and some appropriate abbreviation for a component.
@@ -154,7 +164,7 @@ An example might be:
 3. Load/create data in fields
 +++++++++++++++++++++++++++++
 
-([[See this section | Grid##adding-data-to-a-landlab-grid-element-using-fields ]] if you don’t know what a Landlab field is)
+([[See this section | Grid##adding-data-to-a-landlab-grid-element-using-fields ]] if you don’t know what a Landlab field is.)
 
 Now we need some data to work with. Here we’ll assume that you’re going to be
 working with a DEM-style elevation map across the nodes of the grid, but similar
@@ -218,7 +228,7 @@ closed nodes (e.g., -9999), you can do this::
 
     >>> mg.set_nodata_nodes_to_closed(mg.at_node['topographic__elevation'], -9999)
 
-(Note though that you’re still likely to have to reopen an outlet node manually!
+(Be aware that you’re still likely to have to reopen an outlet node manually!
 In which case you’ll also need to follow the instructions below.)
 
 If you’re working with individual node’s boundary statuses, you’ll need to set
@@ -234,7 +244,8 @@ change concomitantly. For example::
     >>> # we'll make this a fixed gradient outlet: 
     >>> outlet_id = mg.core_nodes[np.argmin(mg.at_node['topographic__elevation'][mg.core_nodes])] 
     >>> # show there are no FIXED_LINK boundary conditions in the grid yet: 
-    >>> np.any(mg.status_at_link==FIXED_LINK) False 
+    >>> np.any(mg.status_at_link==FIXED_LINK) 
+    False 
     >>> # update the outlet node: 
     >>> mg.status_at_node[outlet_id] = FIXED_VALUE_BOUNDARY 
     >>> np.any(mg.status_at_link==FIXED_LINK) 
@@ -268,12 +279,12 @@ or:
 
 Both produce 1000 time units of run, with an explicit timestep of 10. Notice
 that the latter technique is particularly amenable to situations where your
-explicit timestep is varying (e.g., a storm sequence).
+explicit timestep is varying (e.g., a storm sequence). (For more on time steps in numerical models see the [[ Time Steps | time-steps]] page.)
 
 Landlab also however has a built in storm generator component,
 `landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution
 <http://landlab.readthedocs.org/en/latest/landlab.components.uniform_precip.html#landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution>`_,
-which (as its module name suggests) actually acts as a true `Python generator
+which (as its name suggests) acts as a true `Python generator
 <http://www.python-course.eu/generators.php>`_. The main method is
 `landlab.components.uniform_precip.generate_uniform_precip
 <http://landlab.readthedocs.org/en/latest/landlab.components.uniform_precip.html#landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution.yield_storm_interstorm_duration_intensity>`_.
@@ -283,9 +294,8 @@ This means producing a storm series in Landlab is also very easy:
 
     from landlab.components.uniform_precip import PrecipitationDistribution
     time_to_run = 500000. 
-    precip_perturb =
-    PrecipitationDistribution(input_file=input_file_string, total_t=time_to_run)
-    for (interval_duration, rainfall_rate) in \precip_perturb.yield_storm_interstorm_duration_intensity(): 
+    precip_perturb = PrecipitationDistribution(input_file=input_file_string, total_t=time_to_run)
+    for (interval_duration, rainfall_rate) in precip_perturb.yield_storm_interstorm_duration_intensity(): 
         if rainfall_rate != 0.: 
             # ...do the thing, making sure to pass it the current 
             # interval_duration and rainfall_rate
@@ -306,7 +316,7 @@ for more information on using the components.
 +++++++++++++++++++++++++++++++
 
 Once the looping is complete, the model is effectively finished. However, you
-will still need to output the data somehow! Some obvious options are:
+will still need to output the data somehow! Some options include:
 
 Save or export the data
 ^^^^^^^^^^^^^^^^^^^^^^^
@@ -399,3 +409,5 @@ Note that if you’re running inside an interactive Python session like iPython,
 all the variables and objects (both grid and component) that you’ve used in your
 model will still be available in the environment. Thus, you can play with your
 data for as long as you want!
+
+[[ ← Previous topic: the Landlab Grid | Grid ]] |  [[Next topic: Components → | Components ]]

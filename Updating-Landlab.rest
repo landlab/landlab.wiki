@@ -1,3 +1,11 @@
+`Landlab <http://landlab.github.io>`_ | 
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+`Developer API <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]]
+
 As Landlab is still relatively early in its development cycle, the code will update 
 fairly often and new release versions will become available.
 To take advantage of new features and new library additions, we recommend you

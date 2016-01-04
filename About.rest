@@ -1,3 +1,10 @@
+`Landlab <http://landlab.github.io>`_ | 
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+`Developer API <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]]
 
 The Landlab project creates an environment in which scientists can build a
 numerical landscape model without having to code all of the individual

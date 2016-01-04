@@ -1,3 +1,11 @@
+`Landlab <http://landlab.github.io>`_ | 
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+`Developer API <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]]
+
 *Handling Python installs on Linux if you are non-expert can be a confusing
 and frustrating experience. However, one of us (DEJH) has recently gone
 through the pain, and offers these thoughts on how to get a Python install
