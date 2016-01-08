@@ -22,9 +22,11 @@ Notebook tutorials on Landlab's components include:
 * [Ecohydrology with flat surface](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
 * [Ecohydrology with DEM](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM.ipynb)
 
-### Other tutorials and tutorial-like examples:
+### Tutorial-like examples
 
 * [How to import topography data from a grid-based digital elevation model (DEM)](https://github.com/landlab/landlab/wiki/Grid#importing-a-dem)
 
 
-### If you write a Landlab tutorial or Gist, please add a link to it here:
+### User tutorials
+
+If you write a Landlab tutorial or Gist, please add a link to it here:
