@@ -27,4 +27,4 @@ Notebook tutorials on Landlab's components include:
 * [How to import topography data from a grid-based digital elevation model (DEM)](https://github.com/landlab/landlab/wiki/Grid#importing-a-dem)
 
 
-If you write a Landlab tutorial or Gist, please add a link to it here:
+### If you write a Landlab tutorial or Gist, please add a link to it here:
