@@ -8,6 +8,7 @@
 
 The [Landlab tutorials](https://github.com/landlab/tutorials) repository contains [iPython notebooks](http://ipython.org/notebook.html) that are both unexpanded (so you can run them in an iPython notebook viewer) and expanded (so you can read them like a regular text tutorial) along with code examples. Landlab's tutorials repo can also be accessed from [nbviewer](http://nbviewer.ipython.org/github/landlab/tutorials).
 
+### IPython notebook tutorials
 A suggested introduction to Landlab follows roughly this order:
 
 * [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
@@ -21,7 +22,7 @@ Notebook tutorials on Landlab's components include:
 * [Ecohydrology with flat surface](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
 * [Ecohydrology with DEM](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM.ipynb)
 
-Other tutorials and tutorial-like examples:
+### Other tutorials and tutorial-like examples:
 
 * [How to import topography data from a grid-based digital elevation model (DEM)](https://github.com/landlab/landlab/wiki/Grid#importing-a-dem)
 
