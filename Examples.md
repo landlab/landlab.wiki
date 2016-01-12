@@ -6,7 +6,7 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
-Gallery of examples coming soon!
+Welcome to the **Landlab** gallery of Examples!
 
 <table>
   <tr valign="top">
