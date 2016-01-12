@@ -10,7 +10,7 @@ Gallery of examples coming soon!
 
 <table>
   <tr valign="top">
-    <td>Overland Flow<br><img width="133" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SS_vs_OverlandFlow_Cartoon.jpg"></td>
+    <td>Overland Flow<br><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SS_vs_OverlandFlow_Cartoon.jpg"></td>
     <td>Square Basin<br><a href="#"><img width="133" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SquareBasin.jpg"></a></td>
     <td>Hydrograph with Changing Storm Intensity<br><a href="#"><img width="133" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/Hydrograph_ChangingIntensity.jpg"></a></td>
   </tr>
