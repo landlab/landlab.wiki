@@ -8,4 +8,12 @@
 
 Gallery of examples coming soon!
 
+<table>
+  <tr valign="top">
+    <td>Overland Flow<br><img width="133" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SS_vs_OverlandFlow_Cartoon.jpg"></td>
+    <td>US States with Dropdown Selector<br><a href="#"><img width="133" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SquareBasin.jpg"></a></td>
+    <td>World<br><a href="#"><img width="133" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/Hydrograph_ChangingIntensity.jpg"></a></td>
+  </tr>
+</table>
+
 Add yours here: 
