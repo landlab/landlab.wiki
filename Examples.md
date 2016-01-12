@@ -6,7 +6,7 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
-Welcome to the **Landlab** gallery of Examples!
+Welcome to the **Landlab** gallery of examples!
 
 <table>
   
