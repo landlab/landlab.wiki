@@ -9,10 +9,17 @@
 Welcome to the **Landlab** gallery of Examples!
 
 <table>
+  
   <tr valign="top">
     <td>Overland Flow<br><a href="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SS_vs_OverlandFlow_Cartoon.jpg"><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SS_vs_OverlandFlow_Cartoon.jpg"></a></td>
     <td>Square Basin<br><a href="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SquareBasin.jpg"><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/SquareBasin.jpg"></a></td>
     <td>Hydrograph of Changing Storm Intensity<br><a href="https://raw.githubusercontent.com/wiki/landlab/landlab/images/Hydrograph_ChangingIntensity.jpg"><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/Hydrograph_ChangingIntensity.jpg"></a></td>
+  </tr>
+
+  <tr valign="top">
+    <td>Flexure<br><a href="http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb"><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/flexure.png"></a></td>
+    <td><br><a href="#"><img width="300" src="#"></a></td>
+    <td><br><a href="#"><img width="300" src="#"></a></td>
   </tr>
 </table>
 
