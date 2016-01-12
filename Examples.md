@@ -23,7 +23,7 @@ Welcome to the **Landlab** gallery of Examples!
 
   <tr valign="top">
     <td>Topographic Elevation<br><a href="http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb"><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/topographic-elevation.png"></a></td>
-    <td>CA Transition<br><a href="https://raw.githubusercontent.com/wiki/landlab/landlab/images/transition_example.jpg"><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/transition_example.jpg"></a></td>
+    <td>CA Transition<br><a href="https://raw.githubusercontent.com/wiki/landlab/landlab/images/transition_example.png"><img width="300" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/transition_example.png"></a></td>
   </tr>
 
 </table>
