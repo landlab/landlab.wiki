@@ -20,7 +20,7 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 
 Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. http://bit.ly/1I4uLgN
 
-Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2015) Elevation Control on Vegetation Organization in a Semiarid Ecosystem in Central New Mexico. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. http://bit.ly/1NPAuY5 [[poster | images/Sai_AGU_2015.jpg]]
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2015) Elevation Control on Vegetation Organization in a Semiarid Ecosystem in Central New Mexico. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. http://bit.ly/1NPAuY5 [[poster | images/Sai_AGU_2015.pdf]]
 
 Strauch, R., Istanbulluoglu, E., and Nudurupati, S.S. (2015) Landslide Hazard from Coupled Inherent and Dynamic Probabilities. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. http://bit.ly/1P5ct05
 
