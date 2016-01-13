@@ -24,9 +24,9 @@ Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., 
 
 Strauch, R., Istanbulluoglu, E., and Nudurupati, S.S. (2015) Landslide Hazard from Coupled Inherent and Dynamic Probabilities. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. http://bit.ly/1P5ct05
 
-Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
+Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014. [[abstract | http://bit.ly/1ShbZ9d]]
 
-Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Istanbulluoglu, E., Adams, J.M., Nudurupati, S.S., and Hutton, E. (2014) A Comparison of the CHILD and Landlab Computational Landscape Evolution Models and Examples of Best Practices in Numerical Modeling of Surface Processes. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
+Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Istanbulluoglu, E., Adams, J.M., Nudurupati, S.S., and Hutton, E. (2014) A Comparison of the CHILD and Landlab Computational Landscape Evolution Models and Examples of Best Practices in Numerical Modeling of Surface Processes. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014. [[abstract | http://bit.ly/1OpODIf]]
 
 Hobley, D.E.J., Sinclair, H., Gasparini, N.M., Tucker, G.E., Cowie, P., Adams, J.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S. (2014) Elevated Channel Concavities Arising from Sediment-Flux Effects in Natural Rivers. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
 
@@ -35,6 +35,10 @@ Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D.E.J., Gasparini, N.
 Tucker, G.E., Hobley, D.E.J., and McCoy, S.W. (2014) A model for the geomorphic development of normal-fault facets. Invited paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
 
 Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Modeling critical-zone processes with Landlab. Paper presented at Critical Zone Observatories Annual Meeting, Fish Camp, California, Sept 2014.
+
+Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2014) Modeling hydrologic and erosional responses of landscapes to fire using the Landlab modeling environment. 2014: Community Surface Dynamics Modeling System Annual Meeting, Boulder, Colorado, May 2014. [[abstract | http://bit.ly/1RkIK55]]
+
+Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2013) Modeling wildfire and hydrologic response to global climate change using the Landlab numerical model. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2013. [[abstract | http://bit.ly/1UNcDJ9]]
 
 Hobley, D.E.J., Tucker, G.E., Adams, J.M., Gasparini, N.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2013) Modeling impact cratering as a geomorphic process using the novel landscape evolution model Landlab. Paper presented at American Geophysical Union fall meeting, San Francisco, Dec 2013.
 
