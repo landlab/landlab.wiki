@@ -36,7 +36,7 @@ Tucker, G.E., Hobley, D.E.J., and McCoy, S.W. (2014) A model for the geomorphic 
 
 Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Modeling critical-zone processes with Landlab. Paper presented at Critical Zone Observatories Annual Meeting, Fish Camp, California, Sept 2014.
 
-Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2014) Modeling hydrologic and erosional responses of landscapes to fire using the Landlab modeling environment. 2014: Community Surface Dynamics Modeling System Annual Meeting, Boulder, Colorado, May 2014. [[abstract | http://bit.ly/1RkIK55]]
+Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2014) Modeling hydrologic and erosional responses of landscapes to fire using the Landlab modeling environment. 2014: Community Surface Dynamics Modeling System Annual Meeting, Boulder, Colorado, May 2014. [[abstract | http://bit.ly/1RkIK55]] | [[poster | http://bit.ly/1RkIT8y]]
 
 Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2013) Modeling wildfire and hydrologic response to global climate change using the Landlab numerical model. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2013. [[abstract | http://bit.ly/1UNcDJ9]]
 
@@ -49,6 +49,7 @@ Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Hutton, E., Istanbulluoglu, E., N
 Hobley, D.E.J., Tucker, G.E., Adams, J.M., Gasparini, N.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2013) Landlab – a new, open-source, modular, Python-based tool for modeling landscape dynamics. Paper presented at Geological Society of America annual meeting, Denver, Colorado, Oct 2013.
 
 Gasparini, N.M., Tucker, G.E., Istanbulluoglu, E., Hutton, E., Hobley, D.E.J., and Nudurupati, S. (2013) Landlab: a component-based software modeling environment for computational Earth-surface processes modeling. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, Mar 2013.
+
 Nudurupati, S.S., Istanbulluoglu, E., Tucker, G.E., Gasparini, N.M., Hutton, E., and Hobley, D.E.J. (2013) Integration of an ‘Eco-hydrologic Component’ to a Generic Gridding Engine for 2D Modeling of Earth-Surface Dynamics. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, Mar 2013.
 
 Tucker, G.E., Gasparini, N.M., Istanbulluoglu, E., Hutton, E., Hobley, D.E.J. (2013) A generic “gridding engine” for 2D modeling of earth-surface dynamics. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, Mar 2013.
