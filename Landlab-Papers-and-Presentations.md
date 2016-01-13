@@ -24,7 +24,7 @@ Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., 
 
 Strauch, R., Istanbulluoglu, E., and Nudurupati, S.S. (2015) Landslide Hazard from Coupled Inherent and Dynamic Probabilities. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1P5ct05]]
 
-Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014. [[abstract | http://bit.ly/1ShbZ9d]]
+Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014. [[abstract | http://bit.ly/1ShbZ9d]] | [[poster | images/Adams_AGU_2014_Poster_small.jpg]]
 
 Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Istanbulluoglu, E., Adams, J.M., Nudurupati, S.S., and Hutton, E. (2014) A Comparison of the CHILD and Landlab Computational Landscape Evolution Models and Examples of Best Practices in Numerical Modeling of Surface Processes. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014. [[abstract | http://bit.ly/1OpODIf]]
 
