@@ -18,7 +18,7 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 
 ### Conference presentations
 
-Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1I4uLgN]] 
+Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1I4uLgN]]  | [[poster | images/Adams_2015_AGUPoster_H13C-1542.jp2]]
 
 Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2015) Elevation Control on Vegetation Organization in a Semiarid Ecosystem in Central New Mexico. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1NPAuY5]] | [[poster | images/Sai_AGU_2015.jpg]]
 
