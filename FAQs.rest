@@ -85,7 +85,7 @@ How do I get netCDF output?
 At present, Landlab can write output to a netCDF file if you are using a raster grid
 (support for unstructured grids is coming later). A tutorial example is provided in
 `Discovering Landlab's Tools and Tricks <http://landlab.readthedocs.org/en/latest/tutorial.html#landlab-tools-and-tricks>`_.  To create netCDF output, use the function
-`landlab.io.netcdf.write_netcdf <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.io.netcdf.write_netcdf>`_. This function will write to file
+`landlab.io.netcdf.write_netcdf <http://landlab.readthedocs.org/en/latest/landlab.io.netcdf.html?highlight=write_netcdf#landlab.io.netcdf.write_netcdf>`_. This function will write to file
 
 (1) the grid geometry, and
 (2) any data arrays that are linked to the grid
