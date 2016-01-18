@@ -8,11 +8,12 @@
 
 The [Landlab tutorials](https://github.com/landlab/tutorials) repository contains [IPython notebooks](http://ipython.org/notebook.html) that are both unexpanded (so you can run them in an iPython notebook viewer) and expanded (so you can read them like a regular text tutorial) along with code examples. Landlab's tutorials repo can also be accessed from [nbviewer](http://nbviewer.ipython.org/github/landlab/tutorials).
 
-Instructions on how to run an IPython notebook cab be found here: https://github.com/landlab/tutorials/blob/master/README.md
-
-A short IPython notebook tutorial along with a screencast (the tutorial uses an example with statistics, but you can substitute Landlab!) can be found here: http://www.randalolson.com/2012/05/12/a-short-demo-on-how-to-use-ipython-notebook-as-a-research-notebook/
-
 ### IPython notebook tutorials
+
+Instructions on how to run an IPython notebook can be found here: https://github.com/landlab/tutorials/blob/master/README.md
+
+A short IPython notebook tutorial along with a screencast can be found here (the tutorial uses an example with statistics, but you can substitute Landlab!): http://www.randalolson.com/2012/05/12/a-short-demo-on-how-to-use-ipython-notebook-as-a-research-notebook/
+
 A suggested introduction to Landlab follows roughly this order:
 
 * [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
