@@ -22,7 +22,7 @@ Acknowledgements
 
 Citing Landlab: 
 
-Tucker, G.E., Gasparini, N.M., Istanbulluoglu, E., Hobley, D.E.J., Nudurupati, S.S., Adams, J.M., and Hutton, E. (2013). Landlab v0.1. http://landlab.github.io.
+Tucker, G.E., Gasparini, N.M., Istanbulluoglu, E., Hobley, D.E.J., Nudurupati, S.S., Adams, J.M., and Hutton, E. (2013). Landlab v0.2. http://landlab.github.io.
 
 BibTeX format:
 ::
@@ -30,10 +30,10 @@ BibTeX format:
   @MISC{Landlab2013,
     author = "Tucker, G. and Gasparini, N. and Istanbulluoglu, E. and 
     Hobley, D. and Nudurupati, S. and Adams, J. and Hutton, E.",
-    title = "{Landlab} v0.1",
+    title = "{Landlab} v0.2",
     year = "2013",
     url = "http://landlab.github.io",
-    note = "Release 0.1"
+    note = "Release 0.2"
     }
 
 The Landlab Team:
