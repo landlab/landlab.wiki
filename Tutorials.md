@@ -18,7 +18,7 @@ A suggested introduction to Landlab follows roughly this order:
 
 * [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
 * [Introductory fault scarp tutorial](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp/landlab-fault-scarp.ipynb)
-* [Introduction to the model grid](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/grid_object_demo/grid_object_demo.ipynb)
+* [Introduction to the model grid object](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/grid_object_demo/grid_object_demo.ipynb)
 * [Introduction to using the Landlab component library](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
 
 Notebook tutorials on Landlab's components include:
