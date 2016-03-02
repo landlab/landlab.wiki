@@ -9,8 +9,49 @@ The process breaks down to three parts:
 __Note__
 
 For dev work, we actively recommend Anaconda over the Enthought Python Distribution, especially on Windows machines. This is because it ships with a working compiler already associated with Python, whereas the EPD does not. On a Mac, this is less important as the Xcode app (available through iTunes) gives you the necessary compilers instead - install it now if you don’t have it! If you choose to use the EPD on a Windows machine, however, you’ll need to install separately either Visual Basic or MinGW and successfully associate them with your Python install. Email the development team if you're really struggling. But unless you’re really invested in Canopy and the EPD, uninstalling it and replacing with Anaconda is probably the more stress-free way to go.
-Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling python setup.py develop.
+Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling `python setup.py develop` (see section 2).
 
 # 1. Getting the code from Github
 
-Landlab development takes place in your own _fork_ of the main Landlab repository. A fork is a mirror of the repository and is hosted on your personal GitHub account. You will use this fork for developing new Landlab features. Your changes will migrate to the core repository (for review and merging) by requesting that the main repository “pull” in your changes. This is known as a pull request and is facilitated through the GitHub website.
+Landlab development takes place in your own _fork_ of the main Landlab repository. A fork is a _mirror_ of the repository and is hosted on your personal GitHub account. You will use this fork for developing new Landlab features. Your changes will migrate to the core repository (for review and merging) by requesting that the main repository “pull” in your changes. This is known as a pull request and is facilitated through the GitHub website.
+
+## How to create a fork
+
+You will only need to do this once for each project to which you want to contribute. Github has some great documentation on [how to create a fork](https://help.github.com/articles/fork-a-repo/). We outline below the basic steps as applied to Landlab.
+
+### Create a Github account
+
+1. You can create a GitHub account by going to the [GitHub website](http://github.com).
+2. If you haven’t already, [Install Git](https://help.github.com/articles/set-up-git/). Note that if you are using a mac with OS lower than 10.7, we have found it difficult to setup git, and you may want to upgrade your OS. Alternatively, you can do this in a more user-friendly fashion by installing the [Github graphical user interface](https://desktop.github.com) for your OS, which comes packaged with git for command line by default, and also lets you perform many git functions (updating your code, pushing changes back to github...) without having to deal with the command line interface.
+3. Configure your account to allow write access. If you choose to install the git GUI, then it will set-up an SSH key for you. If you install on the command line, you might need some help with this, see [Generating SSH Keys on GitHub](https://help.github.com/articles/generating-an-ssh-key/).
+4. If you want to ensure the ssh key is set correctly, go to your home page on github and hit the account settings (wrench and screwdriver button in upper right corner). On this page hit the SSH keys tab on the left. This should show that you have a key for whatever computer you are currently working on. Note that you may have more than one key if you have installed git on more than one computer with the same user account.
+
+### Creating your own fork of Landlab
+
+The following steps will create a fork of the Landlab repository under your github account.
+
+1. Sign in to your GitHub account.
+2. Go to the [Landlab home page](https://github.com/landlab/landlab) on GitHub.
+3. Click the fork button in the upper-right corner of the page.
+
+Once completed, you will be redirected to the home page for your own copy of Landlab (github.com/UserName/landlab).
+
+### Cloning your fork to your computer
+
+You can clone the fork (that lives on the Github website) locally to your computer either using the Github app (the GUI), or directly from the command line using git. If you've never used git before, the app is probably the way to go.
+
+**A. Using the GUI/app:**
+
+1. Sign in to github on the GUI.
+2. Hit on your account on the left side of the GUI.
+3. This will show you your fork of Landlab. Hit the clone option next to the fork. This will download the Landlab package to your local computer. If you are on a windows machine, this will put Landlab in the Documents/GitHub folder. If you are on a mac, you are given the option of where to put the downloaded Landlab package.
+
+Alternatively, you can also clone your fork in the GUI directly through the website. Navigate to the page for your fork on the web (UserName/landlab) and hit the “Clone in Desktop” button (monitor-with-downward-arrow) on the top/right hand side of the page. Make sure you have the GUI installed and set up on your machine before you try this for the most pain-free results. Also ensure you clone your fork, not the main development version of Landlab (i.e., not the version at github.com/landlab/landlab).
+
+**B. Using the command line:**
+
+Use the following commands from a terminal of your choice.
+
+    > git clone git@github.com:your-user-name/landlab.git
+    > cd landlab
+    > git remote add upstream git://github.com/landlab/landlab.git
