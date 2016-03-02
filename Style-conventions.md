@@ -6,4 +6,4 @@
   
 * Further, Landlab-specific advice for developing your own components can be found in the [component development guide](http://landlab.readthedocs.org/en/latest/landlab_components.html#landlab-components-page).
 
-If you want to check how well you are doing, please look at our [Landscape page](https://landscape.io). Landscape will grade the health of the landlab code with every push to GitHub.
+If you want to check how well you are doing, please look at our [Landscape page](https://landscape.io). Landscape will grade the health of the landlab code with every push to GitHub. Many modern text editors, e.g., [Atom](https://atom.io), provide interactive tools to examine your code as you edit it and highlight where it diverges from standards.
