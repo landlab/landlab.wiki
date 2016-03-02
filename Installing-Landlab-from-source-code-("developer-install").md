@@ -9,7 +9,7 @@ The process breaks down to three parts:
 _**Note:**_
 _For dev work, we actively recommend Anaconda over the Enthought Python Distribution, especially on Windows machines. This is because it ships with a working compiler already associated with Python, whereas the EPD does not. On a Mac, this is less important as the Xcode app (available through iTunes) gives you the necessary compilers instead - install it now if you don’t have it! If you choose to use the EPD on a Windows machine, however, you’ll need to install separately either Visual Basic or MinGW and successfully associate them with your Python install. Email the development team if you're really struggling. But unless you’re really invested in Canopy and the EPD, uninstalling it and replacing with Anaconda is probably the more stress-free way to go._
 
-_Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling `python setup.py develop` (see section 2)._
+_Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling `python setup.py develop` (see [[section 2|Installing Landlab from source code ("developer install")#2. Installing Landlab in developer mode]])._
 
 # 1. Getting the code from Github
 
@@ -83,3 +83,63 @@ To check you have correctly installed Landlab, run the Landlab tests. The easies
     > landlab.test()
 
 This will run a series of tests and print our the result of each test. If there are any failures, you can report that at the [Landlab issue tracker](https://github.com/landlab/landlab/issues).
+
+# 3. Updating your Landlab install
+
+From time to time you should fetch commits to the "trunk" version of Landlab that you don’t have in your forked working copy. This is important to keep your branch up to date with improvements/bug elimination happening as part of core Landlab development.
+
+Through the command prompt, you do this with the following command:
+
+    > git fetch upstream
+
+You can't do the equivalent in the github app, but you can do it through the website - though it is a bit more involved. Navigate to the master Landlab fork, [http://github.com/landlab/landlab]. Hit the big green "new pull request" button. Hit the "compare across forks" hyperlink. You now want to set the _base fork_ dropdown menu to your local landlab (`UserName/landlab`), and leave the _head fork_ as it is (`landlab/landlab`). Leave both the _base_ and _compare_ boxes set to `master`, as they should already be. The site will then have a think, then report back to you whether it can perform an automatic merge (in green or yellow, just below the dropdown boxes), and also what the differences between these two versions are (scroll down).
+
+Take a quick look at the commits list to reassure yourself you got the "base" and "head" versions the right way round (DH struggles with this every time...). Presuming you got the green "able to merge" dialogue, now just fill in the pull request box with a title (e.g., "updating local Landlab fork from master") and hit "Create pull request". This will take you to a page showing the open request; confirm it and actually perform the code update in your fork by scrolling down and hitting the green "Merge pull request" button. You'll then need to sync your local version with the fork that just updated on the Github servers - easiest through the app, using the "Sync" button in the top right (make sure you're in the local master branch).
+
+If you didn't get the green "able to merge" button, it means some of your local changes conflict with what's in the main Landlab repo. Don't panic! This is fine. Just follow the instructions to press ahead. Conflicts can be resolved manually later in the process - conflicting sections of the code will be tagged a distinctive >>>>>>> symbology, and you can find and modify them by hand. See [[here|Installing-Landlab-from-source-code-("developer-install")#what-do-i-do-if-my-pull-request-cannot-be-automatically-merged]] for more documentation on this.
+
+# Working with your local version of Landlab
+
+Obviously, feel free to just dive into modifying the code, but your life in the future will be a bit easier if you follow some basic recommendations for good practice working with git forks and branches. See [[this section|Developing for Landlab#git branching]] of the documentation. For information about our in house code formatting conventions and standards, see [[here|Developing for Landlab#code standards]].
+
+# Troubleshooting
+
+## What do I do if my pull request cannot be automatically merged?
+
+Get the latest upstream/master and go to the master branch. Remember, _do not develop here_. Always develop in a feature branch. Merge the lastest upstream master with your master:
+
+    > git fetch upstream
+    > git checkout master
+    > git merge upstream/master
+
+Go to the branch on which you are developing and merge the lastest upstream master with your branch:
+
+    > git checkout <branch_name>
+    > git merge upstream/master
+
+Fix the conflicts. Do this by hand or with a merge editor. This is where you decide how to integrate the conflicting changes. Since only you know what and why you made the changes you did, this can only be done by you:
+
+    > git merge tool
+
+After everything has been fixed, commit the changes and push the changes to the repository. The pull request will automatically be updated:
+
+    > git commit
+    > git push
+
+Most of these steps have equivalents in the Github app. Use the "changes" pane to identify where conflicts exist in your version, then resolve them one by one. When you're done, commit then sync the un-conflicted version's changes as if they were any other.
+
+## I'm seeing errors about Cython when I try to run my code/import Landlab. It used to be fine.
+
+Very occasionally, local code updates or rebasing can break the compiled code that lives in your local developer's install. _Provided you used to have a fully working Landlab install_, you can fix this by just calling again from the main Landlab local folder
+
+    > python setup.py develop
+
+as described above in the main text. If this is happening when you call this install function rather than when you try to actually run some code/import landlab, see immediately below.
+
+## I see errors about Cython when I try to _install_ Landlab
+
+If you see errors referring to Cython when you try to run `python setup.py develop`, it indicates you have a problem with your local compilers. This can happen both the first time you ever try this, or also subsequently, apparently at random. On a mac, check first that you have the free Apple Xcode app (get it from the app store). If you do have it already, typically this means Xcode has updated itself (this can happen automatically without your knowledge!) and needs you to re-authorize its permissions. Open the Xcode app manually, follow the instructions it will give you, then try the install for Landlab again. On a PC? Try updating Anaconda.
+
+## I’m still confused
+
+The Landlab development team will be happy to hear from you. Email one of us or create an issue request and we’ll try to resolve your problem.
