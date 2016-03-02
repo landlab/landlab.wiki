@@ -104,7 +104,7 @@ Obviously, feel free to just dive into modifying the code, but your life in the 
 
 # Troubleshooting
 
-## What do I do if my pull request cannot be automatically merged?
+### What do I do if my pull request cannot be automatically merged?
 
 Get the latest upstream/master and go to the master branch. Remember, _do not develop here_. Always develop in a feature branch. Merge the lastest upstream master with your master:
 
@@ -128,7 +128,7 @@ After everything has been fixed, commit the changes and push the changes to the 
 
 Most of these steps have equivalents in the Github app. Use the "changes" pane to identify where conflicts exist in your version, then resolve them one by one. When you're done, commit then sync the un-conflicted version's changes as if they were any other.
 
-## I'm seeing errors about Cython when I try to run my code/import Landlab. It used to be fine.
+### I'm seeing errors about Cython when I try to run my code/import Landlab. It used to be fine.
 
 Very occasionally, local code updates or rebasing can break the compiled code that lives in your local developer's install. _Provided you used to have a fully working Landlab install_, you can fix this by just calling again from the main Landlab local folder
 
@@ -136,10 +136,10 @@ Very occasionally, local code updates or rebasing can break the compiled code th
 
 as described above in the main text. If this is happening when you call this install function rather than when you try to actually run some code/import landlab, see immediately below.
 
-## I see errors about Cython when I try to _install_ Landlab
+### I see errors about Cython when I try to _install_ Landlab
 
 If you see errors referring to Cython when you try to run `python setup.py develop`, it indicates you have a problem with your local compilers. This can happen both the first time you ever try this, or also subsequently, apparently at random. On a mac, check first that you have the free Apple Xcode app (get it from the app store). If you do have it already, typically this means Xcode has updated itself (this can happen automatically without your knowledge!) and needs you to re-authorize its permissions. Open the Xcode app manually, follow the instructions it will give you, then try the install for Landlab again. On a PC? Try updating Anaconda.
 
-## I’m still confused
+### I’m still confused
 
 The Landlab development team will be happy to hear from you. Email one of us or create an issue request and we’ll try to resolve your problem.
