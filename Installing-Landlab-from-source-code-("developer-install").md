@@ -6,10 +6,10 @@ The process breaks down to three parts:
 2. Install the Landlab library from the code; updating the code will automatically update your install.
 3. Periodically, update your local Landlab code from Github to keep up to date with bug fixes, updates etc.
 
-__Note__
+_**Note:**_
+_For dev work, we actively recommend Anaconda over the Enthought Python Distribution, especially on Windows machines. This is because it ships with a working compiler already associated with Python, whereas the EPD does not. On a Mac, this is less important as the Xcode app (available through iTunes) gives you the necessary compilers instead - install it now if you don’t have it! If you choose to use the EPD on a Windows machine, however, you’ll need to install separately either Visual Basic or MinGW and successfully associate them with your Python install. Email the development team if you're really struggling. But unless you’re really invested in Canopy and the EPD, uninstalling it and replacing with Anaconda is probably the more stress-free way to go._
 
-For dev work, we actively recommend Anaconda over the Enthought Python Distribution, especially on Windows machines. This is because it ships with a working compiler already associated with Python, whereas the EPD does not. On a Mac, this is less important as the Xcode app (available through iTunes) gives you the necessary compilers instead - install it now if you don’t have it! If you choose to use the EPD on a Windows machine, however, you’ll need to install separately either Visual Basic or MinGW and successfully associate them with your Python install. Email the development team if you're really struggling. But unless you’re really invested in Canopy and the EPD, uninstalling it and replacing with Anaconda is probably the more stress-free way to go.
-Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling `python setup.py develop` (see section 2).
+_Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling `python setup.py develop` (see section 2)._
 
 # 1. Getting the code from Github
 
@@ -60,9 +60,8 @@ Use the following commands from a terminal of your choice.
 
 **Before you start:** Ensure you have installed with Xcode from the Apple app store (macs) or installed a working C++ compiler on your machine (PCs) before proceeding with your developer install. **You should also update your Python distribution!** For Anaconda, use `conda update --all` (two dashes), and then separately, `conda update setuptools` (the second being essential!) from your terminal.
 
-__Note__
-
-This assumes **you have never put Landlab on your machine before**. If you’ve previously used pip to install Landlab, we recommmend you take that version off first. At a command prompt, use the command: `pip uninstall landlab`. If you're not sure whether you have or not in the past, there's no harm in trying this to check. 
+_**Note:**_
+_This assumes **you have never put Landlab on your machine before**. If you’ve previously used pip to install Landlab, we recommmend you take that version off first. At a command prompt, use the command: `pip uninstall landlab`. If you're not sure whether you have or not in the past, there's no harm in trying this to check._
 
 Now that you have a working copy of the Landlab code on you computer, you need to install it. To install Landlab in developer mode run the following command from the root Landlab folder (it will be landlab with a small l and will contain the file `setup.py`):
 
