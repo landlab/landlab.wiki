@@ -46,7 +46,7 @@ You can clone the fork (that lives on the Github website) locally to your comput
 2. Hit on your account on the left side of the GUI.
 3. This will show you your fork of Landlab. Hit the clone option next to the fork. This will download the Landlab package to your local computer. If you are on a windows machine, this will put Landlab in the Documents/GitHub folder. If you are on a mac, you are given the option of where to put the downloaded Landlab package.
 
-Alternatively, you can also clone your fork in the GUI directly through the website. Navigate to the page for your fork on the web (UserName/landlab) and hit the “Clone in Desktop” button (monitor-with-downward-arrow) on the top/right hand side of the page. Make sure you have the GUI installed and set up on your machine before you try this for the most pain-free results. Also ensure you clone your fork, not the main development version of Landlab (i.e., not the version at github.com/landlab/landlab).
+Alternatively, you can also clone your fork in the GUI directly through the website. Navigate to the page for your fork on the web (UserName/landlab) and hit the “Clone in Desktop” button (monitor-with-downward-arrow) on the top/right hand side of the page. Make sure you have the GUI installed and set up on your machine before you try this for the most pain-free results. Also ensure you clone your fork, not the main development version of Landlab (i.e., the version at github.com/<your_user_name>/landlab, not the version at github.com/landlab/landlab).
 
 **B. Using the command line:**
 
