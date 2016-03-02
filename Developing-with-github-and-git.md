@@ -6,7 +6,9 @@ Your **fork** of Landlab is your starting point for all modifications to the cod
 
 [This](http://rogerdudler.github.io/git-guide/) is a nice, simple guide to the git command line tools. All this functionality is also available through the Github app.
 
-# Making a new branch
+# Branching with git
+
+## Making a new branch
 
 Before making any changes to your code, you should create a new branch.
 
@@ -31,7 +33,7 @@ If changes appear in the master and you want to also have them in your active br
 
 or with the "Update from master" button in the app.
 
-# Pushing changes from your local machine to your fork on Github
+## Pushing changes from your local machine to your fork on Github
 
 If you want to keep your branches on you public GitHub page for Landlab (you probably do) you need to tell git to push changes to your github repo. This is done with the following command:
 
@@ -41,7 +43,7 @@ In the app, the same functionality is achieved by first "publishing" your branch
 
 On your Landlab GitHub page you will now be able to toggle between your various branches to see the code you have committed. The app also lets you see the structure of your branches on your local machine.
 
-# Committing changes and merging branches back in
+## Committing changes and merging branches back in
 
 Changes you make to your code are "saved" in git when you commit them to your branch. Save your files, then at the command line
 
@@ -55,3 +57,11 @@ Once you're happy with your branch, and the code is fully functional again, it's
     > git merge my-branch-name
 
 In the app, create the merge by making a "pull request" using the button in the top right. The process is fairly self explanatory, and provides a preview of whether there will be any conflicts. Once you've created the merge, click through the hyperlink and merge it into the master on the website using the prominent green button. On your local machine, sync your master branch to pick up the changes locally.
+
+# Pulling changes from your fork to the Landlab master fork
+
+Once you've completed whatever modifications you were working on with Landlab, we'd like to incorporate your changes back into the main code of Landlab so everyone can benefit from your enhancements. This is done by creating a **pull request* from your fork into the Landlab master fork. This is basically the inverse process you use to update your fork from the master fork, as described [[here|Installing-Landlab-from-source-code-("developer-install")#3-updating-your-landlab-install]] (but in this case, one of us will review your changes before it gets merged in).
+
+Perform this procedure through the Github website. Go to the github page for your fork, and click the green "New pull request" button at the top. The next page shows you which branch on which fork (the "head") will be merged into which other branch and fork (the "base"). These details should all be correct as shown. There may well be conflicts reported on this page. If there are, consider [[updating your fork from the master fork|Installing-Landlab-from-source-code-("developer-install")#3-updating-your-landlab-install]] before finalising the request. Once you're ready to go, click the next "Create pull request" green button. You'll be redirected to a discussion page for your request, and it will be visible to all of the admins for the main Landlab fork - one of whom will review your changes and actually make the merge (_please don't do this yourself!_). 
+
+If you're confused by this process, just create the request, and one of us will see it and come to help you. You can create comments on your request from the website at any time after you've made it.
