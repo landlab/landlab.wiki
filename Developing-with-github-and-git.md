@@ -1,0 +1,57 @@
+_This information is intended to help users who have [[downloaded the Landlab source code from Github|Installing Landlab from source code ("developer install")]], and intend to develop new components for Landlab, or otherwise make changes to the code base. Here we illustrate a few additional code management techniques using git and Github, which we hope will help you develop for Landlab in a more efficient, faster, more organised way._
+
+If you've installed Landlab from the source code, you've already interacted with the git code management and version control systems, and with Github, which is built onto the basic git framework. However, this same framework offers you powerful ways to organise and track the change you make to the code after install, and to plug any changes you make back into the main code base for Landlab.
+
+Your **fork** of Landlab is your starting point for all modifications to the code. However, you can create _branches_ from your master fork in which you will actually modify code. The great advantage of this system is that you can have several different branches running in parallel, each aiming to complete a particular objective. The master version of the code is not changed until you _merge_ your completed branch back into the master. If you decide that changes you're making are actually unhelpful or redundant, you can easily roll them back - either by individually reverting each committed change, or by deleting the whole branch.
+
+[This](http://rogerdudler.github.io/git-guide/) is a nice, simple guide to the git command line tools. All this functionality is also available through the Github app.
+
+# Making a new branch
+
+Before making any changes to your code, you should create a new branch.
+
+Update your mirror with any upstream changes you don’t have:
+
+    > git fetch upstream
+
+If using git at the command line, make the new branch like this:
+
+    > git branch name-of-branch upstream/master
+    > git checkout name-of-branch
+
+From the Github app, you can do the same thing with the "branching" button in the top line. A nice feature of the app is it shows you graphically how your active branch currently differs from the master branch - when you branched it, and when changes were committed to both branches.
+
+You will probably want to choose a descriptive name for your new branch so that you and others will remember what it is you are intending to do with your branch (for example, bugfix-for-that-major-problem, or add-that-cool-feature).
+
+You can create branches from branches!
+
+If changes appear in the master and you want to also have them in your active branch, you can update your active branch from the master with
+
+    > git pull
+
+or with the "Update from master" button in the app.
+
+# Pushing changes from your local machine to your fork on Github
+
+If you want to keep your branches on you public GitHub page for Landlab (you probably do) you need to tell git to push changes to your github repo. This is done with the following command:
+
+> git push --set-upstream origin name-of-branch
+
+In the app, the same functionality is achieved by first "publishing" your branch (creating it on the github.com central repository), then using the "sync" button.
+
+On your Landlab GitHub page you will now be able to toggle between your various branches to see the code you have committed. The app also lets you see the structure of your branches on your local machine.
+
+# Committing changes and merging branches back in
+
+Changes you make to your code are "saved" in git when you commit them to your branch. Save your files, then at the command line
+
+    > git commit -m "Text describing the changes"
+
+Again, the app provides the same functionality, but with the added bonus that it shows you what the changes you've made since your last commit actually are. Click on the "X Uncommitted Changes" button at the top centre, and see which files have changed and what's happened. Pick the files for which you want to store the changes as part of this commit, type text describing the change in the boxes, then hit "Commit to my-branch-name". If you go to History, you can see a record of all past changes in the branch. You can then use git to travel "back in time" and review what the code was like at any time in the past!
+
+Once you're happy with your branch, and the code is fully functional again, it's time to merge it back into the master. This procedure generally works best if you first pull any changes to the master into your active branch, and resolve any conflicts there (so you don't mess up the master). Once you've done that pull, in git at the command line, make the master your active branch again then _merge_ the branch:
+
+    > git checkout master
+    > git merge my-branch-name
+
+In the app, create the merge by making a "pull request" using the button in the top right. The process is fairly self explanatory, and provides a preview of whether there will be any conflicts. Once you've created the merge, click through the hyperlink and merge it into the master on the website using the prominent green button. On your local machine, sync your master branch to pick up the changes locally.
