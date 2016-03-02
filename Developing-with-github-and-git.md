@@ -35,7 +35,7 @@ or with the "Update from master" button in the app.
 
 If you want to keep your branches on you public GitHub page for Landlab (you probably do) you need to tell git to push changes to your github repo. This is done with the following command:
 
-> git push --set-upstream origin name-of-branch
+    > git push --set-upstream origin name-of-branch
 
 In the app, the same functionality is achieved by first "publishing" your branch (creating it on the github.com central repository), then using the "sync" button.
 
