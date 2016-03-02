@@ -7,8 +7,8 @@
 [[FAQs |FAQs]]
 
 ## Installation
- - [[ Regular install | Installing-Landlab ]]
- - [[ Developer install | Installing-Landlab-from-source-code-("developer-install") ]]
+ - [[ Instructions for a standard install | Installing-Landlab ]]
+ - [[ Installing from source code, "developer install" | Installing-Landlab-from-source-code-("developer-install") ]]
 
 ## Basics of Python
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
