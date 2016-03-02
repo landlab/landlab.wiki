@@ -134,12 +134,12 @@ Very occasionally, local code updates or rebasing can break the compiled code th
 
     > python setup.py develop
 
-as described above in the main text. If this is happening when you call this install function rather than when you try to actually run some code/import landlab, see immediately below.
+as described above in the main text. If this is happening when you call this install function rather than when you try to actually run some code/import Landlab, see immediately below.
 
 ### I see errors about Cython when I try to _install_ Landlab
 
-If you see errors referring to Cython when you try to run `python setup.py develop`, it indicates you have a problem with your local compilers. This can happen both the first time you ever try this, or also subsequently, apparently at random. On a mac, check first that you have the free Apple Xcode app (get it from the app store). If you do have it already, typically this means Xcode has updated itself (this can happen automatically without your knowledge!) and needs you to re-authorize its permissions. Open the Xcode app manually, follow the instructions it will give you, then try the install for Landlab again. On a PC? Try updating Anaconda.
+If you see errors referring to Cython when you try to run `python setup.py develop`, it indicates you have a problem with your local compilers. This can happen both the first time you ever try this, or also subsequently, apparently at random. On a Mac, check first that you have the free Apple Xcode app (get it from the app store). If you do have it already, typically this means Xcode has updated itself (this can happen automatically without your knowledge!) and needs you to re-authorize its permissions. Open the Xcode app manually, follow the instructions it will give you, then try the install for Landlab again. On a PC? Try updating Anaconda.
 
 ### I’m still confused
 
-The Landlab development team will be happy to hear from you. Email one of us or create an issue request and we’ll try to resolve your problem.
+The Landlab development team will be happy to hear from you. Post a question to the [[ Landlab User Group | User-Guide#landlab-user-group]], email one of us, or create an issue request, and we’ll try to resolve your problem.
