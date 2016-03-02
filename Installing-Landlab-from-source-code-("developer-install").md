@@ -2,14 +2,14 @@ If you intend to modify the Landlab code base, including design of new component
 
 The process breaks down to three parts:
 
-1. Fork our code repository on [Github](http://github.com) to give you a copy of the code on your own machine.
-2. Install the Landlab library from the code; updating the code will automatically update your install.
-3. Periodically, update your local Landlab code from Github to keep up to date with bug fixes, updates etc.
+1. [[Fork|Installing-Landlab-from-source-code-("developer-install")#1-getting-the-code-from-github]] our code repository on [Github](http://github.com) to give you a copy of the code on your own machine.
+2. [[Install|Installing-Landlab-from-source-code-("developer-install")#2-installing-landlab-in-developer-mode]] the Landlab library from the code; updating the code will automatically update your install.
+3. Periodically, [[update|Installing-Landlab-from-source-code-("developer-install")#3-updating-your-landlab-install]] your local Landlab code from Github to keep up to date with bug fixes, updates etc.
 
 _**Note:**_
 _For dev work, we actively recommend Anaconda over the Enthought Python Distribution, especially on Windows machines. This is because it ships with a working compiler already associated with Python, whereas the EPD does not. On a Mac, this is less important as the Xcode app (available through iTunes) gives you the necessary compilers instead - install it now if you don’t have it! If you choose to use the EPD on a Windows machine, however, you’ll need to install separately either Visual Basic or MinGW and successfully associate them with your Python install. Email the development team if you're really struggling. But unless you’re really invested in Canopy and the EPD, uninstalling it and replacing with Anaconda is probably the more stress-free way to go._
 
-_Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling `python setup.py develop` (see [[section 2|Installing Landlab from source code ("developer install")#2. Installing Landlab in developer mode]])._
+_Either way, you’ll need a working C++ compiler running alongside Python to be able to perform a full developer install. You’ll see errors referring to [Cython](http://landlab.readthedocs.org/en/latest/coding_style.html#cython) if you don’t have working compiler when calling `python setup.py develop` (see [[section 2|Installing-Landlab-from-source-code-("developer-install")#2-installing-landlab-in-developer-mode]])._
 
 # 1. Getting the code from Github
 
@@ -92,7 +92,7 @@ Through the command prompt, you do this with the following command:
 
     > git fetch upstream
 
-You can't do the equivalent in the github app, but you can do it through the website - though it is a bit more involved. Navigate to the master Landlab fork, [http://github.com/landlab/landlab]. Hit the big green "new pull request" button. Hit the "compare across forks" hyperlink. You now want to set the _base fork_ dropdown menu to your local landlab (`UserName/landlab`), and leave the _head fork_ as it is (`landlab/landlab`). Leave both the _base_ and _compare_ boxes set to `master`, as they should already be. The site will then have a think, then report back to you whether it can perform an automatic merge (in green or yellow, just below the dropdown boxes), and also what the differences between these two versions are (scroll down).
+You can't do the equivalent in the github app, but you can do it through the website - though it is a bit more involved. Navigate to the master Landlab fork, http://github.com/landlab/landlab. Hit the big green "new pull request" button. Hit the "compare across forks" hyperlink. You now want to set the _base fork_ dropdown menu to your local landlab (`UserName/landlab`), and leave the _head fork_ as it is (`landlab/landlab`). Leave both the _base_ and _compare_ boxes set to `master`, as they should already be. The site will then have a think, then report back to you whether it can perform an automatic merge (in green or yellow, just below the dropdown boxes), and also what the differences between these two versions are (scroll down).
 
 Take a quick look at the commits list to reassure yourself you got the "base" and "head" versions the right way round (DH struggles with this every time...). Presuming you got the green "able to merge" dialogue, now just fill in the pull request box with a title (e.g., "updating local Landlab fork from master") and hit "Create pull request". This will take you to a page showing the open request; confirm it and actually perform the code update in your fork by scrolling down and hitting the green "Merge pull request" button. You'll then need to sync your local version with the fork that just updated on the Github servers - easiest through the app, using the "Sync" button in the top right (make sure you're in the local master branch).
 
