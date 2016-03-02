@@ -73,7 +73,7 @@ To uninstall your development version of Landlab (again from the root landlab fo
 
     > python setup.py develop -u
 
-With Landlab uninstalled, you will not longer be able to import Landlab from outside to root folder of your working copy.
+With Landlab uninstalled, you will no longer be able to import Landlab from outside to root folder of your working copy.
 
 ## Testing your install
 
