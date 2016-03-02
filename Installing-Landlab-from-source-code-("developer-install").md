@@ -63,7 +63,7 @@ Use the following commands from a terminal of your choice.
 _**Note:**_
 _This assumes **you have never put Landlab on your machine before**. If you’ve previously used pip to install Landlab, we recommmend you take that version off first. At a command prompt, use the command: `pip uninstall landlab`. If you're not sure whether you have or not in the past, there's no harm in trying this to check._
 
-Now that you have a working copy of the Landlab code on you computer, you need to install it. To install Landlab in developer mode run the following command from the root Landlab folder (it will be landlab with a small `l` and will contain the file `setup.py`):
+Now that you have a working copy of the Landlab code on you computer, you need to install it. To install Landlab in developer mode, navigate to the root Landlab folder (it will be landlab with a small `l` and will contain the file `setup.py`) and run the following command:
 
     > python setup.py develop
 
