@@ -8,7 +8,8 @@
 
 ### Peer-reviewed journal articles
 
-Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. (in review) CellLab-CTS 2015: A Python library for continuous-time stochastic cellular automaton modeling using Landlab. Submitted to _Geoscientific Model Development_, September 2015.
+Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. CellLab-CTS 2015: continuous-time stochastic cellular automaton
+modeling using Landlab. _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf?utm_content=buffera7db6&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer]]
 
 
 ### Peer-reviewed conference proceedings
