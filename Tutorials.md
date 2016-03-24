@@ -23,7 +23,7 @@ A suggested introduction to Landlab follows roughly this order:
 
 Notebook tutorials on Landlab's components include:
 
-* [Flexure](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
+* [Flexure](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
 * [Overland flow](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
 * [Ecohydrology with flat surface](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
 * [Ecohydrology with DEM](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM.ipynb)
