@@ -16,17 +16,17 @@ A short IPython notebook tutorial along with a screencast can be found here (the
 
 A suggested introduction to Landlab follows roughly this order:
 
-* [Introduction to Python and NumPy](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
-* [Introductory fault scarp tutorial](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp/landlab-fault-scarp.ipynb)
-* [Introduction to the model grid object](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/grid_object_demo/grid_object_demo.ipynb)
-* [Introduction to using the Landlab component library](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
+* [Introduction to Python and NumPy](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
+* [Introductory fault scarp tutorial](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fault_scarp/landlab-fault-scarp.ipynb)
+* [Introduction to the model grid object](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/grid_object_demo/grid_object_demo.ipynb)
+* [Introduction to using the Landlab component library](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
 
 Notebook tutorials on Landlab's components include:
 
-* [Flexure](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
-* [Overland flow](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
-* [Ecohydrology with flat surface](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
-* [Ecohydrology with DEM](http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM.ipynb)
+* [Flexure](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
+* [Overland flow](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
+* [Ecohydrology with flat surface](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_domain.ipynb)
+* [Ecohydrology with DEM](http://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM.ipynb)
 
 ### Tutorial-like examples
 
