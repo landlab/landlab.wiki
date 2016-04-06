@@ -410,4 +410,23 @@ all the variables and objects (both grid and component) that you’ve used in yo
 model will still be available in the environment. Thus, you can play with your
 data for as long as you want!
 
+Animating figures
+^^^^^^^^^^^^^^^^^
+
+Due to issues surrounding platform-dependent video codecs, Landlab does not currently
+support native video or animated output. However, numerous effective hacks using free
+third party software can be effective. We recommend saving your figure for animation
+at the desired frame interval using the matplotlib `savefig` command, then
+stitching these images together into a video file externally.
+
+DEJH has had a lot of success doing this in Preview on a Mac (which has the great
+advantage that it is always available). Simply open the first image, goto ``Export...``
+under file, then **while holding down alt** click on the ``Format`` button to gain
+access to a list of extra formats, including ``.gif``. Open your new gif file, also
+in preview, then just drag the remaining image files into the sidebar onto the first
+slide, where they will be appended to the gif as individual frames. Save, and you
+will now have an animated gif of your output (note you'll have to open the file in a
+browser or drag it into Powerpoint to get it to run - for mysterious reasons,
+Preview always opens the frames as images, and cannot show the gif running!).
+
 [[ ← Previous topic: the Landlab Grid | Grid ]] |  [[Next topic: Components → | Components ]]
