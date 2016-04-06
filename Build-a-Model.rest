@@ -416,7 +416,7 @@ Animating figures
 Due to issues surrounding platform-dependent video codecs, Landlab does not currently
 support native video or animated output. However, numerous effective hacks using free
 third party software can be effective. We recommend saving your figure for animation
-at the desired frame interval using the matplotlib `savefig` command, then
+at the desired frame interval using the matplotlib ``savefig`` command, then
 stitching these images together into a video file externally.
 
 DEJH has had a lot of success doing this in Preview on a Mac (which has the great
