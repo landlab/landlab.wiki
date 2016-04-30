@@ -28,15 +28,21 @@ Gradient and flux divergence functions
 Changes to Landlab's built-in gradient and flux-divergence methods include:
 
 1 - You can now choose from a variety of different grid-element combinations (for example, divergence of face-based fluxes at cells)
+
 2 - Names are shortened: `calc_` replaces `calculate_`, `div` replaces `divergence`, and `grad` replaces `gradients`
+
 3 - Names are singular. For example, `calc_grad_at_link` replaces `calculate_gradients_at_links`
+
 4 - Gradient and divergence functions no longer accept or return arrays whose length is equal to the number of *active links* or *core nodes*. Only "complete" sets of elements (all links, all nodes, all faces, etc.) are passed and returned.
+
 5 - Net flux functions: Landlab now provides *net flux* functions. For example, `calc_net_face_flux_at_cells` adds up fluxes around the perimeter of each cell and returns an array of net fluxes, positive outward. These are identical to the corresponding flux-divergence functions except that the net flux is not divided by cell area.
 
 These examples illustrate the naming convention for net-flux and flux-divergence functions:
 
   `calc_net_face_flux_at_cell` - given an array of unit fluxes at the cell faces, calculates and returns the corresponding net flux at each cell
+
   `calc_link_flux_div_at_node` - given an array of unit fluxes at the grid links, calculates and returns the corresponding net flux at each node (with values either zero or unchanged for perimeter nodes, which have no cells)
+
   `calc_active_face_flux_div_at_cell` - given an array of unit fluxes at the cell faces, calculates and returns the flux divergence at each cell, *ignoring any flux values associated with inactive faces*
 
 
