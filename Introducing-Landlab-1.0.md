@@ -36,10 +36,6 @@ Arrays that contain information about how various grid elements use a naming sch
 
   Examples: `link_at_face`, `node_at_cell`, `node_at_link_tail`, `links_at_node`, `faces_at_cell`
 
-Changes in Component Usage
-==========================
-
-[ADD EXPLANATION HERE]
 The word before `_at_` indicates what is being returned: the IDs of links, or nodes, or faces, etc. The word(s) after `_at_` indicate the dimension of the array returned. For example, `grid.link_at_face` contains the IDs of links that are associated with faces. The array length is equal to the number of faces. Element 0 contains the ID of the link that crosses face 0, and so on. A plural word before `_at_`, such as `links_at_node`, indicates that there are multiple values for each element. For example, there are multiple links connected to every grid node (in a raster grid, most nodes have four links).
 
 In general, arrays containing a numerical attribute associated with elements, such as the length of links, are named with the pattern:
@@ -73,4 +69,8 @@ These examples illustrate the naming convention for net-flux and flux-divergence
 
   `calc_active_face_flux_div_at_cell` - given an array of unit fluxes at the cell faces, calculates and returns the flux divergence at each cell, *ignoring any flux values associated with inactive faces*
 
+Changes in Component Usage
+==========================
+
+[ADD EXPLANATION HERE]
 
