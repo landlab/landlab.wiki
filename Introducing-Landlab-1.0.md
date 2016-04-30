@@ -1,13 +1,28 @@
 Landlab 1.0beta will debut on May 12, 2016. This new version—the first official stable release—introduces some powerful new capabilities. It also brings some standardization, which means changes to certain function names and ways of doing things. In order to minimize the impact of these changes on your work, we've provided here a simple guide to some of the major changes.
 
-Quick summary of main changes
-=============================
+Quick summary: how to make your Landlab programs work with version 1.0
+======================================================================
 
+Grid element and attribute names
+--------------------------------
 Old: `link_length`
 
 New: `length_of_link`
 
-[ADD MORE LIKE THIS] 
+(NOTE: `node_x` and `node_y` are still supported, but you can also use ...[TBA])
+
+[ADD MORE LIKE THIS]
+
+Common grid functions
+---------------------
+
+[ADD STUFF]
+
+Creating and running components
+-------------------------------
+
+[ADD STUFF]
+
 
 Changes in function usage and syntax
 ====================================
