@@ -29,9 +29,12 @@ New standardized function usage and syntax
 
 Syntax of grid properties and functions
 ---------------------------------------
-arrays that contain information
-arrays that contain numerical attributes
-grid functions
+
+* arrays that contain information
+
+* arrays that contain numerical attributes
+
+* grid functions
 
 
 Arrays that contain information about how various grid elements use a naming scheme that looks like this:
