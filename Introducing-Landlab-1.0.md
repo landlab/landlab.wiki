@@ -29,14 +29,20 @@ New standardized function usage and syntax
 
 Syntax of grid properties and functions
 ---------------------------------------
+arrays that contain information
+arrays that contain numerical attributes
+grid functions
+
 
 Arrays that contain information about how various grid elements use a naming scheme that looks like this:
 
-  `<element>[s]_at_<element>`
+  `<element(s)>_at_<element>`
 
   Examples: `link_at_face`, `node_at_cell`, `node_at_link_tail`, `links_at_node`, `faces_at_cell`
 
-The word before `_at_` indicates what is being returned: the IDs of links, or nodes, or faces, etc. The word(s) after `_at_` indicate the dimension of the array returned. For example, `grid.link_at_face` contains the IDs of links that are associated with faces. The array length is equal to the number of faces. Element 0 contains the ID of the link that crosses face 0, and so on. A plural word before `_at_`, such as `links_at_node`, indicates that there are multiple values for each element. For example, there are multiple links connected to every grid node (in a raster grid, most nodes have four links).
+The word before `_at_` indicates what is being returned: the IDs of links, or nodes, or faces, etc. A plural word before `_at_`, such as `links_at_node`, indicates that there are multiple values for each element. For example, there are multiple links connected to every grid node (in a raster grid, most nodes have four links).
+
+The word(s) after `_at_` indicate the dimension of the array returned. For example, `grid.link_at_face` contains an array of the IDs of a link associated with a face. The array length is equal to the number of faces. Element 0 contains the ID of the link that crosses face 0, and so on. 
 
 In general, arrays containing a numerical attribute associated with elements, such as the length of links, are named with the pattern:
 
@@ -49,7 +55,7 @@ Grid functions that return arrays of information have names that hint at the com
 Gradient and flux divergence functions
 ----------------------------------------
 
-Changes to Landlab's built-in gradient and flux-divergence methods include:
+New functionality in Landlab's built-in gradient and flux-divergence methods include:
 
 1 - You can now choose from a variety of different grid-element combinations (for example, divergence of face-based fluxes at cells)
 
