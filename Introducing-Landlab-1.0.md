@@ -24,7 +24,7 @@ Creating and running components
 [ADD STUFF]
 
 
-Changes in function usage and syntax
+New standardized function usage and syntax
 ====================================
 
 Syntax of grid properties and functions
