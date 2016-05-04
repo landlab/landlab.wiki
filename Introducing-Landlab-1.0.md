@@ -116,6 +116,6 @@ All this means that all of the following are possible ways to instantiate a comp
 
 The old run methods still exist inside many components, but we encourage migration to this new standardised format.
 
-4 - 'run_one_step()` never returns anything. There is no need; the grid object will already have been updated as necessary.
+4 - `run_one_step()` never returns anything. There is no need; the grid object will already have been updated as necessary.
 
 5 - All components should now have comprehensive and up-to-date documentation. View it on the website, or in an interactive python session use either `help(MyComponent)` or `MyComponent?`.
