@@ -80,5 +80,42 @@ These examples illustrate the naming convention for net-flux and flux-divergence
 Changes in Component Usage
 ==========================
 
-[ADD EXPLANATION HERE]
+Components are now standardised across Landlab, eliminating the numerous inconsistencies that existed before. This standardisation is as follows:
 
+1 - All component classes can now be imported directly from `landlab.components`, e.g.:
+
+  `from landlab.components import FlowRouter`
+
+2 - All components are now instantiated using the same signature. The first argument is the ModelGrid. Subsequent arguments are the keywords to provide the input parameters needed by the component, and any other flags.
+
+Components no longer take an input file, per se. Rather, in keeping with the spirit of numpy, the necessary input parameters are passed as keywords. This has several advantages, including allowing explicit default values to be present, and clear to the user, and also allowing dynamic Python objects (e.g., an existing array of values) to be passed in as arguments. Note however that it is still possible (and indeed encouraged) to use an input file, but now you will need to turn it into a python dictionary before passing it to the component.
+
+This construction format will be listed explicitly in the documentation. Try `help(MyComponent)` in an interactive session to see it, or look it up online.
+
+For the moment, many components are back compatible with the old ways of doing things, but this is deprecated functionality and no longer documented. It may disappear entirely in future releases.
+
+All this means that all of the following are possible ways to instantiate a component:
+
+    >>> from landlab.components import FastscapeEroder
+    >>> from landlab import RasterModelGrid, ModelParameterDictionary
+    >>> mg = RasterModelGrid((4, 5), 1.)
+    >>> sp1 = FastscapeEroder(mg, K_sp=1.e-6)  # the minimum information needed, passed by hand, OR
+    >>> sp2 = FastscapeEroder(mg, K_sp=np.random.rand(20.), m_sp=0.5, n_sp=1.,
+    ...                       threshold_sp=0., rainfall_intensity=1.)  # note the array, OR
+    >>> myparamdict = ModelParameterDictionary('my_input_file.txt', auto_type=True)
+    >>> sp3 = FastscapeEroder(mg, **myparamdict)  # note the "**". Necessary args come from the dict
+    >>> sp4 = FastscapeEroder(mg, 'my_input_file.txt')  # still works in many cases, but DEPRECATED
+
+
+3 - All components now have a "run method" with the standardised name `run_one_step`. The first argument is always the timestep, dt, if needed by the component. Subsequent arguments may be present as flags to control run behaviour. As an example:
+
+    >>> sp = FastscapeEroder(mg, K_sp=1.e-6)
+    >>> dt = 1000.
+    >>> for i in range(100):  # 100 ka of erosion
+    ...     sp.run_one_step(dt)
+
+The old run methods still exist inside many components, but we encourage migration to this new standardised format.
+
+4 - 'run_one_step()` never returns anything. There is no need; the grid object will already have been updated as necessary.
+
+5 - All components should now have comprehensive and up-to-date documentation. View it on the website, or in an interactive python session use either `help(MyComponent)` or `MyComponent?`.
