@@ -1,6 +1,6 @@
 Landlab 1.0beta will debut on May 12, 2016. This new version—the first official stable release—introduces some powerful new capabilities. It also brings some standardization, which means changes to certain function names and ways of doing things. In order to minimize the impact of these changes on your work, we've provided here a simple guide to some of the major changes.
 
-##Quick summary: how to make your Landlab programs work with version 1.0
+##Quick summary: how to make your Landlab programs work with version 1.0beta
 
 ###Grid element and attribute names
 
@@ -29,14 +29,16 @@ New standardized function usage and syntax
 Syntax of grid properties and functions
 ---------------------------------------
 
-* arrays that contain information
+Data associated with Landlab grids include:
+
+* arrays that contain information about connections among grid elements
 
 * arrays that contain numerical attributes
 
 * grid functions
 
 
-Arrays that contain information about how various grid elements use a naming scheme that looks like this:
+Arrays that contain information about how various grid elements now use a naming scheme that looks like this:
 
   `<element(s)>_at_<element>`
 
@@ -59,7 +61,11 @@ Gradient and flux divergence functions
 
 New functionality in Landlab's built-in gradient and flux-divergence methods include:
 
-1 - You can now choose from a variety of different grid-element combinations (for example, divergence of face-based fluxes at cells)
+1 - The primary gradient-calculation function (for scalar quantities defined on nodes) is now `calc_grad_at_link`. This replaces the previous functions `calculate_gradients_at_active_links` and `calculates_gradients_at_links`.
+
+2 - `calc_grad_at_link` returns gradient values at **all** links, not just active links. In general, Landlab's grid functions now only operate with "complete" sets of grid elements. They will neither accept nor return partial sets of a given element type (such as active or inactive links, core or boundary nodes, etc.).
+
+
 
 2 - Names are shortened: `calc_` replaces `calculate_`, `div` replaces `divergence`, and `grad` replaces `gradients`
 
