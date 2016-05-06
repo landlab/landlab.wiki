@@ -14,7 +14,13 @@ New: `length_of_link`
 
 ### Common grid functions
 
-[ADD STUFF]
+Old: `calculate_gradients_at_active_links`, `calculate_gradients_at_links`
+
+New: `calc_grad_at_link` (input is node-based array or field name; output is a link-based array [**not** just active links])
+
+Old: `calculate_flux_divergence_at_nodes`
+
+New: `calc_flux_div_at_node` (input is a *link-based array* [**not** just active links])
 
 ### Creating and running components
 
