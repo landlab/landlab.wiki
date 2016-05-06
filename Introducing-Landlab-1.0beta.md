@@ -65,23 +65,17 @@ New functionality in Landlab's built-in gradient and flux-divergence methods inc
 
 2 - `calc_grad_at_link` returns gradient values at **all** links, not just active links. In general, Landlab's grid functions now only operate with "complete" sets of grid elements. They will neither accept nor return partial sets of a given element type (such as active or inactive links, core or boundary nodes, etc.).
 
+3 - The primary divergence operation function is now `calc_flux_div_at_node`. This replaces `calculate_flux_divergence_at_nodes`. Note that it accepts an array (or grid field name) with flux values defined on **all links** (not just active links). Alternatively, if you provide an array (or grid field name) with a length equal to the number of cell faces, it assumes that these represent flux vectors aligned with the links that cross the faces.
 
+4 - In general, previous function names that began with `calculate_` have been shortened to `calc_`. Similarly, names involving `_gradient_` are shortened to `_grad_`, and those involving `_divergence_` are shortened to `_div_`.
 
-2 - Names are shortened: `calc_` replaces `calculate_`, `div` replaces `divergence`, and `grad` replaces `gradients`
+3 - Names are singular. For example, `calc_grad_at_link` replaces `calculate_gradients_at_links`, even though the function returns a value for *every* link.
 
-3 - Names are singular. For example, `calc_grad_at_link` replaces `calculate_gradients_at_links`
+4 - Landlab now provides a *net flux* function: `calc_net_flux_at_node` adds up fluxes around the perimeter of each cell, essentially performing a numerical line integral. Values at perimeter nodes (which do not have corresponding cells) are either set to zero, or (if the user passes in an array to hold the result) are left unchanged. The function `calc_net_flux_at_node` is identical to `calc_flux_div_at_node except that the net flux is not divided by cell area.
 
-4 - Gradient and divergence functions no longer accept or return arrays whose length is equal to the number of *active links* or *core nodes*. Only "complete" sets of elements (all links, all nodes, all faces, etc.) are passed and returned.
+5 - Stay tuned for equivalent functions that calculates the gradient along **faces**, and net flux and flux divergence within **patches** (with the resulting values tied to **corners**). These will appear in a future version, and will be named: `calc_grad_at_face`, `calc_net_flux_at_corner`, and `calc_flux_div_at_corner`.
 
-5 - Net flux functions: Landlab now provides *net flux* functions. For example, `calc_net_face_flux_at_cells` adds up fluxes around the perimeter of each cell and returns an array of net fluxes, positive outward. These are identical to the corresponding flux-divergence functions except that the net flux is not divided by cell area.
-
-These examples illustrate the naming convention for net-flux and flux-divergence functions:
-
-  `calc_net_face_flux_at_cell` - given an array of unit fluxes at the cell faces, calculates and returns the corresponding net flux at each cell
-
-  `calc_link_flux_div_at_node` - given an array of unit fluxes at the grid links, calculates and returns the corresponding net flux at each node (with values either zero or unchanged for perimeter nodes, which have no cells)
-
-  `calc_active_face_flux_div_at_cell` - given an array of unit fluxes at the cell faces, calculates and returns the flux divergence at each cell, *ignoring any flux values associated with inactive faces*
+For more information and examples about the new **grad** and **div** functions, see the entries in the Reference manual for gradient functions and divergence functions.
 
 Changes in Component Usage
 ==========================
