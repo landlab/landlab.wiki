@@ -12,22 +12,18 @@ New: `length_of_link`
 
 [ADD MORE LIKE THIS]
 
-Common grid functions
----------------------
+### Common grid functions
 
 [ADD STUFF]
 
-Creating and running components
--------------------------------
+### Creating and running components
 
 [ADD STUFF]
 
 
-New standardized function usage and syntax
-====================================
+## New standardized function usage and syntax
 
-Syntax of grid properties and functions
----------------------------------------
+### Syntax of grid properties and functions
 
 Data associated with Landlab grids include:
 
@@ -56,8 +52,7 @@ In general, arrays containing a numerical attribute associated with elements, su
 
 Grid functions that return arrays of information have names that hint at the complexity of the underlying computation. In general, names that simply describe a property or attribute, such as `length_of_link`, have minimum computational cost. Often they either simply provide an existing array, or compute the values once but retain them thereafter so that no further cost is incurred on future calls (though creating the array may have an extra memory cost). More computationally expensive functions, such that require one or more multiple floating-point operations at each grid element, have the prefix `calc_`. For example, `calc_grad_at_link` performs a subtraction and division operation at each grid link.
 
-Gradient and flux divergence functions
-----------------------------------------
+## Gradient and flux divergence functions
 
 New functionality in Landlab's built-in gradient and flux-divergence methods include:
 
@@ -77,8 +72,7 @@ New functionality in Landlab's built-in gradient and flux-divergence methods inc
 
 For more information and examples about the new **grad** and **div** functions, see the entries in the Reference manual for gradient functions and divergence functions.
 
-Changes in Component Usage
-==========================
+## Changes in Component Usage
 
 Components are now standardised across Landlab, eliminating the numerous inconsistencies that existed before. This standardisation is as follows:
 
