@@ -132,6 +132,26 @@ How do I modify boundary conditions for part of the grid where I know the coordi
 
 See http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/boundary_conds/set_BCs_from_xy.ipynb.
 
+I am having trouble installing Landlab on Ubuntu without Anaconda. What is the fix?
+--------------------------------------------------------------------------------------
+Andy Wickert (5/16) suggests the following: 
+
+"The version of setuptools that comes standard on Ubuntu is out-of-date with respect to Landlab's Cython code. Here is the fix:"
+
+.. code-block:: python
+
+    sudo apt-get install python-setuptools # if you don't have it already
+    sudo easy_install pip
+    sudo apt-get remove python-setuptools
+    pip install setuptools # add "--upgrade" if needed
+
+And then you can cd to landlab and this works:
+
+.. code-block:: python
+
+    python setup.py develop
+
+
 How do I keep in touch with Landlab developments?
 --------------------------------------------------------------------------------------
 
