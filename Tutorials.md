@@ -19,8 +19,9 @@ A suggested introduction to Landlab follows roughly this order:
 * [Introduction to Python and NumPy](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
 * [Introduction to Landlab: example model of fault-scarp degradation](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fault_scarp/landlab-fault-scarp.ipynb)
 * [Introduction to the model grid object](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/grid_object_demo/grid_object_demo.ipynb)
-* [Using the gradient and flux-divergence functions](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/gradient_and_divergence/gradient_and_divergence.ipynb)
 * [Introduction to using the Landlab component library](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
+* [Using the gradient and flux-divergence functions](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/gradient_and_divergence/gradient_and_divergence.ipynb)
+* [Mapping values from nodes to links](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/mappers/mappers.ipynb)
 * [How to write a Landlab component](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb)
 
 Notebook tutorials on Landlab's components include:
