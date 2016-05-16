@@ -36,4 +36,8 @@ Notebook tutorials on Landlab's components include:
 
 ### User tutorials
 
+* [Introduction to setting boundary conditions on a raster](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/boundary_conds/set_BCs_on_raster_perimeter_unexpanded.ipynb)
+* [Illustration of helper functions to set watershed boundary conditions on a raster]
+(https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/boundary_conds/set_watershed_BCs_raster_unexpanded.ipynb)
+
 If you write a Landlab tutorial or Gist, please add a link to it here:
