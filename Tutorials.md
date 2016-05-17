@@ -38,6 +38,8 @@ Notebook tutorials on Landlab's components include:
 
 ### User tutorials
 
+* [How to read DEM data into a raster grid]
+(https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/reading_dem_into_landlab/reading_dem_into_landlab_unexpanded.ipynb)
 * [Introduction to setting boundary conditions on a raster](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/boundary_conds/set_BCs_on_raster_perimeter_unexpanded.ipynb)
 * [Illustration of helper functions to set watershed boundary conditions on a raster]
 (https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/boundary_conds/set_watershed_BCs_raster_unexpanded.ipynb)
