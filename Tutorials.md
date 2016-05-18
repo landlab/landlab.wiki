@@ -22,7 +22,8 @@ A suggested introduction to Landlab follows roughly this order:
 * [Introduction to Landlab: example model of fault-scarp degradation](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fault_scarp/landlab-fault-scarp.ipynb)
 * [Introduction to the model grid object](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/grid_object_demo/grid_object_demo.ipynb)
 * [Introduction to Landlab data fields](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fields/working_with_fields.ipynb)
-* [Introduction to plotting output with Landlab](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/landlab/landlab-plotting.ipynb)
+* [Introduction to plotting output with Landlab]
+(https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/plotting/landlab-plotting.ipynb)
 * [Introduction to using the Landlab component library](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
 * [Using the gradient and flux-divergence functions](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/gradient_and_divergence/gradient_and_divergence.ipynb)
 * [Mapping values from nodes to links](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/mappers/mappers.ipynb)
