@@ -21,9 +21,13 @@ A suggested introduction to Landlab follows roughly this order:
 * [Introduction to Python and NumPy](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/python_intro/Python_intro.ipynb)
 * [Introduction to Landlab: example model of fault-scarp degradation](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fault_scarp/landlab-fault-scarp.ipynb)
 * [Introduction to the model grid object](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/grid_object_demo/grid_object_demo.ipynb)
+* [Introduction to Landlab data fields](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fields/working_with_fields.ipynb)
+* [Introduction to plotting output with Landlab](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/landlab/landlab-plotting.ipynb)
 * [Introduction to using the Landlab component library](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
 * [Using the gradient and flux-divergence functions](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/gradient_and_divergence/gradient_and_divergence.ipynb)
 * [Mapping values from nodes to links](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/mappers/mappers.ipynb)
+* [Setting boundary conditions on Landlab grids (several tutorials)](https://nbviewer.jupyter.org/github/landlab/tutorials/tree/master/boundary_conds/)
+* [reading DEMs into Landlab](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/reading_dem_into_landlab/reading_dem_into_landlab.ipynb)
 * [How to write a Landlab component](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb)
 
 Notebook tutorials on Landlab's components include:
