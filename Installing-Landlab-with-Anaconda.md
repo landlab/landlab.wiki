@@ -108,13 +108,25 @@
   </p>
 
   <p>
-    Now to install Landlab! Enter the following command:
+    Now to install Landlab! You can either install with the conda or the pip package managers. Try to remember which you choose to avoid confusion when updating later! (If you installed landlab prior to May 19th 2016, you will have used pip).
   </p>
 
   <p>
+    Type either (for conda install):
     <code>
-      > pip install landlab
+      > conda install landlab -c landlab
     </code>
+  </p>
+
+  <p>
+    ...or (for pip install):
+    <code>
+      > pip install landlab==1.0.0b1
+    </code>
+  </p>
+
+  <p>
+    NB: Landlab is currently running on our version 1 beta. These install instructions will be simplified a little once we move beyond beta!
   </p>
 
   <h3>Test Landlab install</h3>
