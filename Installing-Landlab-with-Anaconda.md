@@ -108,7 +108,7 @@
   </p>
 
   <p>
-    Now to install Landlab! You can either install with the conda or the pip package managers. Try to remember which you choose to avoid confusion when updating later! (If you installed landlab prior to May 19th 2016, you will have used pip).
+    Now to install Landlab! You can either install with the conda or the pip package managers. Conda is recommended, as it reduces the chances of versioning conflicts. Try to remember which you choose to avoid confusion when updating later! (If you installed landlab prior to May 19th 2016, you will have used pip).
   </p>
 
   <p>
@@ -148,8 +148,8 @@
   </p>
 
    <p>
-     The version number is changing rapidly at this point, but it should be
-     something higher than 0.2.0.
+     The version number should be greater than 1. At time of writing, the
+     most up to date release was 1.0.0-beta.1.
    </p>
 
    <p>
