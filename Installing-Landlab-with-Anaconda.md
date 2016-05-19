@@ -117,20 +117,6 @@
     </code>
   </p>
 
-  <p>
-    <b> Known issues for PC installs.</b> As of Early March 2016, the PC version
-        of Anaconda installs scipy version 0.17.0. <i>As of this time, Landlab
-        does not support this version</i>. Before installing Landlab, tell
-        Anaconda to downgrade its scipy version with <code>conda install
-        scipy=0.16.0</code>. A second issue is that you will likely need a small
-        additional piece of software to allow you to compile the parts of
-        Landlab written in Cython. If you see the error <i>error: MS VisualC++
-        9.0 is required (Unable to find vcvarsall.bat)</i>, go to the Microsoft
-        website that the error message tells you to, and download the required
-        additional software. This should enable you to install without further
-        issues.
-  </p>
-
   <h3>Test Landlab install</h3>
 <p> Once Landlab has been successfully installed, on the
     Python shell line, check to make sure it is up-to-date (note that those are
