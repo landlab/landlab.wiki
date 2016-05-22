@@ -18,6 +18,7 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 
 
 ### Conference presentations
+####2016
 
 Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Integrating a 2-D hydrodynamic model into the Landlab modeling framework. Paper presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-086]] 
 
@@ -32,11 +33,15 @@ Gasparini, N.M., Adams, J.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Istanbul
 
 Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E., Hutton, E.W.H., and Knuth, J.S. (2016) Landlab: A Python library for building and coupling 2D numerical models. Paper presented at the SI2 Principal Investigators Meeting, Arlington, VA, Feb 2016. [[poster on SuaVE | http://maxim.ucsd.edu/suave/index.html?file=si2n.cxml]] | [[poster | images/si2pi_landlab_poster_tucker.jpg]] | [[download poster | images/si2pi_landlab_poster_tucker.pdf]]
 
+####2015
+
 Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1I4uLgN]]  | [[poster | images/Adams_2015_AGUPoster_H13C-1542.jpg]] | [[ video | https://www.youtube.com/watch?v=4Ltr6HRUrQI ]]
 
 Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2015) Elevation Control on Vegetation Organization in a Semiarid Ecosystem in Central New Mexico. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1NPAuY5]] | [[poster | images/Sai_AGU_2015.jpg]]
 
 Strauch, R., Istanbulluoglu, E., and Nudurupati, S.S. (2015) Landslide Hazard from Coupled Inherent and Dynamic Probabilities. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1P5ct05]]
+
+####2014
 
 Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Exploring Post-Wildfire Hydrologic Response in Central Colorado Using Field Observations and the Landlab Modeling Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014. [[abstract | http://bit.ly/1ShbZ9d]] | [[poster | images/Adams_AGU_2014_Poster_small.jpg]]
 
@@ -51,6 +56,8 @@ Tucker, G.E., Hobley, D.E.J., and McCoy, S.W. (2014) A model for the geomorphic 
 Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Modeling critical-zone processes with Landlab. Paper presented at Critical Zone Observatories Annual Meeting, Fish Camp, California, Sept 2014.
 
 Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2014) Modeling hydrologic and erosional responses of landscapes to fire using the Landlab modeling environment. 2014: Community Surface Dynamics Modeling System Annual Meeting, Boulder, Colorado, May 2014. [[abstract | http://bit.ly/1RkIK55]] | [[poster | http://bit.ly/1RkIT8y]]
+
+####2013
 
 Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2013) Modeling wildfire and hydrologic response to global climate change using the Landlab numerical model. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2013. [[abstract | http://bit.ly/1UNcDJ9]]
 
