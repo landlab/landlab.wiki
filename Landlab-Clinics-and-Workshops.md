@@ -10,6 +10,4 @@
 
 Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, N.M., and Istanbulluoglu, E.
 
-Cinic presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016
-
-[[slides for download | images/landlab_clinic_csdms_may2016.pdf ]]
+Cinic presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016 [[slides for download | images/landlab_clinic_csdms_may2016.pdf ]]
