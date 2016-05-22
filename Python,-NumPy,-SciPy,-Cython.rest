@@ -29,7 +29,7 @@ If you’re already familiar with Matlab, you will probably feel at home with Py
 
 Python’s indexing is inclusive at the start and exclusive at the end (in contrast to Matlab). For example, in Python
 
->>> numpy.arange(0,100)
+>>> numpy.arange(0, 100)
     
 will give an array of 100 numbers, starting at 0 and ending at 99.
     
@@ -68,11 +68,11 @@ In particular, it can be very tempting to use loops to apply a condition over a 
 
 >>> for i in myarray:
         if i < 0:
-            i=0
+            i = 0
             
 which will be really slow. Do this:
 
->>> myarray[myarray<0] = 0
+>>> myarray[myarray < 0] = 0
 
 There is much more information about writing efficient NumPy code online. For example, `UW's astronomy department has a great online intro <http://www.astro.washington.edu/users/vanderplas/Astr599/notebooks/11_EfficientNumpy>`_.
 We also strongly recommend the book “High Performance Python” by Gorelick and Ozsvald, published by O’Reilly, if you’re looking for a more comprehensive treatment.
