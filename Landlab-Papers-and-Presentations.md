@@ -6,19 +6,19 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
-### Peer-reviewed journal articles
+## Peer-reviewed journal articles
 
 Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. CellLab-CTS 2015: continuous-time stochastic cellular automaton
 modeling using Landlab. _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf?utm_content=buffera7db6&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer]]
 
 
-### Peer-reviewed conference proceedings
+## Peer-reviewed conference proceedings
 
 Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tucker, G.E., and Istanbulluoglu, E. (2014) Landlab: Sustainable Software Development in Practice. Proceedings of 2nd Workshop on Sustainable Software for Science: Practice and Experiences.  [[paper | https://figshare.com/articles/Landlab_Sustainable_Software_Development_in_Practice/1097629]]
 
 
-### Conference presentations
-####2016
+## Conference presentations
+###2016
 
 Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Integrating a 2-D hydrodynamic model into the Landlab modeling framework. Paper presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-086]] 
 
