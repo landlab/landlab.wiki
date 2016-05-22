@@ -24,9 +24,9 @@ Typically, a driver file will consist of six distinct sections:
 
 * **Import** the Python and Landlab libraries you’ll need to run your model
 * **Instantiate** the Landlab elements (grid and, if using them, components)
-* **Load** any necessary data into the grid fields 
-* Set the **boundary conditions** 
-* **Run** the model, typically by creating a for loop or using a Landlab generator (see below) 
+* **Load** any necessary data into the grid fields
+* Set the **boundary conditions**
+* **Run** the model, typically by creating a for loop or using a Landlab generator (see below)
 * **Finalize** and handle the data (e.g., plot, export)
 
 Beyond the driver, if you’re using Landlab components, you’ll probably also need
@@ -47,8 +47,8 @@ off-the-shelf library of pre-designed process descriptions that you can use in
 your drivers. We call these process simulators Landlab **components**. The
 intention is that each component be:
 
-* Plug-and-play 
-* Interoperable with all other components 
+* Plug-and-play
+* Interoperable with all other components
 * Implementable in your driver in only one or two lines of code
 
 By no means is using the component library necessary or even always
@@ -60,25 +60,25 @@ descriptions.
 
 At the time of writing, the existing library contains the following components:
 
-* Detachment limited/stream power channel incision 
-* Transport limited channel incision 
-* Linear (hillslope) diffusion 
-* Nonlinear hillslope diffusion D8/Dn (D8 generalized to Voronoi) flow routing 
+* Detachment limited/stream power channel incision
+* Transport limited channel incision
+* Linear (hillslope) diffusion
+* Nonlinear hillslope diffusion D8/Dn (D8 generalized to Voronoi) flow routing
 * Simple and not-so-simple crustal flexure
-* A simple fire simulator 
+* A simple fire simulator
 * A thin-ice glacial approximation
-* Precipitation/evapotranspiration 
+* Precipitation/evapotranspiration
 * A relatively simple router for overland flow
-* A radiative intensity calculator 
+* A radiative intensity calculator
 * A generalized framework for cellular automata
 * A hillslope particle cellular automaton
 * A storm-rainfall generator
 
 And under active development are:
 
-* A vegetation cellular automaton 
-* An impact cratering simulator 
-* Divergent and mixed convergent-divergent flow routers 
+* A vegetation cellular automaton
+* An impact cratering simulator
+* Divergent and mixed convergent-divergent flow routers
 * A deltaic simulator
 
 Note that not all components will run under all conditions, but any
@@ -109,29 +109,29 @@ Landlab handles a lot like NumPy, and like NumPy you’ll need to import the
 various libraries and functions that you’ll want to use. At the very least, we
 suspect you’ll need from outside Landlab:
 
-* *NumPy* itself 
+* *NumPy* itself
 * rudimentary Pylab plotting routines: *plot*, *show*, *figure*
 
 Also useful can be:
 
-* the Python module *time*, to time various parts of your code elements 
+* the Python module *time*, to time various parts of your code elements
 * from *SciPy*, the scientific computing library. Lots of useful methods (e.g., matrix solutions, curve fitting) can be found in here, to avoid reinventing the wheel.
 
 From inside Landlab, you’ll also need:
 
-* A **grid** class—choose from `landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_, `landlab.grid.voronoi.VoronoiDelaunayGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_, or some of the more specialized classes 
-* Any **components** you want to run 
+* A **grid** class—choose from `landlab.grid.raster.RasterModelGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid>`_, `landlab.grid.voronoi.VoronoiDelaunayGrid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.voronoi.VoronoiDelaunayGrid>`_, or some of the more specialized classes
+* Any **components** you want to run
 * Any Landlab **utilities** you need, such as plotters (`landlab.plot.imshow.imshow_node_grid <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.plot.imshow.imshow_node_grid>`_) or **io** functions
 
 A specific example might be:
 
 .. code-block:: python
 
-    import numpy as np 
-    from pylab import show, figure, plot 
-    import time 
-    from landlab import RasterModelGrid 
-    from landlab.components.flow_routing import FlowRouter 
+    import numpy as np
+    from pylab import show, figure, plot
+    import time
+    from landlab import RasterModelGrid
+    from landlab.components.flow_routing import FlowRouter
     from landlab.plot.imshow import imshow_node_grid
 
 2. Instantiate objects
@@ -158,7 +158,7 @@ An example might be:
 
 .. code-block:: python
 
-    mg = RasterModelGrid((10, 10), (1., 2.))  # 100 nodes, dy=1., dx=2. 
+    mg = RasterModelGrid((10, 10), (1., 2.))  # 100 nodes, dy=1., dx=2.
     fr = FlowRouter(mg, './params.txt') # this assumes params.txt is in the current directory
 
 3. Load/create data in fields
@@ -182,13 +182,13 @@ the above cases:
 
 .. code-block:: python
 
-    mg = RasterModelGrid((10, 10), 1.)  # make a grid 
-    z = np.zeros(100, dtype=float)  # make a flat surface, elev 0 
-    # or… 
-    z = mg.node_y*0.01  # a flat surface dipping shallowly south 
-    # add a little noise to the surface: 
-    z += np.random.rand(100.)/10000. 
-    # create the field: 
+    mg = RasterModelGrid((10, 10), 1.)  # make a grid
+    z = np.zeros(100, dtype=float)  # make a flat surface, elev 0
+    # or…
+    z = mg.node_y*0.01  # a flat surface dipping shallowly south
+    # add a little noise to the surface:
+    z += np.random.rand(100.)/10000.
+    # create the field:
     mg.add_field('node', 'topographic__elevation', z, units='m')
 
 Alternatively, we can use the specialized Landlab function
@@ -198,9 +198,9 @@ to import an ascii raster that can be output from ARC. Note this function both
 creates the grid for you and loads the data as a field if you provide ``name``.
 If not, you’ll have to load the data output (*z*, below) manually::
 
-    >>> from landlab.io import read_esri_ascii 
-    >>> mg, z = read_esri_ascii('my_ARC_output.asc', name='topographic__elevation') 
-    >>> np.all(mg.at_node['topographic__elevation'] == z) 
+    >>> from landlab.io import read_esri_ascii
+    >>> mg, z = read_esri_ascii('my_ARC_output.asc', name='topographic__elevation')
+    >>> np.all(mg.at_node['topographic__elevation'] == z)
     True
 
 Note that if you don’t want to use any Landlab components, you can continue to
@@ -217,7 +217,7 @@ pre-existing imported data, this is very straightforward using the built in
 RasterModelGrid functions. For a raster where only the edges are to be boundary
 nodes::
 
-    >>> mg.set_fixed_value_boundaries_at_grid_edges(False, True, False, True) 
+    >>> mg.set_fixed_value_boundaries_at_grid_edges(False, True, False, True)
     >>> mg.set_closed_boundaries_at_grid_edges(True, False, True, False)
 
 This will give a grid with fixed value boundaries at the left and right edges,
@@ -238,18 +238,18 @@ Fortunately, Landlab uses some Python magic to make sure that when you update,
 for example, the status of a node, the statuses of attached links and cells
 change concomitantly. For example::
 
-    >>> # import the BC values we'll need: 
-    >>> from landlab import FIXED_LINK, FIXED_GRADIENT_BOUNDARY 
-    >>> # find the ID of the lowest elevation core node. 
-    >>> # we'll make this a fixed gradient outlet: 
-    >>> outlet_id = mg.core_nodes[np.argmin(mg.at_node['topographic__elevation'][mg.core_nodes])] 
-    >>> # show there are no FIXED_LINK boundary conditions in the grid yet: 
-    >>> np.any(mg.status_at_link==FIXED_LINK) 
-    False 
-    >>> # update the outlet node: 
-    >>> mg.status_at_node[outlet_id] = FIXED_VALUE_BOUNDARY 
-    >>> np.any(mg.status_at_link==FIXED_LINK) 
-    True 
+    >>> # import the BC values we'll need:
+    >>> from landlab import FIXED_LINK, FIXED_GRADIENT_BOUNDARY
+    >>> # find the ID of the lowest elevation core node.
+    >>> # we'll make this a fixed gradient outlet:
+    >>> outlet_id = mg.core_nodes[np.argmin(mg.at_node['topographic__elevation'][mg.core_nodes])]
+    >>> # show there are no FIXED_LINK boundary conditions in the grid yet:
+    >>> np.any(mg.status_at_link==FIXED_LINK)
+    False
+    >>> # update the outlet node:
+    >>> mg.status_at_node[outlet_id] = FIXED_VALUE_BOUNDARY
+    >>> np.any(mg.status_at_link==FIXED_LINK)
+    True
     >>> # the corresponding link has been automatically updated.
 
 5. Run the model
@@ -263,18 +263,18 @@ while statement, either:
 
 .. code-block:: python
 
-    dt = 10. 
-    for tstep in xrange(100): 
+    dt = 10.
+    for tstep in xrange(100):
         #...do the thing for one timestep dt
 
 or:
 
 .. code-block:: python
 
-    dt = 10. 
-    accumulated_time = 0. 
-    while accumulated_time<1000.: 
-        #...do the thing for one timestep dt 
+    dt = 10.
+    accumulated_time = 0.
+    while accumulated_time<1000.:
+        #...do the thing for one timestep dt
         accumulated_time += dt
 
 Both produce 1000 time units of run, with an explicit timestep of 10. Notice
@@ -293,17 +293,17 @@ This means producing a storm series in Landlab is also very easy:
 .. code-block:: python
 
     from landlab.components.uniform_precip import PrecipitationDistribution
-    time_to_run = 500000. 
+    time_to_run = 500000.
     precip_perturb = PrecipitationDistribution(input_file=input_file_string, total_t=time_to_run)
-    for (interval_duration, rainfall_rate) in precip_perturb.yield_storm_interstorm_duration_intensity(): 
-        if rainfall_rate != 0.: 
-            # ...do the thing, making sure to pass it the current 
+    for (interval_duration, rainfall_rate) in precip_perturb.yield_storm_interstorm_duration_intensity():
+        if rainfall_rate != 0.:
+            # ...do the thing, making sure to pass it the current
             # interval_duration and rainfall_rate
 
 Notice that the advantage of the generator is that it just stops when the
 desired number of events/time duration has expired! See the end of `this
 tutorial
-<http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_
+<https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_
 for an example of this generator in action.
 
 What exactly “…do the thing” consists of is up to you. You can either design
@@ -328,14 +328,14 @@ and all its fields. Save your raster like this:
 
 .. code-block:: python
 
-    rmg.save('my_savename.asc', names=['field1','field2']) 
+    rmg.save('my_savename.asc', names=['field1','field2'])
     # for esri ascii, only saving the fields 1 and 2
 
 or:
 
 .. code-block:: python
 
-    rmg.save('my_savename.nc') 
+    rmg.save('my_savename.nc')
     # save as netCDF3, saving all fields by default
 
 The former way will give two save files, ``my_savename_field1.asc`` and
@@ -345,7 +345,7 @@ To reload a netCDF file, use the Landlab io function
 `landlab.io.netcdf.read_netcdf
 <http://landlab.readthedocs.org/en/latest/landlab.io.netcdf.html#landlab.io.netcdf.read_netcdf>`_ ::
 
-    >>> from landlab.io.netcdf import read_netcdf 
+    >>> from landlab.io.netcdf import read_netcdf
     >>> mg = read_netcdf('my_savename.nc')
 
 Note all the original fields you had will automatically be repopulated.
@@ -354,11 +354,11 @@ If you’re using an irregular grid, the simple grid save function is not yet
 operational (though is under development). Instead, we recommend using Pickle, a
 native Python way of saving (“pickling”) any Python object. It works like this::
 
-    >>> import cPickle as pickle  
-    # cPickle is a lot faster than normal pickle 
-    >>> pickle.dump( mg, open('my_savename.pickle', 'wb') ) 
-    # ...save the grid, and all its fields 
-    >>> mg = pickle.load( open('my_savename.pickle', 'rb') ) 
+    >>> import cPickle as pickle
+    # cPickle is a lot faster than normal pickle
+    >>> pickle.dump( mg, open('my_savename.pickle', 'wb') )
+    # ...save the grid, and all its fields
+    >>> mg = pickle.load( open('my_savename.pickle', 'rb') )
     # ...load the grid and fields back into a grid object
 
 Unfortunately, the power of pickle comes somewhat at the expense of both disk
@@ -371,9 +371,9 @@ and ``load`` and ``loadtxt`` can be called on any NumPy array, including those
 saved as fields. Save and load use the NumPy specific ``.npy`` file format;
 ``savetxt`` and ``loadtxt`` use ``textfiles``. Use them like this::
 
-    >>> np.save('savename.npy', mg.at_node['my_field']) 
-    >>> mg.at_node['my_field'] = np.load('savename.npy') 
-    >>> np.savetxt('savename.txt', mg.at_node['my_field']) 
+    >>> np.save('savename.npy', mg.at_node['my_field'])
+    >>> mg.at_node['my_field'] = np.load('savename.npy')
+    >>> np.savetxt('savename.txt', mg.at_node['my_field'])
     >>> mg.at_node['my_field'] = np.loadtxt('savename.txt')
 
 Plot the data
@@ -393,16 +393,16 @@ Instead, you can try something like:
 
 .. code-block:: python
 
-    import plot 
-    dt = 10. 
-    accumulated_time = 0. 
-    last_accumulated_time_remainder = 0. 
-    while accumulated_time<1000.: 
+    import plot
+    dt = 10.
+    accumulated_time = 0.
+    last_accumulated_time_remainder = 0.
+    while accumulated_time<1000.:
          #...do the thing for one timestep dt
-         accumulated_time += dt 
+         accumulated_time += dt
     if last_accumulated_time_remainder < accumulated_time%100.:  # output every 100.
-         plot(mg.node_vector_to_raster(z)[mg.number_of_node_rows//2,:])  # a cross section       
-         last_accumulated_time_remainder = accumulated_time%100. 
+         plot(mg.node_vector_to_raster(z)[mg.number_of_node_rows//2,:])  # a cross section
+         last_accumulated_time_remainder = accumulated_time%100.
     show()
 
 Note that if you’re running inside an interactive Python session like iPython,

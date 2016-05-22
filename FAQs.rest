@@ -130,7 +130,7 @@ The way to do this is:
 How do I modify boundary conditions for part of the grid where I know the coordinates?
 --------------------------------------------------------------------------------------
 
-See http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/boundary_conds/set_BCs_from_xy.ipynb.
+See https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/boundary_conds/set_BCs_from_xy.ipynb.
 
 How do I keep in touch with Landlab developments?
 --------------------------------------------------------------------------------------

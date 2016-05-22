@@ -301,7 +301,7 @@ evaluated between pairs of adjacent nodes. ModelGrid makes these calculations
 easier for programmers by providing built-in functions to calculate gradients
 along links and allowing applications to associate an array of gradient values
 with their corresponding links or edges. The `tutorial examples
-<http://nbviewer.ipython.org/github/landlab/tutorials/tree/master/>`_
+<https://nbviewer.jupyter.org/github/landlab/tutorials/tree/master/>`_
 illustrate how this capability can be used to create models of processes
 such as diffusion and overland flow.
 
@@ -407,7 +407,7 @@ is one that joins either two core nodes, or one *core* and one
 *open boundary* node (Figure 3). You can use this
 distinction in models to implement closed boundaries by performing flow
 calculations only on active links, as seen in `this tutorial
-<http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp.ipynb>`_.
+<https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fault_scarp_notebook/landlab-fault-scarp.ipynb>`_.
 
 
 .. _bc_details:
@@ -647,7 +647,7 @@ metrics to use with a call to pylab.plot to get, e.g., slope-area, elevation-dra
 area, etc plots.
 
 See the `component tutorial
-<http://nbviewer.ipython.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_
+<https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_
 for an example of the profiler in use.
 (Tutorials available as downloadable and executable file  from
 https://github.com/landlab/tutorials/archive/master.zip.)
