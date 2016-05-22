@@ -19,6 +19,8 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 
 ### Conference presentations
 
+Hobley, D., Gasparini, N.M., and Tucker, G.E. (2016) Tools-and-cover effects in transiently responding mountain rivers: hallmarks and consequences. Paper presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9889.pdf]]
+
 Gasparini, N.M., Adams, J.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Landlab: A numerical modeling framework for evolving Earth surfaces from mountains to the coast. Paper presented at the Ocean Sciences Meeting, New Orleans, LA, Feb 2016. [[abstract | http://bit.ly/1nhjAXS]]  | [[poster | images/Landlab_OceanSciences2016.jpg]]
 
 Adams, J.M., Gasparini, N.M., Tucker, G.E., Hobley, D., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. (2015) Modeling overland flow-driven erosion across a watershed DEM using the Landlab modeling framework. Paper presented at American Geophysical Union fall meeting, San Francisco, CA, Dec 2015. [[abstract | http://bit.ly/1I4uLgN]]  | [[poster | images/Adams_2015_AGUPoster_H13C-1542.jpg]] | [[ video | https://www.youtube.com/watch?v=4Ltr6HRUrQI ]]
