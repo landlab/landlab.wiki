@@ -19,7 +19,8 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 
 ### Conference presentations
 
-Hobley, D., Adams, J.M., Gasparini, N.M., Hutton, E.W.H., Istanbulluoglu, E., Nudurupati, S.S., and Tucker, G.E. (2016) Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics. Poster presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9981.pdf]]  | [[poster | images/EGU_poster_2016.pdf]]
+Hobley, D., Adams, J.M., Gasparini, N.M., Hutton, E.W.H., Istanbulluoglu, E., Nudurupati, S.S., and Tucker, G.E. (2016) Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics. Poster presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9981.pdf]]  | [[poster | images/EGU_poster_2016.jpg]]
+| [[pdf download | images/EGU_poster_2016.pdf]]
 
 Hobley, D., Gasparini, N.M., and Tucker, G.E. (2016) Tools-and-cover effects in transiently responding mountain rivers: hallmarks and consequences. Paper presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9889.pdf]]
 
