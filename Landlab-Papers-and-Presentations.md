@@ -19,6 +19,10 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 
 ### Conference presentations
 
+Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Integrating a 2-D hydrodynamic model into the Landlab modeling framework. Paper presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-086]] 
+
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2016) Mechanisms of Shrub Encroachment explored in Southwestern United States using Landlab Ecohydrology. Poster presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-108]] | [[poster | images/Sai_CSDMS_2016.jpg]]
+
 Hobley, D., Adams, J.M., Gasparini, N.M., Hutton, E.W.H., Istanbulluoglu, E., Nudurupati, S.S., and Tucker, G.E. (2016) Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics. Poster presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9981.pdf]]  | [[poster | images/EGU_poster_2016.jpg]]
 | [[pdf download | images/EGU_poster_2016.pdf]]
 
