@@ -19,12 +19,14 @@ Open-source modular solutions for flexural isostasy: gFlex v1.0. _Geoscientific 
 Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tucker, G.E., and Istanbulluoglu, E. (2014) Landlab: Sustainable Software Development in Practice. Proceedings of 2nd Workshop on Sustainable Software for Science: Practice and Experiences.  [[paper | https://figshare.com/articles/Landlab_Sustainable_Software_Development_in_Practice/1097629]]
 
 
-## Conference presentations
+## Presentations
 ###2016
 
 Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Integrating a 2-D hydrodynamic model into the Landlab modeling framework. Paper presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-086]] 
 
 Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2016) Mechanisms of Shrub Encroachment explored in Southwestern United States using Landlab Ecohydrology. Poster presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-108]] | [[poster | images/SaiNudurupati_CSDMS_2016.jpg]] | [[dowload poster PDF | images/SaiNudurupati_CSDMS_2016.pdf]]
+
+Nudurupati, S.S., Are All Forest Fires Evil? Lightning talk presented at the Puget Sound Programming Python (PuPPy) monthly meetup, Seattle, WA, May 2016.
 
 Hobley, D., Adams, J.M., Gasparini, N.M., Hutton, E.W.H., Istanbulluoglu, E., Nudurupati, S.S., and Tucker, G.E. (2016) Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics. Poster presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9981.pdf]]  | [[poster | images/EGU_poster_2016.jpg]]
 | [[pdf download | images/EGU_poster_2016.pdf]]
