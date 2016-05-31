@@ -8,9 +8,13 @@ Old: `link_length`
 
 New: `length_of_link`
 
-(NOTE: `node_x` and `node_y` are still supported, but you can also use ...[TBA])
+(NOTE: `node_x` and `node_y` are still supported, but best practice is now to use `x_of_node` and `y_of_node`)
 
-[ADD MORE LIKE THIS]
+Old: `cell_area`
+
+New: `area_of_cell`
+
+
 
 ### Common grid functions
 
