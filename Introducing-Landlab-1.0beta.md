@@ -8,11 +8,22 @@ Old: `link_length`
 
 New: `length_of_link`
 
+
+Old: `node_x`, `node_y`
+
+New: `x_of_node`, `y_of_node` OR `node_x`, `node_y`
+
 (NOTE: `node_x` and `node_y` are still supported, but best practice is now to use `x_of_node` and `y_of_node`)
+
 
 Old: `cell_area`
 
 New: `area_of_cell`
+
+
+Old: `face_width`
+
+New: `width_of_face`
 
 
 
