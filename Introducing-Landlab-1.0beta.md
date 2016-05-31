@@ -16,17 +16,18 @@ New: `x_of_node`, `y_of_node` OR `node_x`, `node_y`
 
 (NOTE: `node_x` and `node_y` are still supported, but best practice is now to use `x_of_node` and `y_of_node`)
 
-
+----
 Old: `cell_area`
 
 New: `area_of_cell`
 
+----
 
 Old: `face_width`
 
 New: `width_of_face`
 
-
+----
 
 ### Common grid functions
 
@@ -34,13 +35,17 @@ Old: `calculate_gradients_at_active_links`, `calculate_gradients_at_links`
 
 New: `calc_grad_at_link` (input is node-based array or field name; output is a link-based array [**not** just active links])
 
+----
+
 Old: `calculate_flux_divergence_at_nodes`
 
 New: `calc_flux_div_at_node` (input is a *link-based array* [**not** just active links])
 
+----
+
 ### Creating and running components
 
-[ADD STUFF]
+[TO BE ADDED]
 
 
 ## New standardized function usage and syntax
