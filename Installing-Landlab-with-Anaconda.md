@@ -119,9 +119,9 @@
   </p>
 
   <p>
-    ...or (for pip install):
+    ...or (for pip install, not recommended for entry level users):
     <code>
-      > pip install landlab==1.0.0b1
+      > pip install landlab==1.0.0b3
     </code>
   </p>
 
@@ -149,7 +149,7 @@
 
    <p>
      The version number should be greater than 1. At time of writing, the
-     most up to date release was 1.0.0-beta.1.
+     most up to date release was 1.0.0-beta.3.
    </p>
 
    <p>
