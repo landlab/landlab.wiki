@@ -28,9 +28,9 @@ Grid topology; how landlab represents data; connectivity of grid elements.
 How Landlab stores spatial data on the grid; a little on naming conventions.
 * [Introduction to plotting output with Landlab]
 (https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/plotting/landlab-plotting.ipynb).
-The basics of plotting with Landlab; combining matplotlib and out plots; the all-powerful **imshow_grid()** function.
+The basics of plotting with Landlab; combining matplotlib and out plots; the all-powerful `imshow_grid()` function.
 * [Introduction to using the Landlab component library](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb).
-The basics of working with and coupling components, using **stream power**, **diffusion**, and a **storm generator** as examples.
+The basics of working with and coupling components, using _diffusion_, _stream power_, and a _storm generator_ as examples.
 * [Using the gradient and flux-divergence functions](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/gradient_and_divergence/gradient_and_divergence.ipynb).
 Landlab as solving environment for staggered grid finite difference differential approximations; functions available to help you do this.
 * [Mapping values from nodes to links](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/mappers/mappers.ipynb).
