@@ -433,12 +433,12 @@ the boundary conditions.
 If you are working with a simple Landlab raster where all interior nodes are core and
 all perimeter nodes are boundaries, you will find useful the set of commands:
 
-* ``mg.set_closed_boundaries_at_grid_edges(bottom, left, top, right)``
-* ``mg.set_fixed_value_boundaries_at_grid_edges(bottom, left, top, right)``
-* ``mg.set_fixed_link_boundaries_at_grid_edges(bottom, left, top, right, link_value=None)``
+* ``mg.set_closed_boundaries_at_grid_edges(right, top, left, bottom)``
+* ``mg.set_fixed_value_boundaries_at_grid_edges(right, top, left, bottom)``
+* ``mg.set_fixed_link_boundaries_at_grid_edges(right, top, left, bottom, link_value=None)``
 * ``mg.set_looped_boundaries(top_bottom_are_looped, left_right_are_looped)``
 
-Where bottom, left, top, right are all booleans. See the relevant docstring for each
+Where right, top, left, bottom are all booleans. See the relevant docstring for each
 method for more detailed information.
 
 If you are working with an imported irregularly shaped raster grid, you can close nodes
@@ -464,11 +464,11 @@ alongside these changes automatically:
 18
 >>> mg.status_at_node[[6, 8]] = CLOSED_BOUNDARY
 >>> mg.status_at_node.reshape((5,5))
-array([[1, 1, 1, 1, 1],
-       [4, 4, 0, 4, 4],
-       [4, 0, 0, 0, 4],
-       [4, 0, 0, 0, 4],
-       [1, 1, 1, 1, 1]], dtype=int8)
+array([[4, 4, 4, 4, 4],
+       [1, 4, 0, 4, 1],
+       [1, 0, 0, 0, 1],
+       [1, 0, 0, 0, 1],
+       [4, 4, 4, 4, 4]], dtype=int8)
 >>> mg.number_of_active_links  # links were inactivated automatically when we closed nodes
 12
 
