@@ -134,8 +134,8 @@ component.name 		          a string
 component.input_var_names 	  a set giving input field names
 component.output_var_names	  a set giving output field names
 component.var_units 		  a dict, with var_name keys
-component.var_mapping		  a dict with var_name keys, giving ‘node’, ‘link’, etc
-component.var_definitions	  a dict with var_name keys, giving short descriptions
+component.var_loc		  a dict with var_name keys, giving ‘node’, ‘link’, etc
+component.var_definition	  a dict with var_name keys, giving short descriptions
 ============================  ======================================================
 
 See `the tutorials <https://github.com/landlab/landlab/wiki/Tutorials>`_ for examples of use cases with one, two and more coupled components.
