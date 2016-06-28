@@ -41,6 +41,8 @@ The current library includes the following components in essentially full workin
 * a transport-limited fluvial component: `landlab.components.transport_limited_fluvial.tl_fluvial_monodirectional_v3.TransportLimitedEroder <http://landlab.readthedocs.org/en/latest/landlab.components.transport_limited_fluvial.html#landlab.components.transport_limited_fluvial.tl_fluvial_monodirectional_v3.TransportLimitedEroder>`_
 * a sediment-flux dependent shear stress based fluvial incision component (experimental): `landlab.components.stream_power.sed_flux_dep_incision.SedDepEroder <http://landlab.readthedocs.org/en/latest/landlab.components.stream_power.html#landlab.components.stream_power.sed_flux_dep_incision.SedDepEroder>`_
 * a generator for storms over a landscape: `landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution <http://landlab.readthedocs.org/en/latest/landlab.components.uniform_precip.html#landlab.components.uniform_precip.generate_uniform_precip.PrecipitationDistribution>`_
+* a calculator for channel steepness indices: `landlab.components.SteepnessFinder`
+* a calculator for the channel metric "chi": `landlab.components.ChiFinder`
 * A powerful, generalized, continuous-time stochastic cellular automaton, that can be specialized for many other tasks, AKA "`CellLab-CTS <https://github.com/landlab/landlab/wiki/CellLab-CTS-2015-Users-Manual>`_": `landlab.ca.CellLabCTSModel <https://github.com/landlab/landlab/wiki/CellLab-CTS-2015-Users-Manual>`_
 
 Under active development are:
