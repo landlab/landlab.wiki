@@ -29,7 +29,7 @@ An explanation of Landlab's Grid can be found here:
       - [[ Creating a grid | Grid#creating-a-grid ]]
       - [[ Using fields | Grid#adding-data-to-a-landlab-grid-element-using-fields ]]
         - [[ Field initialization | Grid#field-initialization ]]
-        - [[ Field creationg from existing data | Grid#field-creation-from-existing-data ]]
+        - [[ Field creation from existing data | Grid#field-creation-from-existing-data ]]
         - [[ Field access | Grid#field-access ]]
         - [[ Getting information about field usage | Grid#getting-information-about-fields ]]
       - [[ Representing gradients | Grid#representing-gradients-in-a-landlab-grid ]]
