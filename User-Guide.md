@@ -31,6 +31,7 @@ An explanation of Landlab's Grid can be found here:
         - [[ Field initialization | Grid#field-initialization ]]
         - [[ Field creationg from existing data | Grid#field-creation-from-existing-data ]]
         - [[ Field access | Grid#field-access ]]
+        - [[ Getting information about field usage | Grid#getting-information-about-fields ]]
       - [[ Representing gradients | Grid#representing-gradients-in-a-landlab-grid ]]
       - [[ Other grid elements | Grid#other-grid-elements ]]
     - [[ Managing grid boundaries | Grid#managing-grid-boundaries ]]
