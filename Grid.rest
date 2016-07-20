@@ -75,20 +75,20 @@ Basic Grid Elements
 
 `Figure 1 <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_ illustrates
 how **ModelGrid** represents a simulation grid. The
-grid contains a set of *(x,y)* points called *nodes*. In a typical
+grid contains a set of *(x,y)* points called **nodes**. In a typical
 finite-difference or finite-volume model, nodes are the locations at which one tracks
 scalar state variables, such as water depth, land elevation, sea-surface elevation,
 or temperature.
 
 Each adjacent pair of nodes is connected by a line segment known as
-a *link*. A link has both a position in space, denoted
+a **link**. A link has both a position in space, denoted
 by the coordinates of the two bounding nodes, and a direction: a link
-runs from one node (known as its *from-node* or *tail-node*) to another node
-(known as its *to-node* or *head-node*).
+runs from one node (known as its **from-node** or **tail-node**) to another node
+(known as its **to-node** or **head-node**).
 
-Every node in the grid interior is associated with a polygon known as a *cell* (illustrated,
+Every node in the grid interior is associated with a polygon known as a **cell** (illustrated,
 for example, by the shaded square region in `Figure 1a <https://github.com/landlab/landlab/wiki/Grid#basic-grid-elements>`_). Each cell is
-bounded by a set of line segments known as *faces*, which it shares with its neighboring
+bounded by a set of line segments known as **faces**, which it shares with its neighboring
 cells.
 
 In the simple case of a regular (raster) grid, the cells are square, the nodes
