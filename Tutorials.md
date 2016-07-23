@@ -57,7 +57,7 @@ Notebook tutorials on Landlab's components include:
 ### Landlab clinics and workshops
 
 * [[ CSDMS 2016 | Landlab-Clinics-and-Workshops#modeling-earth-surface-dynamics-with-landlab ]]
-
+* [[ CUAHSI 2016 | https://github.com/landlab/CUAHSI_Biennial_July_2016 ]]
 ### User tutorials
 
 * [How to read DEM data into a raster grid]
