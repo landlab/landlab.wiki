@@ -47,7 +47,8 @@ Notebook tutorials on Landlab's components include:
 * [Flexure](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
 * [Overland flow](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
 * [Diffusion, stream power, and the storm generator](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
-
+* [Ecohydrology Model on Flat Domain](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_flat_surface/cellular_automaton_vegetation_flat_unexpanded.ipynb)
+* [Ecohydrology Model on Actual Landscape](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/ecohydrology/cellular_automaton_vegetation_DEM/cellular_automaton_vegetation_DEM_unexpanded.ipynb)
 
 ### Tutorial-like examples
 
