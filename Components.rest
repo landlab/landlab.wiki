@@ -208,6 +208,10 @@ component.var_help('field')             a text summary of all of this informatio
 See `the tutorials <https://github.com/landlab/landlab/wiki/Tutorials>`_ for examples of use cases
 with one, two and more coupled components.
 
+You can also get an overview of field usage by all components through Landlab's command line
+interface. See `here <https://github.com/landlab/landlab/wiki/Grid#getting-information-about-fields>`_
+for more information.
+
 
 .. _standard_names:
 
