@@ -32,6 +32,13 @@ distribution asks if you want to set it as the default Python for your system, s
 Note that both Canopy and Anaconda also provide a front-end, or GUI environment, from 
 which you can work, making coding, running code, and debugging relatively easy.
 
+_**Note if using Anaconda:**_
+There have been documented issues with resolution with default inline plotting within the Spyder IDE iPython console. To generate dynamic plots (e.g. Matlab-like plots), we recommend you change the graphics settings in Spyder after installation by following this work flow:
+
+In Spyder -> Preferences -> iPython console -> Graphics -> Graphics Backend -> Automatic -> Apply -> OK.
+
+Make sure to restart Spyder to update the preferences._
+
 On Linux systems, you can also install Python and the Landlab dependencies
 from your package manager. If you're running Linux but aren't that familiar
 with handling Python packages in it, [[ this | Rough-Guide-to-Python-on-Linux ]]
