@@ -35,9 +35,7 @@ which you can work, making coding, running code, and debugging relatively easy.
 **Note if using Anaconda:**
 *There have been documented issues with resolution with default inline plotting within the Spyder IDE iPython console. To generate dynamic plots (e.g. Matlab-like plots), we recommend you change the graphics settings in Spyder after installation by following this work flow:*
 
-In *Spyder -> Preferences -> iPython console -> Graphics -> Graphics Backend -> Automatic -> Apply -> OK.*
-
-*Make sure to restart Spyder to update the preferences.*
+In *Spyder -> Preferences -> iPython console -> Graphics -> Graphics Backend -> Automatic -> Apply -> OK -> Make sure to restart Spyder to update the preferences.*
 
 On Linux systems, you can also install Python and the Landlab dependencies
 from your package manager. If you're running Linux but aren't that familiar
