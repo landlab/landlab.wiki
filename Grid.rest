@@ -614,11 +614,9 @@ details.
 In particular, note you can set the maximum and minimum you want for your colorbar using
 the keywords *vmin* and *vmax*, much as in similar functions in the matplotlib library.
 
-*Note if using Anaconda*: there have been documented issues with resolution with default inline plotting within the Spyder IDE iPython console. To generate dynamic plots (e.g. Matlab-like plots), change the graphics settings in Spyder by following this work flow:
+**Note if using Anaconda**: there have been documented issues with resolution with default inline plotting within the Spyder IDE iPython console. To generate dynamic plots (e.g. Matlab-like plots), change the graphics settings in Spyder by following this work flow:
 
-In Spyder -> Preferences -> iPython console -> Graphics -> Graphics Backend -> Automatic -> Apply -> OK.
-
-Make sure to restart Spyder to update the preferences. 
+In *Spyder -> Preferences -> iPython console -> Graphics -> Graphics Backend -> Automatic -> Apply -> OK -> Make sure to restart Spyder to update the preferences.* 
 
 Visualizing transects through your data
 ---------------------------------------
