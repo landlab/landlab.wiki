@@ -33,7 +33,7 @@ Note that both Canopy and Anaconda also provide a front-end, or GUI environment,
 which you can work, making coding, running code, and debugging relatively easy.
 
 _**Note if using Anaconda:**_
-There have been documented issues with resolution with default inline plotting within the Spyder IDE iPython console. To generate dynamic plots (e.g. Matlab-like plots), we recommend you change the graphics settings in Spyder after installation by following this work flow:
+_There have been documented issues with resolution with default inline plotting within the Spyder IDE iPython console. To generate dynamic plots (e.g. Matlab-like plots), we recommend you change the graphics settings in Spyder after installation by following this work flow:
 
 In Spyder -> Preferences -> iPython console -> Graphics -> Graphics Backend -> Automatic -> Apply -> OK.
 
