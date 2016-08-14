@@ -22,9 +22,13 @@ Step 1. Import the necessary libraries
 	“""
 
         from __future__ import print_function
-        from landlab.components import OverlandFlow
+        from landlab.components import OverlandFlow, SinkFiller # SinkFiller is optional, Step # 4
         from landlab.io import read_esri_ascii
         import numpy as np
+
+        from landlab.plot import imshow_grid  # plotter functions are optional
+        from matplotlib import pyplot as plt 
+
 
 Step 2. Defining the model domain
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -52,12 +56,14 @@ Step 3. Setting the boundary conditions
 
 Step 4. Pre-processing the DEM (_Optional_)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Optionally import the library: 
+Optionally import the library:
+ 
 .. code-block:: python
 
 	from landlab.components import SinkFiller
 
 To initialize:
+
 .. code-block:: python
 
 	sf = SinkFiller(mg, routing=’D4’, apply_slope=True, fill_slope=1.e-5)
@@ -93,18 +99,21 @@ Plotting and visualization
 Hydrographs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Before time loop:
+
 .. code-block:: python
 
 	hydrograph_time = []
 	discharge_at_outlet = []
 
 During time loop:
+
 .. code-block:: python
 
 	hydrograph_time.append(elapsed_time / 3600.)
         discharge_at_outlet.append(np.abs(of.q[outlet_link]) * rmg.dx)
 
 After model run:
+
 .. code-block:: python
 
 	plt.plot(hydrograph_time, discharge_at_outlet)
