@@ -52,7 +52,7 @@ Step 3. Setting the boundary conditions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 .. code-block:: python
 
-	mg.set_watershed_boundary_condition(z)
+	rmg.set_watershed_boundary_condition(z)
 
 Step 4. Pre-processing the DEM (_Optional_)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -66,7 +66,7 @@ To initialize:
 
 .. code-block:: python
 
-	sf = SinkFiller(mg, routing=’D4’, apply_slope=True, fill_slope=1.e-5)
+	sf = SinkFiller(rmg, routing=’D4’, apply_slope=True, fill_slope=1.e-5)
 	sf.fill_pits()
 
 Step 5. Initializing the OverlandFlow component
@@ -120,6 +120,10 @@ After model run:
 
 Water depth maps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. code-block:: python
+
+	imshow_grid(rmg, ‘water__depth’, cmap=‘Blues’)
 
 Discharge vs. drainage area plots
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
