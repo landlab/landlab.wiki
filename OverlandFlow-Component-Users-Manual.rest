@@ -7,7 +7,6 @@ Setting up the OverlandFlow component
 ------------
 Step 1. Import the necessary libraries
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Import
 
 .. code-block:: python
 
@@ -56,11 +55,6 @@ Step 3. Setting the boundary conditions
 
 Step 4. Pre-processing the DEM (_Optional_)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Optionally import the library:
- 
-.. code-block:: python
-
-	from landlab.components import SinkFiller
 
 To initialize:
 
