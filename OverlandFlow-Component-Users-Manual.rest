@@ -7,9 +7,8 @@ Setting up the OverlandFlow component
 ------------
 Step 1. Import the necessary libraries
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Import
 .. code-block:: python
-
-	#!/usr/env/python
 
 	"""
 	overland_flow_driver.py
@@ -19,10 +18,10 @@ Step 1. Import the necessary libraries
         standard storm example from Adams et al., in prep for Geoscientific Model Development.
 
 	Written by Jordan Adams, August 2016
-	“""
+	"""
 
         from __future__ import print_function
-        from landlab.components import OverlandFlow, SinkFiller # SinkFiller is optional, Step # 4
+        from landlab.components import OverlandFlow, SinkFiller # SinkFiller is optional, Step #4
         from landlab.io import read_esri_ascii
         import numpy as np
 
