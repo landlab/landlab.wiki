@@ -111,6 +111,10 @@ After model run:
 .. code-block:: python
 
 	plt.plot(hydrograph_time, discharge_at_outlet)
+        plt.ylabel('Time (hr)')
+        plt.xlabel('Discharge, (cms)')
+        plt.title('Outlet Hydrograph, Rainfall: 5 mm/hr in 2 hr')
+
 
 Water depth maps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
