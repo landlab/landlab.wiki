@@ -126,6 +126,10 @@ Water depth maps
 	imshow_grid(rmg, 'water__depth', plot_name='Water depth at time = 2 hr', 
                 var_name='Water Depth', var_units='m', grid_units=('m', 'm'), cmap='Blues')
 
+.. figure:: images/OverlandFlow_Manual_WaterDepth.png
+    :align: center
+
+
 Discharge vs. drainage area plots
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
