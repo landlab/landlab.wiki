@@ -115,6 +115,8 @@ After model run:
         plt.xlabel('Discharge, (cms)')
         plt.title('Outlet Hydrograph, Rainfall: 5 mm/hr in 2 hr')
 
+.. figure:: images/OverlandFlow_Manual_Hydrograph.png
+    :align: center
 
 Water depth maps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
