@@ -123,7 +123,7 @@ Water depth maps
 
 .. code-block:: python
 
-	imshow_grid(rmg, ‘water__depth’, cmap=‘Blues’)
+	imshow_grid(rmg, 'water__depth', plot_name='Water depth at time = 2 hr', var_name='Water Depth', var_units='m', grid_units=('m', 'm'), cmap='Blues')
 
 Discharge vs. drainage area plots
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
