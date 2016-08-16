@@ -1,5 +1,10 @@
 Background on OverlandFlow component
 ------------
+
+OverlandFlow is a component within the Landlab modeling framework that implements a 2-D solution of the shallow water equations, following the algorithm of de Almeida et al., (2012). In this component, an explicit solution simulates a flood wave moving across a gridded terrain, capturing hydrodynamics throughout the system. At each point within the grid, a hydrograph (variable discharge plotted through time) is calculated based on physical properties. 
+
+Currently, the OverlandFlow component can only operate on a structured grid, and so all references to the grid below are specifically referring to the Landlab RasterModelGrid module.
+
 Model parameters and variables
 ------------
 
@@ -53,7 +58,7 @@ Step 3. Setting the boundary conditions
 
 	rmg.set_watershed_boundary_condition(z)
 
-Step 4. Pre-processing the DEM (_Optional_)
+Step 4. Pre-processing the DEM (*Optional*)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To initialize:
@@ -84,7 +89,7 @@ Step 7. Iterate through time
 Adaptive time step
 >>>>>>>>>>>>>>>>>
 
-Mapping flux divergence to nodes (_Optional_)
+Mapping flux divergence to nodes (*Optional*)
 >>>>>>>>>>>>>>>>>
 
 
@@ -135,3 +140,4 @@ Discharge vs. drainage area plots
 
 References
 ------------
+Almeida, G. A., Bates, P., Freer, J. E., & Souvignet, M. (2012). Improving the stability of a simple formulation of the shallow water equations for 2‐D flood modeling. *Water Resources Research*, 48(5).
