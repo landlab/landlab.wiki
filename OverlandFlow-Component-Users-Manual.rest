@@ -11,13 +11,25 @@ This User Manual describes how to instantiate, parameterize and plot data using 
 A working knowledge of the Python programming language (any version) and familiarity with the Python libraries NumPy and Matplotlib. A basic understanding of the Landlab modeling framework (Hobley et al., *in prep. for Earth Surface Dynamics*) is also recommended.
 
 
-Model parameters and variables
+Model equation, parameters and variables
 ------------
 
 **Input parameters**
 
+Parameters listed here are easily tuned by the model user. For a complete list, see here_.
+
+.. _here: http://landlab.readthedocs.io/en/latest/landlab.components.overland_flow.html. 
+
+- **Alpha** : Weight on the adaptive time step, ranging between 0.2 - 0.7. For more information, see Hunter et al., (2005).
+- **Manning’s n** : An empirical value describing surface roughness.
+- **Theta** : A weighting factor in the de Almeida et al., (2012) equation, suggested value between 0.8 and 0.9
+
 **Model variables**
 
+Variables listed here are updated by the component at the grid locations listed.
+
+- **water__discharge**, *link*, [m^2 s^-1] : At each link the the grid, **water__discharge** is calculated using the de Almeida et al., (2012) equation. Discharge is a function of the water depth, adaptive time step, surface water slope and Manning’s roughness coefficient. 
+- **water__depth**, *node*, [m] : At each node in the grid, **water__depth** is updated using the **water__discharge** on links connected to a given node.
 
 Basic steps of an OverlandFlow model
 ------------
@@ -166,3 +178,5 @@ Bates, P. D., Horritt, M. S., & Fewtrell, T. J. (2010). A simple inertial formul
 de Almeida, G. A., Bates, P., Freer, J. E., & Souvignet, M. (2012). Improving the stability of a simple formulation of the shallow water equations for 2‐D flood modeling. *Water Resources Research*, 48(5).
 
 Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Gasparini, N. M.,  Hutton, E. W. H., Istanbulluoglu, E. and Tucker, G. E.: Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics, in prep.
+
+Hunter, N. M., Horritt, M. S., Bates, P. D., Wilson, M. D., & Werner, M. G. (2005). An adaptive time step solution for raster-based storage cell modelling of floodplain inundation. *Advances in Water Resources*, 28(9), 975-991.
