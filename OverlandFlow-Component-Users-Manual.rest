@@ -5,10 +5,15 @@ OverlandFlow is a component within the Landlab modeling framework that implement
 
 **Note:** Currently, the OverlandFlow component can only operate on a structured grid, and so all references to the grid below are specifically referring to the Landlab RasterModelGrid module.
 
-This User Manual describes how to instantiate, parameterize and plot data using the OverlandFlow component, using an example described in Adams et al., (*in prep. for Geoscientific Model Development*). 
+This User Manual describes how to instantiate, parameterize and plot data using the OverlandFlow component, using an example described in Adams et al., (*in prep. for Geoscientific Model Development*). For further information about the derivation of the algorithm used in this component, see: Bates et al., (2010) and de Almeida et al., (2012).
 
 Model parameters and variables
 ------------
+
+**Input parameters**
+
+**Model variables**
+
 
 Setting up the OverlandFlow component
 ------------
@@ -144,5 +149,7 @@ References
 ------------
 
 Adams, J. M., Gasparini, N. M., Hobley, D. E. J., Tucker, G. E., Hutton, E. W. H., Nudurupati, S. S. and Istanbulluoglu, E.: The Landlab OverlandFlow component: a Python library for modeling the shallow water equations across watersheds, in prep. 
+
+Bates, P. D., Horritt, M. S., & Fewtrell, T. J. (2010). A simple inertial formulation of the shallow water equations for efficient two-dimensional flood inundation modelling. *Journal of Hydrology*, 387(1), 33-45.
 
 de Almeida, G. A., Bates, P., Freer, J. E., & Souvignet, M. (2012). Improving the stability of a simple formulation of the shallow water equations for 2‐D flood modeling. *Water Resources Research*, 48(5).
