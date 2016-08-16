@@ -21,13 +21,13 @@ Model parameters and variables
 
 Basic steps of an OverlandFlow model
 ------------
-1. *Import the necessary libraries*: ``OverlandFlow`` is required. Optional libraries include the ``SinkFiller`` component, the Landlab plotting method ``imshow__grid``. Additional packages mentioned here include ``matplotlib.pyplot`` and ``numpy``.
-2. *Defining the model domain*: 
-3. *Setting the boundary conditions*: 
-4. **Pre-processing the DEM**: This step is **optional**.
-5. Initializing the OverlandFlow component
-6. Precipitation inputs
-7. Iterate through time
+1. **Import the necessary libraries**: ``OverlandFlow`` is required. Optional libraries include the ``SinkFiller`` component, the Landlab plotting method ``imshow__grid``. Additional packages mentioned here include ``matplotlib.pyplot`` and ``numpy``.
+2. **Defining the model domain**: 
+3. **Setting the boundary conditions**: 
+4. **Pre-processing the DEM**: This step is *optional*.
+5. **Initializing the OverlandFlow component**:
+6. **Determining precipitation inputs**:
+7. **Time loop**:
 
 Step 1. Import the necessary libraries
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
