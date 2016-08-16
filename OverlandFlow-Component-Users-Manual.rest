@@ -28,8 +28,8 @@ Parameters listed here are easily tuned by the model user. For a complete list, 
 
 Variables listed here are updated by the component at the grid locations listed.
 
-- **water__discharge**, *link*, [m^2 s^-1] : At each link the the grid, **water__discharge** is calculated using the de Almeida et al., (2012) equation. Discharge is a function of the water depth, adaptive time step, surface water slope and Manning’s roughness coefficient. 
-- **water__depth**, *node*, [m] : At each node in the grid, **water__depth** is updated using the **water__discharge** on links connected to a given node.
+- **water__discharge**, *link*, [m^2 s^-1] : At each link the the grid, *water__discharge* is calculated using the de Almeida et al., (2012) equation. Discharge is a function of the water depth, adaptive time step, surface water slope and Manning’s roughness coefficient. 
+- **water__depth**, *node*, [m] : At each node in the grid, *water__depth* is updated using the *water__discharge* on links connected to a given node.
 
 Basic steps of an OverlandFlow model
 ------------
