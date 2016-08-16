@@ -164,10 +164,6 @@ Water depth maps
 .. figure:: images/OverlandFlow_Manual_WaterDepth.png
     :align: center
 
-
-Discharge vs. drainage area plots
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 References
 ------------
 
