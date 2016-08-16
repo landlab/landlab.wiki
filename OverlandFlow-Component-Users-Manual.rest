@@ -28,8 +28,8 @@ Parameters listed here are easily tuned by the model user. For a complete list, 
 
 Variables listed here are updated by the component at the grid locations listed.
 
-- **water__discharge**, *link*, [m^2 s^-1] : At each link the the grid, *water__discharge* is calculated using the de Almeida et al., (2012) equation. Discharge is a function of the water depth, adaptive time step, surface water slope and Manning’s roughness coefficient. 
-- **water__depth**, *node*, [m] : At each node in the grid, *water__depth* is updated using the *water__discharge* on links connected to a given node.
+- **surface_water__discharge**, *link*, [m^2 s^-1] : At each link the the grid, *surface_water__discharge* is calculated using the de Almeida et al., (2012) equation. Discharge is a function of the water depth, adaptive time step, surface water slope and Manning’s roughness coefficient. 
+- **surface_water__depth**, *node*, [m] : At each node in the grid, *surface_water__depth* is updated using the *surface_water__discharge* on links connected to a given node.
 
 Basic steps of an OverlandFlow model
 ------------
@@ -158,7 +158,7 @@ Water depth maps
 
 .. code-block:: python
 
-	imshow_grid(rmg, 'water__depth', plot_name='Water depth at time = 2 hr', 
+	imshow_grid(rmg, 'surface_water__depth', plot_name='Water depth at time = 2 hr', 
                 var_name='Water Depth', var_units='m', grid_units=('m', 'm'), cmap='Blues')
 
 .. figure:: images/OverlandFlow_Manual_WaterDepth.png
