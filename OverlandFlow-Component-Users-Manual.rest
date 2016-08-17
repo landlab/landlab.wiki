@@ -128,6 +128,8 @@ Plotting and visualization
 Hydrographs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Before time loop:
+>>>>>>>>>>>>>>>>>
+
 To plot a hydrograph, the user simply needs to save the discharge value at a given link at each time step. This can be achieved using a Python list object. Before the time loop starts, the user initializes at least two loops, one to save the model time, and one to save the discharge value. 
 
 **Note**: Currently, this plotting solution assumes the user has identified a link to sample on. In this example, the active link connecting outlet node to its neighbor core node is selected. If, in other DEMs, more than one active link is identified on the outlet node, the link with the steepest topographic slope is recommended.
@@ -138,6 +140,8 @@ To plot a hydrograph, the user simply needs to save the discharge value at a giv
 	discharge_at_outlet = []
 
 During time loop:
+>>>>>>>>>>>>>>>>>
+
 The OverlandFlow component calculates discharge in units of [L\ :sup:`2` T\ :sup:`-1`]. In this example (and in Adams et al., *in prep. for Geoscientific Model Development*), discharge is plotted as a volumetric flux. To convert the calculated discharge (*q*) to a volumetric discharge (*Q*), it can be multiplied by the fact width, or grid resolution (*dx*) of the model grid. Similarly, time is converted from units of seconds (*s*) to hours (*hr*)
 
 .. code-block:: python
@@ -146,6 +150,8 @@ The OverlandFlow component calculates discharge in units of [L\ :sup:`2` T\ :sup
         discharge_at_outlet.append(np.abs(of.q[outlet_link]) * rmg.dx) # append discharge in m^3/s
 
 After model run:
+>>>>>>>>>>>>>>>>>
+
 Once the model is done running, the hydrograph can be plotted using the matplotlib library. This is a simple example, for more customization options, we recommend the matplotlib documentation_.
 
 .. _documentation: http://matplotlib.org/api/pyplot_api.html
