@@ -16,9 +16,9 @@ Model equation, parameters and variables
 
 **Input parameters**
 
-Parameters listed here are easily tuned by the model user. For a complete list, see here_ .
+Parameters listed here are easily tuned by the model user. For a complete list, see here_.
 
-.. _here: http://landlab.readthedocs.io/en/latest/landlab.components.overland_flow.html. 
+.. _here: http://landlab.readthedocs.io/en/latest/landlab.components.overland_flow.html 
 
 - **Alpha** : Weight on the adaptive time step, ranging between 0.2 - 0.7. For more information, see Hunter et al., (2005).
 - **Manning’s n** : An empirical value describing surface roughness.
