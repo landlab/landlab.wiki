@@ -109,7 +109,10 @@ Components are now standardised across Landlab, eliminating the numerous inconsi
 
 2 - All components are now instantiated using the same signature. The first argument is the ModelGrid. Subsequent arguments are the keywords to provide the input parameters needed by the component, and any other flags.
 
-Components no longer take an input file, per se. Rather, in keeping with the spirit of numpy, the necessary input parameters are passed as keywords. This has several advantages, including allowing explicit default values to be present, and clear to the user, and also allowing dynamic Python objects (e.g., an existing array of values) to be passed in as arguments. Note however that it is still possible (and indeed encouraged) to use an input file, but now you will need to turn it into a python dictionary before passing it to the component.
+Components no longer take an input file, per se. Rather, in keeping with the spirit of numpy, the necessary input parameters are passed as keywords. This has several advantages, including allowing explicit default values to be present, and clear to the user, and also allowing dynamic Python objects (e.g., an existing array of values) to be passed in as arguments. Note however that it is still possible (and indeed encouraged) to use an input file, but now you will need to turn it into a python dictionary before passing it to the component (see below). The recommended way to do this
+is with the `load_params` function, which performs typing of arguments automatically and can read
+a variety of file types. However, the older ways of using the Landlab `ModelParameterDictionary`
+will also still work (though are deprecated).
 
 This construction format will be listed explicitly in the documentation. Try `help(MyComponent)` in an interactive session to see it, or look it up online.
 
@@ -118,14 +121,16 @@ For the moment, many components are back compatible with the old ways of doing t
 All this means that all of the following are possible ways to instantiate a component:
 
     >>> from landlab.components import FastscapeEroder
-    >>> from landlab import RasterModelGrid, ModelParameterDictionary
+    >>> from landlab import RasterModelGrid, load_params, ModelParameterDictionary
     >>> mg = RasterModelGrid((4, 5), 1.)
     >>> sp1 = FastscapeEroder(mg, K_sp=1.e-6)  # the minimum information needed, passed by hand, OR
     >>> sp2 = FastscapeEroder(mg, K_sp=np.random.rand(20.), m_sp=0.5, n_sp=1.,
     ...                       threshold_sp=0., rainfall_intensity=1.)  # note the array, OR
-    >>> myparamdict = ModelParameterDictionary('my_input_file.txt', auto_type=True)
-    >>> sp3 = FastscapeEroder(mg, **myparamdict)  # note the "**". Necessary args come from the dict
-    >>> sp4 = FastscapeEroder(mg, 'my_input_file.txt')  # still works in many cases, but DEPRECATED
+    >>> myparamdict1 = load_params('my_input_file.txt')
+    >>> sp3 = FastscapeEroder(mg, **myparamdict1)  # note the "**". Necessary args come from the dict, OR
+    >>> myparamdict2 = ModelParameterDictionary('my_input_file.txt', auto_type=True)
+    >>> sp4 = FastscapeEroder(mg, **myparamdict2)  # ...but it's best practice to use load_params instead
+    >>> sp5 = FastscapeEroder(mg, 'my_input_file.txt')  # still works in many cases, but DEPRECATED
 
 
 3 - All components now have a "run method" with the standardised name `run_one_step`. The first argument is always the timestep, dt, if needed by the component. Subsequent arguments may be present as flags to control run behaviour. As an example:
