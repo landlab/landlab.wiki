@@ -11,7 +11,7 @@ This User Manual describes how to instantiate, parameterize and plot data using 
 A working knowledge of the Python programming language (any version) and familiarity with the Python libraries NumPy and Matplotlib. A basic understanding of the Landlab modeling framework (Hobley et al., *in prep. for Earth Surface Dynamics*) is also recommended.
 
 
-Model equation, parameters and variables
+Model parameters and variables
 ------------
 
 **Input parameters**
