@@ -135,11 +135,12 @@ Before time loop:
 	discharge_at_outlet = []
 
 During time loop:
+The OverlandFlow component calculates discharge in units of [L\ :sup:`2` T\ :sup:`-1`]. In this example (and in Adams et al., *in prep. for Geoscientific Model Development*), discharge is plotted as a volumetric flux. To convert the calculated discharge (*q*) to a volumetric discharge (*Q*), it can be multiplied by the fact width, or grid resolution (*dx*) of the model grid. Similarly, time is converted from units of seconds (*s*) to hours (*hr*)
 
 .. code-block:: python
 
-	hydrograph_time.append(elapsed_time / 3600.)
-        discharge_at_outlet.append(np.abs(of.q[outlet_link]) * rmg.dx)
+	hydrograph_time.append(elapsed_time / 3600.) # convert seconds to hours
+        discharge_at_outlet.append(np.abs(of.q[outlet_link]) * rmg.dx) # append discharge in m^3/s
 
 After model run:
 Once the model is done running, the hydrograph can be plotted using the matplotlib library. This is a simple example, for more customization options, we recommend the matplotlib documentation_.
