@@ -129,7 +129,7 @@ The ``set_watershed_boundary_condition()`` method reads the gridded elevation da
 
 Other boundary condition options
 >>>>>>>>>>>>>>>>>
-There are other options for boundary condition handling that are more appropriate for non-DEM modeling domains. (For a complete review of boundary condition handling in Landlab, review Hobley et al., in submission for *Earth Surface Dynamics* or Landlab documentation_: 
+There are other options for boundary condition handling that are more appropriate for non-DEM modeling domains. (For a complete review of boundary condition handling in Landlab, review Hobley et al., in submission for *Earth Surface Dynamics* or Landlab documentation_ : 
 
  .. _documentation: https://github.com/landlab/landlab/wiki/Grid#boundary-condition-details-and-methods
 
@@ -169,13 +169,24 @@ To address this discrepancy, the SinkFiller component in Landlab has been develo
 	sf = SinkFiller(rmg, routing=’D4’, apply_slope=True, fill_slope=1.e-5)
 	sf.fill_pits()
 
+
+**Note**: For more information about the SinkFiller component_ :
+
+ .. _component: http://landlab.readthedocs.io/en/latest/landlab.components.sink_fill.html
+
 Step 5. Initializing the OverlandFlow component
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Most Landlab components are structured as a Python class. These classes are imported (as seen in **Step 1**) and then the user must create an instance of the class:
+
+.. code-block:: python
+
+	of = OverlandFlow(rmg, mannings_n=0.03, steep_slopes=True)
+
+When the instance of the class is created, parameters are passed as keywords to the class. All Landlab components take a grid as their first argument. All subsequent keywords are parameters used to control model behavior. Each Landlab component has documentation which lists the parameters. The OverlandFlow documentation is linked in the **Model description** section above. The example script shown here includes  parameters *Manning's n*, which takes a numerical value, and the stability criterion ``steep_slopes`` flag, which is passed a Boolean (``True`` or ``False``) value. Details about the stability criterion are provided in the next subsection.
+
 Stability criteria
 >>>>>>>>>>>>>>>>>
-
-Fixed links
->>>>>>>>>>>>>>>>>
+The OverlandFlow component is built off the de Almeida et al., (2012) algorithm for urban flood inundation, and is most stable in flat environments. Because of this, instabilities can arise when trying to apply the algorithm to steep landscapes. To adapt this model for use across a variety of terrains, stability criteria (following Coulthard et al., 2013) is implemented to using the ``steep_slopes`` flag. This method reduces flow discharge to keep flow subcritical according to the Froude number less than or equal to 1.0. For more information, see Adams et al., (in prep for *Geoscientific Model Development*). 
 
 Step 6. Precipitation inputs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
