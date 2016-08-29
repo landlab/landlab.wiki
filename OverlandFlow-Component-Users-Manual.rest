@@ -73,8 +73,11 @@ To build an OverlandFlow model, first the necessary Landlab components and utili
         from matplotlib import pyplot as plt # plotter functions are optional
 
 To run the test case presented here, two components are needed. First is the required ``OverlandFlow`` component, which will be used to calculate surface water discharge and surface water depth across the model grid. Also presented here is the ``SinkFiller`` component, which can be used optionally to pre-process the DEM. The ``SinkFiller`` component is described in more detail in **Step 4** of this Users Manual.
+
 To create a model domain, a Landlab RasterModelGrid instance must be initialized. In this example, the Landlab input/output suite of tools is used to read in a DEM that is formatted as an ESRI ASCII file ``read_esri_ascii``). Alternatively, a model domain can be manually created by the user. Both of these methods are described in detail in **Step 2** of this Users Manual. 
+
 Other Landlab utilities used in this example are the plotting library ``imshow_grid``, which is a utility that can plot a Landlab grid instance and data field in map view, as described in the **Plotting and visualization** section in this Users Manual. Also used are Landlab mapper functions, which can take data from one grid element (e.g.  links) and map that data to other grid elements (e.g. nodes). Here, the mapper method ``map_max_of_inlinks_to_node()`` is used to map the ``OverlandFlow`` component discharge values from grid links to nodes. Occasionally, the user will need to transfer data calculated on links onto nodes. There are numerous mapping methods that can transfer data from one grid element to another. This method simply takes the maximum value on the south or west link and maps it to the node. Other examples are described below in **Step 7**.
+
 Finally, additional Python packages are imported. In this example, both packages are dependencies of Landlab, which means they are required for Landlab installation and as such, should already be present on the user's machine. The scientific computing library NumPy is used for mathematical operations, and the matplotlib library is used for plotting model output.
 
 Step 2. Defining the model domain
@@ -90,7 +93,7 @@ There are two ways to implement a RasterModelGrid that work with Landlab: readin
 
 Reading in a watershed DEM
 >>>>>>>>>>>>>>>>>
-Landlab can easily interact with DEM data output by ESRI's ArcGIS software. In this example, the DEM `Square_TestBasin.asc' represents a single watershed. Reading in the data takes two lines of code, outlined here:
+Landlab can easily interact with DEM data output by ESRI's ArcGIS software. In this example, the DEM 'Square_TestBasin.asc' represents a single watershed. Reading in the data takes two lines of code, outlined here:
 
 .. code-block:: python
 
@@ -113,15 +116,53 @@ This example assumes that the model users knows the following information: the n
 
 Step 3. Setting the boundary conditions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Landlab contains several methods which can set and update boundary conditions at *node* and *link* grid elements. When modeling water flow across a grid, a user needs to predetermine locations where water can and cannot flow. If a user reads in a single watershed DEM, (as described in **Step 2**), there is a utility within Landlab that can handle the specific boundary conditions needed to control flow: 
 
 .. code-block:: python
 
-	rmg.set_watershed_boundary_condition(z)
+	rmg.set_watershed_boundary_condition(z, nodata_values=-9999.)
+
+By definition, a watershed has only one outlet, or open boundary location, and therefore all other nodes surrounding the watershed will be closed, or no flux, boundaries.
+The ``set_watershed_boundary_condition()`` method reads the gridded elevation data, (``z``), identifies the watershed outlet and sets it to an open boundary (also called a ``FIXED_VALUE_BOUNDARY` in Landlab).  An open boundary allows flux to leave the modeling domain.  Additionally, this methods also identifies all NODATA nodes (given a default value of -9999) and sets them to closed, or no flux, boundaries.
+
+**Note**: As of Landlab version 1.0.0., this method only works on single watersheds, and so assumes that the watershed has been clipped in ArcGIS and has only one outlet point. 
+
+Other boundary condition options
+>>>>>>>>>>>>>>>>>
+There are other options for boundary condition handling that are more appropriate for non-DEM modeling domains. (For a complete review of boundary condition handling in Landlab, review Hobley et al., in submission for *Earth Surface Dynamics* or Landlab documentation_: 
+
+ .. _documentation: https://github.com/landlab/landlab/wiki/Grid#boundary-condition-details-and-methods
+
+Here, the ``FIXED_GRADIENT`` boundary condition is described. The ``set_nodata_nodes_to_fixed_gradient()`` method sets all NODATA nodes to ``FIXED_GRADIENT``, and all boundary links (links that connect core nodes within the model domain to a fixed gradient nodes) are set to ``FIXED_LINK`` status. Then, boundary links can be updated with some input discharge value:
+
+.. code-block:: python
+
+	rmg.set_nodata_nodes_to_fixed_gradient(z) 
+	rmg.fixed_links = input_discharge_value
+
+This boundary condition can be useful because of how the underlying algorithm in OverlandFlow (de Almeida et al., 2012) updates discharge at each time step. In this model, discharge is calculated as a function of the neighboring discharge values: 
+
+.. figure:: images/deAlmeidaGridExample.png
+    :align: center
+
+Figure 2: The algorithm from de Almeida et al., (2012) uses discharge information on neighboring links to calculate discharge. Fixed link boundary conditions allow the user to set discharge on links along the boundary, so that the interior discharges can be updated using those manually-set fluxes.
+
+In this example, calculating discharge on q\ :sub:`x` requires discharge values q\ :sub:`x-1` and q\ :sub:`x+1`. If a link is along the boundary of the domain, the default value is 0. Fixed link boundary statuses allow the user to manually update the discharge value at a boundary link, to simulate some influx of water discharge into the model domain. 
+
+If the user desires, these fixed links can also be updated to contain flux value of their nearest interior neighbor. Following the earlier example, if discharge q\ :sub:`x-1` is at on a fixed boundary link, it can be updated to contain the value of its neighboring discharge q\ :sub:`x`. This is done exclusively in the OverlandFlow component. The user simply needs to call  ``default_fixed_links = True`` when initializing the ``OverlandFlow`` component, as described in **Step 5**. This method prevents flow from exiting the edge of the watershed onto NODATA nodes, and does not set an outlet node by default. If the user wants to set an outlet node to an open boundary, that must be done manually, not described here. 
 
 Step 4. Pre-processing the DEM (*Optional*)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+When modeling surface flow across a DEM and the user wants to ensure all water drains out of the system (that is, water is not trapped in pits or holes on the DEM surface), there must be a continuous flow path. In many applications, flow is allowed to exit a node in 8 directions ('D8'): the cardinal directions (East, North, West, South) and the diagonal directions (Northeast, Northwest, Southwest, Southeast). However, this model restricts flow to only the cardinal directions ('D4'). To create a continuous flow network, GIS applications often include a pit-filling regime to remove divots in the DEM surface so water can exit the pit and travel to the outlet. In ArcGIS, this pit-filling regime operates in 'D8':
 
-To initialize:
+.. figure:: images/D8_vs_D4.png
+    :align: center
+
+Figure 3: Comparison of 'D8' and 'D4' flow routing methods. The key difference: in 'D8' methods, flow can move diagonally out of a given node.
+
+However, in Landlab version 1.0.0., the OverlandFlow component is limited to the 'D4' regime. If a watershed DEM has been processed in ArcGIS, the flow network most likely follows a 'D8' path. When using the OverlandFlow component on a 'D8' network, the flow path may not be continuous.
+
+To address this discrepancy, the SinkFiller component in Landlab has been developed to accommodate both 'D8' or 'D4' pit-filling on a DEM. Running this component can take some time, particularly on large grids, so it is *optional* to run the OverlandFlow component. This component can be applied to our DEM in two lines of code, initializing the SinkFiller component and running the ``fill_pits()`` method:
 
 .. code-block:: python
 
