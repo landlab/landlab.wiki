@@ -305,10 +305,11 @@ Once the model is done running, the hydrograph can be plotted using the matplotl
 .. figure:: images/OverlandFlow_Manual_Hydrograph.png
     :align: center
 
-Figure 5: Sample hydrograph from the test basin, after a storm with intensity of 5 mm/hr for a duration of 2 hr.
+Figure 4: Sample hydrograph from the test basin, after a storm with intensity of 5 mm/hr for a duration of 2 hr.
 
 Water depth maps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+The Landlab plotting library includes a utility ``imshow__grid`` which can easily take a grid instance and plot data values from the grid in map view. This method also allows for customization of the plots. An example plotting water depth is shown here:
 
 .. code-block:: python
 
@@ -318,6 +319,14 @@ Water depth maps
 .. figure:: images/OverlandFlow_Manual_WaterDepth.png
     :align: center
 
+Figure 5: Map of water depths at time = 2 hr, for the sample storm on the square basin (5 mm/hr over duration of 2 hr).
+
+In this example, the water depths are plotted after 2 hours of model run time ``model_run_time`` = 7200 s in **Step 6**). The method ``imshow__grid`` takes a grid instance and data field by default. Optional methods displayed here include plot title, color bar title (``var__name``), color bar units (``var__units``), grid dimension units (``grid_units``), and matplotlib color map (``cmap``).
+
+**Note**: As of right now, ``imshow__grid`` plots data on nodes and cells. If the user wants to plot data from link elements, a mapper from link to cell or link to node must be used first. An extensive list of Landlab mapper_ methods is available on the documentation: 
+
+.. _mapper: http://landlab.readthedocs.io/en/latest/landlab.grid.base.html#mappers
+
 References
 ------------
 
@@ -325,8 +334,12 @@ Adams, J. M., Gasparini, N. M., Hobley, D. E. J., Tucker, G. E., Hutton, E. W. H
 
 Bates, P. D., Horritt, M. S., & Fewtrell, T. J. (2010). A simple inertial formulation of the shallow water equations for efficient two-dimensional flood inundation modelling. *Journal of Hydrology*, 387(1), 33-45.
 
+Chow, V.T., 1959, Open-channel hydraulics: New York, McGraw-Hill, 680 p.
+
+Coulthard, T. J., Neal, J. C., Bates, P. D., Ramirez, J., Almeida, G. A., and Hancock, G. R. (2013). Integrating the LISFLOOD-FP 2D hydrodynamic model with the CAESAR model: implications for modelling landscape evolution. *Earth Surface Processes and Landforms*, 38(15), 1897-1906.
+
 de Almeida, G. A., Bates, P., Freer, J. E., & Souvignet, M. (2012). Improving the stability of a simple formulation of the shallow water equations for 2‐D flood modeling. *Water Resources Research*, 48(5).
 
-Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Gasparini, N. M.,  Hutton, E. W. H., Istanbulluoglu, E. and Tucker, G. E.: Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics, in prep.
+Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Gasparini, N. M.,  Hutton, E. W. H., Istanbulluoglu, E. and Tucker, G. E.: Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics, in submission to *Earth Surface Dynamics*.
 
 Hunter, N. M., Horritt, M. S., Bates, P. D., Wilson, M. D., & Werner, M. G. (2005). An adaptive time step solution for raster-based storage cell modelling of floodplain inundation. *Advances in Water Resources*, 28(9), 975-991.
