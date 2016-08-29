@@ -237,6 +237,7 @@ The key part of any Landlab model driver is the time loop, where components reca
 	elapsed_time += of.dt
 
 This code snippet is described here:
+
 - This OverlandFlow example loops through time as a ``while`` loop. After each time loop, ``elapsed_time`` is increased until it exceeds ``model_run_time``.
 
 - An adaptive time step is recommended, and is calculated here at the start of each time loop. (See the next subsection for more information about the adaptive time step). 
@@ -255,7 +256,11 @@ This code snippet is described here:
 
 Adaptive time step
 >>>>>>>>>>>>>>>>>
+de Almeida et al., (2012) implement an adaptive time step to maintain model stability and computational efficiency. This adaptive time step follows Hunter et al., (2005). By default, the OverlandFlow component calculates this adaptive time step. It is listed explicitly the **Step 7** code for clarity. If that lines was removed from that code, the component would still call ``calc_time_step()`` every time the ``overland_flow()`` method is called.
 
+Alternatively, an explicit time step can be passed to the ``overland_flow()`` method. However, this method cannot guarantee model stability. Numerical instability in the model can drive surface water depth 'checkerboarding' patterns. Additionally, water mass imbalances can be linked to model instability. If an explicit time step must be used, a small time step is recommended to maintain model stability. 
+
+**Note**: Model behavior can vary across different parameter space and grid resolution. Stability testing is always recommended.
 
 Plotting and visualization
 ------------
@@ -299,6 +304,8 @@ Once the model is done running, the hydrograph can be plotted using the matplotl
 
 .. figure:: images/OverlandFlow_Manual_Hydrograph.png
     :align: center
+
+Figure 5: Sample hydrograph from the test basin, after a storm with intensity of 5 mm/hr for a duration of 2 hr.
 
 Water depth maps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
