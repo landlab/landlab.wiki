@@ -187,18 +187,73 @@ The OverlandFlow component is built off the de Almeida et al., (2012) algorithm 
 
 Step 6. Precipitation inputs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Often, the user will want to route a precipitation event or a series of precipitation events across a watershed.There are two methods for setting precipitation parameters in the OverlandFlow component.
+
+**Note**: At the moment, only uniform precipitation events have been tested using this component.
+
 Constant precipitation input
 >>>>>>>>>>>>>>>>>
+This is the simplest method, and is used when a constant precipitation intensity is routed for the entirety of a model run (model_run_time). In this example, rainfall__intensity (units [m s\ :sup:`-1`]) is passed when the OverlandFlow component is initialized (**Step 5**):
+
+.. code-block:: python
+
+	elapsed_time = 0.0
+	model_run_time = 86400.
+	of = OverlandFlow(rmg, steep_slopes=True, rainfall_intensity=1.38889 * (10**-6)) # m/s
 
 Single storm event
 >>>>>>>>>>>>>>>>>
+Alternatively, a user may decide to route an event where rainfall stops, and water drains from the system. The simplest case is a single storm event, presented here:
+
+.. code-block:: python
+
+	elapsed_time = 0.0
+	model_run_time = 86400.
+
+	storm_duration = 7200.0
+	rainfall_mmhr = 5.
+
+In this example, storm characteristics (duration and intensity) are set separately from the OverlandFlow component  initialization. These characteristics are used in a time loop within the model driver (seen in **Step 7**). While elapsed_time in a model is less than storm duration, the precipitation intensity is input across all nodes in the model domain. When the storm event ends, the precipitation intensity is reset to 0 [m s\ :sup:`-1`], allowing the water remaining in the system to drain out. 
 
 Step 7. Iterate through time
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Adaptive time step
->>>>>>>>>>>>>>>>>
+The key part of any Landlab model driver is the time loop, where components recalculate the processes, and update their necessary data values. In the OverlandFlow component, during a time loop, at each time step, surface water discharge and surface water depth are recalculated. A simple example of an OverlandFlow time loop is presented here:
 
-Mapping flux divergence to nodes (*Optional*)
+.. code-block:: python
+
+	while elapsed_time < model_run_time:
+
+	of.dt = of.calc_time_step()     # Adaptive time step
+
+	if elapsed_time < (storm_duration):
+		of.rainfall_intensity =  rainfall_mmhr * (2.777778 * 10**-7)
+	else:
+        	of.rainfall_intensity = 0.0
+  
+	of.overland_flow()
+        
+	rmg.at_node['surface_water__discharge'] = (map_max_of_inlinks_to_node(rmg, np.abs(of.q)) * rmg.dx))
+																			
+	elapsed_time += of.dt
+
+This code snippet is described here:
+- This OverlandFlow example loops through time as a ``while`` loop. After each time loop, ``elapsed_time`` is increased until it exceeds ``model_run_time``.
+
+- An adaptive time step is recommended, and is calculated here at the start of each time loop. (See the next subsection for more information about the adaptive time step). 
+
+- Inside the time loop, there is a test to see if the ``elapsed_time`` is less than the ``storm_duration``. If so, the rainfall intensity property of OverlandFlow is updated to the rainfall intensity (here converted from [mm hr\ :sup:`-1` to [m s\ :sup:`-1`). 
+
+- If the ``elapsed_time`` is greater than the ``storm_duration``, the rainfall intensity parameter of the OverlandFlow component is reset to 0 [m s\ :sup:`-1`].
+
+- After the rainfall intensity is set, the actual process method ``overland_flow()`` is called. This method calculate discharge as a function of the de Almeida et al., (2012) algorithm and updates the Landlab data fields for ``surface_water__discharge`` and ``surface_water__depth`` on links and nodes respectively.
+
+- To demonstrate Landlab's mapper functionality, here the absolute value ``surface_water__discharge`` values ``of.q`` are calculated and mapped to their node neighbors. For simplicity, these discharge values are converted from units of [m\ :sup:`2` s\ :sup:`-1`] to [m\ :sup:`3` s\ :sup:`-1`].
+
+- At the end of each loop, ``elapsed_time`` is updated with the adaptive time step. 
+
+**Note**: If using the adaptive time step, it may be possible that both the storm duration and model run time may be exceeded if the calculated time step is too large. It is recommended the use add additional logic tests to ensure both the storm_duration and model_run_time are not exceeded. during the time loop. 
+
+Adaptive time step
 >>>>>>>>>>>>>>>>>
 
 
@@ -221,7 +276,7 @@ To plot a hydrograph, the user simply needs to save the discharge value at a giv
 During time loop:
 >>>>>>>>>>>>>>>>>
 
-The OverlandFlow component calculates discharge in units of [L\ :sup:`2` T\ :sup:`-1`]. In this example (and in Adams et al., *in prep. for Geoscientific Model Development*), discharge is plotted as a volumetric flux. To convert the calculated discharge (*q*) to a volumetric discharge (*Q*), it can be multiplied by the fact width, or grid resolution (*dx*) of the model grid. Similarly, time is converted from units of seconds (*s*) to hours (*hr*)
+The OverlandFlow component calculates discharge in units of [m\ :sup:`2` s\ :sup:`-1`]. In this example (and in Adams et al., *in prep. for Geoscientific Model Development*), discharge is plotted as a volumetric flux. To convert the calculated discharge (*q*) to a volumetric discharge (*Q*), it can be multiplied by the fact width, or grid resolution (*dx*) of the model grid. Similarly, time is converted from units of seconds (*s*) to hours (*hr*)
 
 .. code-block:: python
 
