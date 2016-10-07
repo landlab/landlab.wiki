@@ -8,9 +8,9 @@
 
 Landlab has some known issues when operating alongside GRASS GIS, the open-source GIS software package. If you're familiar with GRASS, this will probably come as no surprise to you, since GRASS has known issues a lot of the time. We believe these difficulties only apply to Apple Macs, but it's always possible these exist on other platforms too.
 
-The specific problem relates to GRASS needing to bind to your machine's 32bit system Python when installed on a Mac, as opposed to the Conda python distribution you will install during Landlab setup. If you install GRASS before Anaconda, you should not have any problems, but if you install Anaconda first, you will not have a good day. However, there is a (relatively) simple work-around for this if you do end up in this situation, and can't face removing Anaconda while you install GRASS.
+The specific problem relates to GRASS needing to bind to your machine's 32bit system Python when installed on a Mac, as opposed to the Conda python distribution you will install during Landlab setup. If you install GRASS before Anaconda, you should not have any problems, but if you install Anaconda first, you will not have a good day. However, there is a (relatively) simple work-around for this if you do end up in this situation, and can't face removing Anaconda entirely while you install GRASS.
 
-Note that on modern Macs, there is also a second critical issue which will prevent you from installing (and indeed launching) GRASS. GRASS is fundamentally incompatible with an inbuilt security widget that is embedded in OSX Yosemite - and I'm guessing Sierra, but I suspect of you're brave enough to be running GRASS on Sierra already, you probably don't need our help! It is nonetheless possible to disable this security, however (see below).
+Note that on modern Macs, there is also a second critical issue which will prevent you from installing (and indeed launching) GRASS. GRASS is fundamentally incompatible with an inbuilt security widget that is embedded in OSX Yosemite - and I'm guessing also Sierra, but I suspect of you're brave enough to be running GRASS on Sierra already, you probably don't need our help! It is nonetheless possible to disable this security, however (see below).
 
 
 Installing GRASS after Anaconda
