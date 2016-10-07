@@ -9,6 +9,7 @@
 ## Installation
  - [[ Instructions for a standard install | Installing-Landlab ]]
  - [[ Installing from source code, "developer install" | Installing-Landlab-from-source-code-("developer-install") ]]
+ - [[ Help with installing GRASS GIS once Anaconda is on your machine | Installing-GRASS-after-installing-Landlab ]]
 
 ## Basics of Python
 If you are new to Python or scientific programming, start with an intro to the nuts and bolts of Landlab:
