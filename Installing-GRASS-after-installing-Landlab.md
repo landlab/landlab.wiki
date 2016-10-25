@@ -10,11 +10,13 @@ Landlab has some known issues when operating alongside GRASS GIS, the open-sourc
 
 The specific problem relates to GRASS needing to bind to your machine's 32bit system Python when installed on a Mac, as opposed to the Conda python distribution you will install during Landlab setup. If you install GRASS before Anaconda, you should not have any problems, but if you install Anaconda first, you will not have a good day. However, there is a (relatively) simple work-around for this if you do end up in this situation, and can't face removing Anaconda entirely while you install GRASS.
 
-Note that on modern Macs, there is also a second critical issue which will prevent you from installing (and indeed launching) GRASS. GRASS is fundamentally incompatible with an inbuilt security widget that is embedded in OSX Yosemite - and I'm guessing also Sierra, but I suspect of you're brave enough to be running GRASS on Sierra already, you probably don't need our help! It is nonetheless possible to disable this security, however (see below).
+Note that on modern Macs, there is also a second critical issue which will prevent you from installing (and indeed launching) GRASS. GRASS is fundamentally incompatible with an inbuilt security widget that is embedded in both OSX El Capitan and Sierra. It is nonetheless possible to disable this security, however (see below).
 
 
 Installing GRASS after Anaconda
 ===============================
+
+(Before trying this, test that you definitely cannot install GRASS. There's always a chance that you already had the troublesome libraries and won't need to do this.)
 
 The key issue is that GRASS GIS has a python library called `wxpython` as one of its dependencies, but that `wxpython` only exists as a 32bit release for Mac system architecture. Conversely, Anaconda is only easily accessible as a 64bit release. Happily, this is only an issue while installing GRASS, so if you're smart you can set the system back to its original Python during install, then switch it back to Anaconda once you have GRASS up and running.
 
@@ -27,8 +29,8 @@ Once you've done this, you can follow the normal GRASS instructions, installing 
 Except...
 
 
-GRASS won't run on OSX Yosemite
-===============================
+GRASS won't run on OSX El Capitan and later
+===========================================
 
 This isn't really our problem, but we suspect it will nonetheless catch out many of our users. Apparently, Apple have added an inbuilt layer of security ("CSR") to their newest operating systems, which treats GRASS as hostile software and stops it running. A solution which you may be able to find online is to simply disable this security. This is done by rebooting into recovery mode, opening a terminal, and running `csrutil disable`, then restarting as normal. _Allegedly_, doing this creates no additional security risks beyond what have been present on older OSX releases for a long time, but PROCEED AT YOUR OWN RISK. You'll have to leave it turned off to get GRASS to run. (Reinstate it with `csrutil enable`, as you'd expect.)
 
