@@ -21,6 +21,7 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 
 ## Presentations
 ###2016
+Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S. and Istanbulluoglu, E. (2016). Flooding and erosion after the Buffalo Creek fire: a modeling approach using Landlab. The Geological Society of American Annual Meeting, Denver, Colorado, Sept 2016. [[abstract | https://gsa.confex.com/gsa/2016AM/webprogram/Paper285844.html]]
 
 Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Integrating a 2-D hydrodynamic model into the Landlab modeling framework. Paper presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-086]] 
 
