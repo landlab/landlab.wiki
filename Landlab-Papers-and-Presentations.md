@@ -8,6 +8,8 @@
 
 ## Peer-reviewed journal articles
 
+Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E, and Tucker, G.E. Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics. _Earth Surface Dynamics_, September 2016. [[abstract | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/]]  | [[paper | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/esurf-2016-45.pdf]]
+
 Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. CellLab-CTS 2015: continuous-time stochastic cellular automaton
 modeling using Landlab. _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf?utm_content=buffera7db6&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer]]
 
