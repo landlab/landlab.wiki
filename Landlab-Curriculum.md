@@ -1,4 +1,5 @@
-## Landscape Evolution with Landlab by Andy Wickert, University of Minnesota
+## Landscape Evolution with Landlab 
+by Andy Wickert, University of Minnesota
 
 ### The Code
 ```
