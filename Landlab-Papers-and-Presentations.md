@@ -8,23 +8,23 @@
 
 ## Peer-reviewed journal articles
 
-Adams, J.M., Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. The Landlab OverlandFlow component: a Python library for computing shallow-water flow across watersheds. _Geoscientific Model Development_, November 2016. [[abstract | http://www.geosci-model-dev-discuss.net/gmd-2016-277/]]  | [[paper | http://www.geosci-model-dev-discuss.net/gmd-2016-277/gmd-2016-277.pdf]]
+Adams, J.M., Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. **The Landlab OverlandFlow component: a Python library for computing shallow-water flow across watersheds.** _Geoscientific Model Development_, November 2016. [[abstract | http://www.geosci-model-dev-discuss.net/gmd-2016-277/]]  | [[paper | http://www.geosci-model-dev-discuss.net/gmd-2016-277/gmd-2016-277.pdf]]
 
-Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E, and Tucker, G.E. Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics. _Earth Surface Dynamics_, September 2016. [[abstract | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/]]  | [[paper | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/esurf-2016-45.pdf]]
+Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E, and Tucker, G.E. **Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics.** _Earth Surface Dynamics_, September 2016. [[abstract | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/]]  | [[paper | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/esurf-2016-45.pdf]]
 
-Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. CellLab-CTS 2015: continuous-time stochastic cellular automaton
-modeling using Landlab. _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf]]
+Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. **CellLab-CTS 2015: continuous-time stochastic cellular automaton**
+**modeling using Landlab.** _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf]]
 
 Wickert, A.D. 
-Open-source modular solutions for flexural isostasy: gFlex v1.0. _Geoscientific Model Development_, March 2015. [[abstract | http://www.geosci-model-dev.net/9/997/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/997/2016/gmd-9-997-2016.pdf]]
+**Open-source modular solutions for flexural isostasy: gFlex v1.0.** _Geoscientific Model Development_, March 2015. [[abstract | http://www.geosci-model-dev.net/9/997/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/997/2016/gmd-9-997-2016.pdf]]
 
 ## Peer-reviewed conference proceedings
 
-Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tucker, G.E., and Istanbulluoglu, E. (2014) Landlab: Sustainable Software Development in Practice. Proceedings of 2nd Workshop on Sustainable Software for Science: Practice and Experiences.  [[paper | https://figshare.com/articles/Landlab_Sustainable_Software_Development_in_Practice/1097629]]
+Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tucker, G.E., and Istanbulluoglu, E. (2014) **Landlab: Sustainable Software Development in Practice. Proceedings of 2nd Workshop on Sustainable Software for Science: Practice and Experiences.**  [[paper | https://figshare.com/articles/Landlab_Sustainable_Software_Development_in_Practice/1097629]]
 
 ## Press
 
-"Grad student helps build model to study wildfires." Benjamin Morris, _New Wave: Tulane News_. 
+**"Grad student helps build model to study wildfires."** Benjamin Morris, _New Wave: Tulane News_. 
 November 11, 2016 [[article | https://news.tulane.edu/news/grad-student-helps-build-model-study-wildfires]]
 
 ## Presentations
