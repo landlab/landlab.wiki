@@ -125,4 +125,6 @@ plt.show()
 
 ### The Assignment
 
+<img width="600" src="https://raw.githubusercontent.com/wiki/landlab/landlab/images/landscape_evolution_assignment_AW.jpg">
+
 [[download pdf | images/landscape_evolution_assignment_AW.pdf ]]
