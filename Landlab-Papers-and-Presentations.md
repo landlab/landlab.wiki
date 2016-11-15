@@ -25,7 +25,7 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 ## Press
 
 [[Grad student helps build model to study wildfires. | https://news.tulane.edu/news/grad-student-helps-build-model-study-wildfires]] Benjamin Morris, _New Wave: Tulane News_. 
-November 11, 2016 [[article | https://news.tulane.edu/news/grad-student-helps-build-model-study-wildfires]]
+November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-build-model-study-wildfires]]
 
 ## Presentations
 ###2016
