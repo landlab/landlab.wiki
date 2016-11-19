@@ -39,7 +39,7 @@ Path problems can be solved by editing your environmental variables. How you do 
 MAC/LINUX
 ------------
 
-To set your path variables in a MAC/LINUX system, you will need to manually edit the `.profile` or `.rc` files for your terminal shell.
+To set your path variables in a MAC/LINUX system, you will need to manually edit the ``.profile`` or ``.rc`` files for your terminal shell.
 
 The most commonly used shell is ``bash``. Both Anaconda and Canopy assume you're running the bash shell and will put the path to your install there.
 
