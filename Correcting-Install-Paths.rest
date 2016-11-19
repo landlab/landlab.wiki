@@ -107,7 +107,13 @@ for the shell commands to do this will probably also be different in each shell!
 
 **The skinny:** Find any references to the distribution you want and make sure they are inserted near the beginning of the path for the shell you are using. Alternatively, you can simply put the comment-out symbol ``#`` in front of the lines that are referring to the incorrect path you see when you type ``which python``.
 
-Try [[ THE TEST | Installing-Landlab-with-Anaconda#test-landlab-install ]] again.
+Type ::
+
+     > which python
+     > which ipython
+
+In both cases the path should be the same and point to your distribution. 
+
 
 PC
 ------------
@@ -145,7 +151,12 @@ more information on the PATHs used by Canopy if you're still struggling.
 Note that modifying the User Variables will only affect the current user account. Add the
 text—carefully!!—to the System Variables if you want the changes for all users.
 
-Try [[ THE TEST | Installing-Landlab-with-Anaconda#test-landlab-install ]] again.
+Type ::
+
+     > which python
+     > which ipython
+
+In both cases the path should be the same and point to your distribution. 
 
 Other issues
 >>>>>>>>>>>>
