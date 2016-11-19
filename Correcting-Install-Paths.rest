@@ -103,7 +103,7 @@ As of this writing (11/2016), the default path for an Anaconda installation on O
 
 If you are using a shell other than Bash, you can likely find the correct line of instruction in ``.bash_profile`` and then simply copy it and place it in your shell's ``.profile`` and ``.rc`` files so that they point to your Anaconda binaries. However, your shell's ``.profile`` and ``.rc`` files
 will have different names, so refer to this page for some guidance on the names of configuation files for popular shells [[ https://en.wikipedia.org/wiki/Unix_shell | https://en.wikipedia.org/wiki/Unix_shell ]]. Note the syntax
-for the shell commands to do this will probably also be different in each shell! But since both Anaconda and Canopy assume you are using Bash, another clue will be to start with a copy of the (correct) path they placed in your `.profile` or `.bash_profile` file and copy that line to both the ``.profile`` and ``.rc`` file of the shell you are using.
+for the shell commands to do this will probably also be different in each shell! But since both Anaconda and Canopy assume you are using Bash, another clue will be to start with a copy of the (correct) path they placed in your `.profile` or `.bash_profile` file and copy that line to both the ``.profile`` and ``.rc`` files of the shell you are using.
 
 **The skinny:** Find any references to the distribution you want and make sure they are inserted near the beginning of the path for the shell you are using. Alternatively, you can simply put the comment-out symbol ``#`` in front of the lines that are referring to the incorrect path you see when you type ``which python``.
 
