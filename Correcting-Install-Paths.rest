@@ -148,10 +148,10 @@ text—carefully!!—to the System Variables if you want the changes for all use
 Try [[ THE TEST | Installing-Landlab-with-Anaconda#test-landlab-install ]] again.
 
 Other issues
-============
+>>>>>>>>>>>>
 
-1. Other install issues often mean that some component of your Python distribution is out
-of date. A very common culprit is setuptools, which—extremely frustratingly—isn't
+Other install issues often mean that some component of your Python distribution is out
+of date. A very common culprit is ``setuptools``, which—extremely frustratingly—isn't
 updated by a ``conda update --all`` call for Anaconda. Other packages can also cause this
 kind of problem if out of date. An example of a ``setuptools`` related error we've seen
 recently ends with::
@@ -167,8 +167,8 @@ Resolve the issue by updating your distribution. For Anaconda, from a terminal j
     > conda update --all
     > conda update setuptools
 
-Finally, if you are still having problems, you can start again from scratch.
+Finally, if you are still having problems, you can use the nuclear option and start again from scratch.
 
-For example, your Anaconda distribution is contained in one folder. You can simply move this folder to the trash and install a fresh version following the directions on the Anaconda site.
+For example, your Anaconda distribution is contained in one folder. You can move this folder to the trash and install a fresh version following the directions on the Anaconda site.
 
-Update conda and pip, uninstall Landlab, and then install a fresh copy.
+Update ``conda`` and ``pip``, uninstall Landlab, and then install a fresh copy.
