@@ -112,7 +112,7 @@ Type ::
      > which python
      > which ipython
 
-In both cases the path should be the same and point to your distribution. 
+In both cases the path should be the same and reference your distribution. 
 
 
 PC
@@ -156,7 +156,7 @@ Type ::
      > which python
      > which ipython
 
-In both cases the path should be the same and point to your distribution. 
+In both cases the path should be the same and reference your distribution. 
 
 Other issues
 >>>>>>>>>>>>
