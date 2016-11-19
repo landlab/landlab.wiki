@@ -43,7 +43,7 @@ To set your path variables in a MAC/LINUX system, you will need to manually edit
 
 The most commonly used shell is ``bash``. Both Anaconda and Canopy assume you're running the Bash shell and will put the path to your install there.
 
-To find out which shell you're running, open a terminal window and type ``echo $SHELL`` from the prompt. Anything other than `/bin/bash` being returned
+To find out which shell you're running, open a terminal window and type ``echo $SHELL`` from the prompt. Anything other than ``/bin/bash`` being returned
 will require a little more manual set up as described below.
 
 Now that you know which shell you are using, find out where your computer is looking for your Python files. From the prompt, type ``echo $PATH``.
@@ -64,31 +64,31 @@ Now get a list of all the files in this folder, including the hidden ones::
 
 Have a thorough look at this list.
 
-If you are using Bash, you're looking for files called `.profile` and
-`.bash_profile`. Which you have will depend on your system configuration. If you have
-*both*, this is probably the root cause of your problem; `.bash_profile` overrides
-`.profile` if both are present. In this case, open `.profile` and copy everything you
-find inside across to `.bash_profile`.
+If you are using Bash, you're looking for files called ``.profile`` and
+``.bash_profile``. Which you have will depend on your system configuration. If you have
+*both*, this is probably the root cause of your problem; ``.bash_profile`` overrides
+``.profile`` if both are present. In this case, open ``.profile`` and copy everything you
+find inside across to ``.bash_profile``.
 
 For example, your profile likely contains several (repeated?) entries clearly referring to Canopy or "EPD" or Anaconda.
 You can safely comment out any old installs or repeated text in this
 file. (Remember, # is the "comment out" symbol in the Bash terminal). Make sure you
 don't actually delete anything else, and we recommend you don't actually remove the
-.profile file.
+``.profile`` file.
 
 Use your favorite Unix editor to make the changes—almost all machines
-have `nano`, which is super basic, but works. Once you're done, save (Ctrl-X, say yes to
-save in `nano`), then quit and restart any apps that are using Python—including the
+have ``nano``, which is super basic, but works. Once you're done, save (Ctrl-X, say yes to
+save in ``nano``), then quit and restart any apps that are using Python—including the
 terminal app itself. [[ Test | Installing-Landlab-with-Anaconda#test-landlab-install ]] if this solved your problem.
 
-If you only have one of `.bash_profile` or `.profile`, open it in an editor and have a
+If you only have one of ``.bash_profile`` or ``.profile``, open it in an editor and have a
 look. You're looking for any obvious references to Python or your distribution (Anaconda, Canopy) on any of the uncommented-out
 lines. You'll probably see several lines that look something like::
 
     PATH="Users/<your user name>/Library/...:${PATH}"
     export PATH
 
-These lines are modifying your environment property PATH, by prepending the new path ``Users/<your user name> /Library/...`` to the old path ``${PATH}``.
+These lines are modifying your environment property PATH, by prepending the new path, ``Users/<your user name> /Library/...``, to the old path, ``${PATH}``.
 
 Lines closer to the end of the file can prepend folders closer to the beginning of your PATH.
 
