@@ -8,7 +8,8 @@
 
 ## Peer-reviewed journal articles
 
-Adams, J.M., Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. **The Landlab OverlandFlow component: a Python library for computing shallow-water flow across watersheds.** _Geoscientific Model Development_, November 2016. [[abstract | http://www.geosci-model-dev-discuss.net/gmd-2016-277/]]  | [[paper | http://www.geosci-model-dev-discuss.net/gmd-2016-277/gmd-2016-277.pdf]]
+Adams, J.M., Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. 
+**The Landlab OverlandFlow component: a Python library for computing shallow-water flow across watersheds.** _Geoscientific Model Development_, November 2016. [[abstract | http://www.geosci-model-dev-discuss.net/gmd-2016-277/]]  | [[paper | http://www.geosci-model-dev-discuss.net/gmd-2016-277/gmd-2016-277.pdf]]
 
 Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E, and Tucker, G.E. **Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics.** _Earth Surface Dynamics_, September 2016. [[abstract | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/]]  | [[paper | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/esurf-2016-45.pdf]]
 
@@ -16,7 +17,8 @@ Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., A
 **modeling using Landlab.** _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf]]
 
 Wickert, A.D. 
-**Open-source modular solutions for flexural isostasy: gFlex v1.0.** _Geoscientific Model Development_, March 2015. [[abstract | http://www.geosci-model-dev.net/9/997/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/997/2016/gmd-9-997-2016.pdf]]
+**Open-source modular solutions for flexural isostasy: gFlex v1.0.** _Geoscientific Model Development_, 9, 997-1017, doi:10.5194/gmd-9-997-2016, 2016. [[abstract | http://www.geosci-model-dev.net/9/997/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/997/2016/gmd-9-997-2016.pdf]]
+
 
 ## Peer-reviewed conference proceedings
 
