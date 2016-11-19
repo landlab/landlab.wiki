@@ -14,15 +14,15 @@ Known issues, and their symptoms
 Based on our experience of guiding users through the install process so far, we have
 found that the vast majority of technical issues arise due to one of three problems: 
 
-1 - Python version conflicts. Over time as various 
+- 1 Python version conflicts. Over time as various 
 copies and versions of Python accumulate on computers used
 frequently for scientific computing, your machine can become confused over which version it should be using at a given time. 
 
-2 - Terminal shell configuration files. Other problems may occur if you have ever messed about with your `.profile`,
+- 2 Terminal shell configuration files. Other problems may occur if you have ever messed about with your `.profile`,
 `.bash_profile`, or `.bashrc` files (Mac/Linux) or your Environment Variables (PC).
 In such situations, you're likely to need `The Hard Way <https://github.com/landlab/landlab/wiki/Correcting-Python-Version#the-hard-way>`_.
 
-3 - And finally, these path issues will also almost always happen if you're not running bash
+- 3 And finally, these path issues will also almost always happen if you're not running bash
 (the most commonly used UNIX shell). Find out which shell you're running with
 ``echo $SHELL`` from the prompt (both Anaconda and
 Canopy assume you're running bash). Anything other than `/bin/bash` being returned
