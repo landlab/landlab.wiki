@@ -1,10 +1,10 @@
-[Landlab](http://landlab.github.io) | 
+[Landlab](http://landlab.github.io) |
 [[About | About]] |
 [[Examples | Examples]] |
 [[User Guide | User-Guide]] |
 [Developer API](http://landlab.readthedocs.org/en/latest/#developer-documentation) |
 [[Tutorials| Tutorials ]] |
-[[FAQs |FAQs]] 
+[[FAQs |FAQs]]
 
 <p>
     This should work for <a href="https://www.continuum.io/downloads">Anaconda</a> users with Windows 7+, Mac OS 10.6+, or Ubuntu
@@ -41,7 +41,7 @@
   </p>
   <p>
     If you don’t see reference to your newly installed
-    distribution (i.e., <code>/anaconda</code>), <a href="https://github.com/landlab/landlab/wiki/Correcting-Python-Version">click here</a> to resolve the problem.
+    distribution (i.e., <code>/anaconda</code>), <a href="https://github.com/landlab/landlab/wiki/Correcting-Install-Paths">click here</a> to resolve the problem.
   </p>
 
   <p>
@@ -59,7 +59,7 @@
     Alternatively you can open a standard terminal window, such as an
     xterm (X11.app) or terminal window (Terminal.app) on a Mac, or a command
     prompt on a Windows machine. If you do use a standard terminal and run into
-    problems, make sure you have <a href="https://github.com/landlab/landlab/wiki/Correcting-Python-Version">resolved your path issues.</a>
+    problems, make sure you have <a href="https://github.com/landlab/landlab/wiki/Correcting-Install-Paths">resolved your path issues.</a>
   </p>
 
   <p>

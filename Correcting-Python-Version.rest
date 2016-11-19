@@ -1,4 +1,4 @@
-`Landlab <http://landlab.github.io>`_ | 
+`Landlab <http://landlab.github.io>`_ |
 [[ About | About ]] |
 [[ Examples | Examples ]] |
 [[ User Guide | User-Guide ]] |
@@ -6,30 +6,30 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
-.. _correcting_python_version:
+.. _correcting_install_paths:
 
 Known issues, and their symptoms
 ================================
 
 Based on our experience of guiding users through the install process so far, we have
-found that the vast majority of technical issues arise due to one of three problems: 
+found that the vast majority of technical issues arise due to one of three problems:
 
 1- Python version conflicts. Over time as various copies and versions of Python accumulate on computers used
-frequently for scientific computing, your machine can become confused over which version it should be using at a given time. 
+frequently for scientific computing, your machine can become confused over which version it should be using at a given time.
 
 2- Terminal shell configuration files. Other problems may occur if you have ever messed about with your `.profile`, `.bash_profile`, or `.bashrc` files (Mac/Linux) or your Environment Variables (PC).
-In such situations, you're likely to need `The Hard Way <https://github.com/landlab/landlab/wiki/Correcting-Python-Version#the-hard-way>`_.
+In such situations, you're likely to need `The Hard Way <https://github.com/landlab/landlab/wiki/Correcting-Install-Paths#the-hard-way>`_.
 
 3- And finally, these path issues will also almost always happen if you're not running bash
 (the most commonly used UNIX shell). Find out which shell you're running with ``echo $SHELL`` from the prompt (both Anaconda and Canopy assume you're running bash). Anything other than `/bin/bash` being returned
-here will require a little more manual set up as described below. 
+here will require a little more manual set up as described below.
 
 We're going to assume that if you've modified
 your shell, you probably know enough to fix this problem yourself. However, a clue
 to get you started is that you'll need to modify the unix path in either the ``.profile`` or ``.rc`` file
 for your shell (...which is named differently according to which shell it is—
 see this page for some guidance [[ https://en.wikipedia.org/wiki/Unix_shell | https://en.wikipedia.org/wiki/Unix_shell ]]) so that it also points to your Anaconda binaries. Note the syntax
-for the shell commands to do this will probably also be different in each shell! But since both Anaconda and Canopy assume you are using bash, another clue will be to start with a copy of the (correct) path they placed in your `.profile` or `.bash_profile` file and place it in the ``.profile`` or ``.rc`` file of the shell you are using, as outlined [[ below | Correcting-Python-Version#the-hard-way ]]. 
+for the shell commands to do this will probably also be different in each shell! But since both Anaconda and Canopy assume you are using bash, another clue will be to start with a copy of the (correct) path they placed in your `.profile` or `.bash_profile` file and place it in the ``.profile`` or ``.rc`` file of the shell you are using, as outlined [[ below | Correcting-Install-Paths#the-hard-way ]].
 
 
 SYMPTOMS:
@@ -66,7 +66,7 @@ Go to `Preferences`. Under `General`, you will see text telling you Canopy is no
 default environment, with a button to push saying `Set as default`. Press it.
 
 Unfortunately, in Anaconda, you have to set this up more yourself. See `The Hard Way
-<https://github.com/landlab/landlab/wiki/Correcting-Python-Version#the-hard-way>`_.
+<https://github.com/landlab/landlab/wiki/Correcting-Install-Paths#the-hard-way>`_.
 
 .. _the_hard_way:
 
@@ -90,14 +90,14 @@ Have a thorough look at this list. You're looking for files called `.profile` an
 `.bash_profile`. Which you have will depend on your system configuration. If you have
 *both*, this is probably the root cause of your problem; `.bash_profile` overrides
 `.profile` if both are present. In this case, open `.profile` and copy everything you
-find inside across to `.bash_profile`. 
+find inside across to `.bash_profile`.
 
 If you've already tried The Easy Way, profile
 will probably contain several (repeated?) entries clearly referring to Canopy or "EPD"
 having tried to reset itself as default. You can safely delete any repeated text in this
 file. (Remember, # is the "comment out" symbol in the Bash terminal). Make sure you
 don't actually delete anything else, and we recommend you don't actually remove the
-.profile file. 
+.profile file.
 
 Use your favorite Unix editor to make the changes—almost all machines
 have `nano`, which is super basic, but works. Once you're done, save (Ctrl-X, say yes to
@@ -116,7 +116,7 @@ composite string containing lots of addresses that your computer searches—in o
 
     echo $PATH
 
-from the terminal. 
+from the terminal.
 
 The key here is to understand that *things
 nearer the front of the PATH list get precedence*. So find any references to the distribution you want and make sure they are inserted near the beginning of the path. Alternatively, you can simply put the comment-out symbol ``#`` in front of the lines that are referring to the path you see when you type ``which python``.
@@ -131,9 +131,9 @@ As of this writing (1/2/2016), the default path for an Anaconda installation on 
 
     export PATH="/Users/<your user name here>/anaconda/bin:$PATH"
 
-If you are using a shell other than bash, you can likely find the correct line of instruction in ``.bash_profile`` and then simply copy it and place it in your shell's profile file. 
+If you are using a shell other than bash, you can likely find the correct line of instruction in ``.bash_profile`` and then simply copy it and place it in your shell's profile file.
 
-**Your goal** is to simply have your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``. And…that's not so hard after all! 
+**Your goal** is to simply have your *new* distribution appear near the beginning of the ``PATH`` that results when you type ``echo $PATH``. And…that's not so hard after all!
 
 **PC**. On a PC, the same principle of modifying your environment variables applies, but
 you access them differently. Go to the Control Panel, then System. On Windows 8, you then

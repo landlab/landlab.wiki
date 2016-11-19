@@ -1,10 +1,10 @@
-[Landlab](http://landlab.github.io) | 
+[Landlab](http://landlab.github.io) |
 [[ About | About ]] |
 [[ Examples | Examples ]] |
 [[ User Guide | User-Guide ]] |
 [ Developer API](http://landlab.readthedocs.org/en/latest/#developer-documentation) |
 [[ Tutorials| Tutorials ]] |
-[[ FAQs | FAQs ]] 
+[[ FAQs | FAQs ]]
 
 Landlab has some known issues when operating alongside GRASS GIS, the open-source GIS software package. If you're familiar with GRASS, this will probably come as no surprise to you, since GRASS has known issues a lot of the time. We believe these difficulties only apply to Apple Macs, but it's always possible these exist on other platforms too.
 
@@ -22,7 +22,7 @@ The key issue is that GRASS GIS has a python library called `wxpython` as one of
 
 This is done by altering the PATH variable, which Anaconda will have silently modified during installation. This can be found in the (hidden) file in your system profile called - most likely - `.bash_profile`. Simply open the file in a text editor, comment out (#) the line or lines that add Anaconda to the path (mine reads simply `export PATH="/Users/daniel/anaconda/bin:$PATH"`), then save again. This may be enough to allow install, but in order to make sure GRASS can continue to open once you restore the path, also add a line reading `export GRASS_PYTHON=/System/Library/Frameworks/Python.framework/Versions/Current/bin/pythonw` BEFORE the commented out line setting the PATH.
 
-You can find out a bit more about messing with your system PATH [[here|Correcting-Python-Version]].
+You can find out a bit more about messing with your system PATH [[here|Correcting-Install-Paths]].
 
 Once you've done this, you can follow the normal GRASS instructions, installing both its framework packages and GRASS itself. Fire GRASS up once and check it starts. If it starts up now, you can safely reinstate the line you commented out in the profile file, and GRASS and Anaconda will run happily side by side.
 
