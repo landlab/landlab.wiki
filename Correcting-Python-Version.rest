@@ -12,15 +12,17 @@ Known issues, and their symptoms
 ================================
 
 Based on our experience of guiding users through the install process so far, we have
-found that the vast majority of technical issues arise due to conflicts between various
-copies and versions of Python that accumulate on computers used
-frequently for scientific computing. Your machine can become confused over which version it should be using at a given time. 
+found that the vast majority of technical issues arise due to one of three problems: 
 
-Other problems may occur if you have ever messed about with your `.profile`,
+1 - Python version conflicts. Over time as various 
+copies and versions of Python accumulate on computers used
+frequently for scientific computing, your machine can become confused over which version it should be using at a given time. 
+
+2 - Terminal shell configuration files. Other problems may occur if you have ever messed about with your `.profile`,
 `.bash_profile`, or `.bashrc` files (Mac/Linux) or your Environment Variables (PC).
 In such situations, you're likely to need `The Hard Way <https://github.com/landlab/landlab/wiki/Correcting-Python-Version#the-hard-way>`_.
 
-And finally, these path issues will also almost always happen if you're not running bash
+3 - And finally, these path issues will also almost always happen if you're not running bash
 (the most commonly used UNIX shell). Find out which shell you're running with
 ``echo $SHELL`` from the prompt (both Anaconda and
 Canopy assume you're running bash). Anything other than `/bin/bash` being returned
@@ -28,9 +30,9 @@ here will require a little more manual set up as described below.
 
 We're going to assume that if you've modified
 your shell, you probably know enough to fix this problem yourself. However, a clue
-to get you started is that you'll need to modify the unix path in the profile file
+to get you started is that you'll need to modify the unix path in either the ``.profile`` or ``.rc`` file
 for your shell (...which is named differently according to which shell it is—
-get Googling!) so that it also points to your Anaconda binaries. Note the syntax
+see this page for some guidance [[ https://en.wikipedia.org/wiki/Unix_shell | https://en.wikipedia.org/wiki/Unix_shell ]]) so that it also points to your Anaconda binaries. Note the syntax
 for the shell commands to do this will probably also be different in each shell! But since both Anaconda and Canopy assume you are using bash, another clue will be to start with a copy of the (correct) path they placed in your `.profile` or `.bash_profile` file and place it in the ``.profile`` or ``.rc`` file of the shell you are using, as outlined [[ below | Correcting-Python-Version#the-hard-way ]]. 
 
 
