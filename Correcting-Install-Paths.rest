@@ -169,6 +169,6 @@ Resolve the issue by updating your distribution. For Anaconda, from a terminal j
 
 Finally, if you are still having problems, you can use the nuclear option and start again from scratch.
 
-For example, your Anaconda distribution is contained in one folder. You can move this folder to the trash and install a fresh version following the directions on the Anaconda site.
+For example, your Anaconda distribution is contained in one folder. You can move this folder to the trash and install a fresh version following the directions on the <a href="https://www.continuum.io/downloads">Anaconda</a> site.
 
 Update ``conda`` and ``pip``, uninstall Landlab, and then install a fresh copy.
