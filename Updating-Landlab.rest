@@ -12,13 +12,13 @@ To take advantage of new features and new library additions, we recommend you
 **update Landlab** fairly frequently.
 
 
-    Whenever you update Landlab, we **strongly** recommend you also update your
-    Python package! For Anaconda, use the conda package manager from a
-    command prompt:
+Whenever you update Landlab, we **strongly** recommend you also update your
+Python package! For Anaconda, use the conda package manager from a
+command prompt:
 
-    > conda update --all #(two dashes)
+    > conda update --all 
 
-    (From Canopy, use the GUI to update all the available new packages listed.)
+(From Canopy, use the GUI to update all the available new packages listed.)
 
 To **update your version of Landlab,** follow the instructions here: `http://landlab.github.io/#/#update <https://landlab.github.io/#/#update>`_.
 
