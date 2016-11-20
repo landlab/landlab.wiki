@@ -14,7 +14,7 @@ To take advantage of new features and new library additions, we recommend you
 
 Whenever you update Landlab, we **strongly** recommend you also update your
 Python package! For Anaconda, use the conda package manager from a
-command prompt:
+command prompt::
 
     > conda update --all 
 
