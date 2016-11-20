@@ -66,7 +66,7 @@ Now try another pip install::
 
     > pip install landlab
 
-This should now take. *Still* having problems? This is probably multiple
+This should now take. *Still* having problems? There are probably multiple
 versions of Python on your machine interfering with each other. Solve
 that problem first, then return to trying to install Landlab.
 See `here <https://github.com/landlab/landlab/wiki/Correcting-Install-Paths>`_ for some help.
