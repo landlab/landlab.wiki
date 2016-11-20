@@ -86,7 +86,7 @@
   </p>
   <p>
     Installing also requires a fully up-to-date version of
-    <code>setuptools,</code> which (irritatingly) is not updated by the <code>update --all</code> command above. So
+    <code>setuptools</code>, which (irritatingly) is not updated by the <code>update --all</code> command above. So
     also run:
   </p>
 
@@ -120,9 +120,7 @@
 
   <p>
     ...or (for pip install, not recommended for entry level users):
-    <code>
-      > pip install landlab==1.0.0b3
-    </code>
+    <code> > pip install landlab==1.0.0b3 </code>
   </p>
 
   <p>
