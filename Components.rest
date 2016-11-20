@@ -80,7 +80,7 @@ This means that the instantiation of a component looks something like this::
 These keywords can also be set by passing a Python dictionary, or using a text input file
 (see below).
 
-Here, `dfn` is now the `component object` - an "instance" of the component. We can run it
+Here, `dfn` is now the `component object`—an "instance" of the component. We can run it
 by calling its run method. The component's documentation will explain how to do this for
 each individual case, but typically a component will have a method called `run_one_step`,
 which can be called like this::
@@ -90,7 +90,7 @@ which can be called like this::
 
 If the component describes a time-varying process, the first argument of `run_one_step`
 will be the duration for which to run the component in this timestep. (If the component
-is not time sensitive, .e.g., the `FlowRouter`, it won't take `dt`). Some components
+is not time sensitive, e.g., the `FlowRouter`, it won't take `dt`). Some components
 may also allow/require additional input parameters to their run method; see individual
 component documentation for more details.
 
@@ -101,8 +101,8 @@ it has created and populated. The docstrings for the component should make it cl
 which fields the component needs to have in the grid as inputs, and which it modifies
 and/or creates as outputs.
 
-It should probably be emphasised here **always read the documentation for the
-component you are using**, of course! You can get at this documentation either on this
+It should probably be emphasized here to **always read the documentation for the
+component you are using**! You can get at this documentation either on this
 website, or in a dynamic Python session by getting help for either the imported class
 or the instantiated component object. i.e., in this case, any of the following would
 work::
@@ -120,16 +120,16 @@ Quit interactive help in iPython by pressing "q".
 Inputs to components
 --------------------
 
-Landlab components are initialised by passing a copy of the grid, then by passing additional
+Landlab components are initialized by passing a copy of the grid, then by passing additional
 dynamic Python keyword arguments, almost all of which are set to default values if a value
 is not provided. This means all of the ways that you could call any other Python function
 using keywords also applies to our components.
 
-Most simply, components can be initialised by passing only the keyword values that need to
+Most simply, components can be initialized by passing only the keyword values that need to
 deviate from the defaults. So, for example, the default parameter values for the
 `FastscapeEroder` are `K_sp=None, m_sp=0.5, n_sp=1., threshold_sp=0., rainfall_intensity=1.`.
-So if I want to set the `K_sp` to, say, `1.e-6`, but are happy with these other parameters,
-we can simply do::
+So if I want to set the `K_sp` to, say, `1.e-6`, but I am happy with these other parameters,
+I can simply do::
 
 >>> fsc = FastscapeEroder(grid, K_sp=1.e-6)
 
@@ -146,13 +146,13 @@ continue to set any keywords we still don't want to supply, and that as long as 
 component permits it, we can pass in arrays or field names like this too (see, e.g.,
 `threshold_sp` above). You can have all of your input parameters for all components in
 one dictionary if you so wish; components will ignore any keywords they are passed that
-they don't recognise.
+they don't recognize.
 
 Landlab components always want to see a Python dictionary as their input, as illustrated
 above (passing a string for an actual input file is deprecated functionality in Landlab
 version 1). However, Landlab does offer a native file reader called `load_params` that
 allows you to create dictionaries to pass to components from input files. This function
-recognises both `"yaml" <http://www.yaml.org/start.html>`_ formatted data files, e.g.,::
+recognizes both `"yaml" <http://www.yaml.org/start.html>`_ formatted data files, e.g.,::
 
     K_sp: 0.3
     m_sp: 0.5
@@ -185,7 +185,7 @@ recommend it as it can easily lead to confusion and errors.
 Component standard properties
 -----------------------------
 
-All Landlab components offer a standardised interface. This provides automated information
+All Landlab components offer a standardized interface. This provides automated information
 on the fields, units, etc. that the component works with, creates, and/or modifies. For a
 fully compliant component, you will find you can call:
 
@@ -206,7 +206,7 @@ component.var_help('field')             a text summary of all of this informatio
 ==================================  ===========================================================
 
 See `the tutorials <https://github.com/landlab/landlab/wiki/Tutorials>`_ for examples of use cases
-with one, two and more coupled components.
+with one, two, and more coupled components.
 
 You can also get an overview of field usage by all components through Landlab's command line
 interface. See `here <https://github.com/landlab/landlab/wiki/Grid#getting-information-about-fields>`_
