@@ -152,7 +152,7 @@
   </p>
 
    <p>
-     The version number should be greater than 1. You can check the most recent release number <a href= "https://github.com/landlab/landlab/releases">here</a>.
+     The version number should be greater than 1. You can check the version number of the most recent release <a href= "https://github.com/landlab/landlab/releases">here</a>.
    </p>
 
    <p>
