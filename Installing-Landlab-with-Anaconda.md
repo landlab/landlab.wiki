@@ -152,8 +152,7 @@
   </p>
 
    <p>
-     The version number should be greater than 1. At time of writing, the
-     most up to date release was 1.0.0-beta.3.
+     The version number should be greater than 1. You can check the most recent release number <a href= "https://github.com/landlab/landlab/releases"> here </a>.
    </p>
 
    <p>
