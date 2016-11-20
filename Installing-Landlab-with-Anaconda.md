@@ -113,14 +113,20 @@
 
   <p>
     Type either (for conda install):
-    <code>
-      > conda install landlab -c landlab
-    </code>
+    <p>
+        <code>
+          > conda install landlab -c landlab
+        </code>
+    </p>
   </p>
 
   <p>
     ...or (for pip install, not recommended for entry level users):
-    <code> > pip install landlab==1.0.0b3 </code>
+    <p>
+        <code> 
+            > pip install landlab==1.0.0b3 
+        </code>
+    </p>
   </p>
 
   <p>
