@@ -1,3 +1,11 @@
+[Landlab](http://landlab.github.io) | 
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+[ Reference Manual](http://landlab.readthedocs.org/en/latest/#developer-documentation) |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]] 
+
 # General Coding Style
 
 * Please stick to the coding style described by [PEP8](http://www.python.org/dev/peps/pep-0008/). PEP8 is one of the standard worldwide stylistic conventions for coding in Python.
