@@ -1,3 +1,11 @@
+`Landlab <http://landlab.github.io>`_ |
+[[ About | About ]] |
+[[ Examples | Examples ]] |
+[[ User Guide | User-Guide ]] |
+`Reference Manual <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+[[ Tutorials| Tutorials ]] |
+[[ FAQs | FAQs ]]
+
 _This information is intended to help users who have [[downloaded the Landlab source code from Github|Installing Landlab from source code ("developer install")]], and intend to develop new components for Landlab, or otherwise make changes to the code base. Here we illustrate a few additional code management techniques using git and Github, which we hope will help you develop for Landlab in a more efficient, faster, more organised way._
 
 If you've installed Landlab from the source code, you've already interacted with the git code management and version control systems, and with Github, which is built onto the basic git framework. However, this same framework offers you powerful ways to organise and track the change you make to the code after install, and to plug any changes you make back into the main code base for Landlab.
