@@ -1,8 +1,8 @@
-`Landlab <http://landlab.github.io>`_ | 
+`Landlab <http://landlab.github.io>`_ |
 [[ About | About ]] |
 [[ Examples | Examples ]] |
 [[ User Guide | User-Guide ]] |
-`Developer API <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+`Reference Manual <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
@@ -68,8 +68,8 @@ e.g., to get the linear diffusion component, we would do::
 
 >>> from landlab.components import LinearDiffuser
 
-The available components are listed both above on this page and also 
-`here on the Developer API interface <http://landlab.readthedocs.io/en/latest/#components>`_. 
+The available components are listed both above on this page and also
+in the `Landlab Reference Manual <http://landlab.readthedocs.io/en/latest/#components>`_.
 
 Component classes always take a copy of the grid as their first argument. They then take a
 sequence of additional keyword arguments that set the actual parameters for the component.

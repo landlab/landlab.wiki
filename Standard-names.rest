@@ -1,8 +1,8 @@
-`Landlab <http://landlab.github.io>`_ | 
+`Landlab <http://landlab.github.io>`_ |
 [[ About | About ]] |
 [[ Examples | Examples ]] |
 [[ User Guide | User-Guide ]] |
-`Developer API <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
+`Reference Manual <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
