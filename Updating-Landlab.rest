@@ -64,13 +64,13 @@ you should find one (or more) folders referring to Landlab, e.g.,
 
 If you are running an Anaconda distribution, we now recommend you replace your pip install with a conda install. Simply do this::
 
-> pip uninstall landlab
+     > pip uninstall landlab
 
-> conda install landlab -c landlab
+     > conda install landlab -c landlab
 
 You will then be able to update Landlab along with the rest of your conda packages::
 
-> conda update --all -c landlab
+     > conda update --all -c landlab
 
 If you prefer to remain with pip, try another pip install::
 
