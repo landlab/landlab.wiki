@@ -48,7 +48,7 @@ Landlab that lives inside *your_python_install*/lib/python2.7/site-packages.
 **Do this only after you've exhausted other possibilities, above**, as
 packages like pip will get annoyed with you if you start manually deleting
 their files if they installed them in the first place. To minimize the risk,
-onc again make sure you have just run::
+once again make sure you have just run::
 
     > pip uninstall landlab
 
@@ -68,5 +68,5 @@ Now try another pip install::
 
 This should now take. *Still* having problems? There are probably multiple
 versions of Python on your machine interfering with each other. Solve
-that problem first, then return to trying to install Landlab.
-See `here <https://github.com/landlab/landlab/wiki/Correcting-Install-Paths>`_ for some help.
+that problem first (see `here <https://github.com/landlab/landlab/wiki/Correcting-Install-Paths>`_ for some help.), then return to trying to install Landlab.
+
