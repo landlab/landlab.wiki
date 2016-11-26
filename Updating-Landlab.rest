@@ -62,11 +62,23 @@ you should find one (or more) folders referring to Landlab, e.g.,
 *landlab* or *landlab.egg-link*, or some other reference to
 *landlab.egg*. Delete these. Leave everything else as it is!
 
-Now try another pip install::
+If you are running an Anaconda distribution, we now recommend you replace your pip install with a conda install. Simply do this:
+
+> pip uninstall landlab
+
+> conda install landlab -c landlab
+
+You will then be able to update Landlab along with the rest of your conda packages:
+
+> conda update --all -c landlab
+
+If you prefer to remain with pip, try another pip install::
 
     > pip install landlab
 
-This should now take. *Still* having problems? There are probably multiple
+This should now take. 
+
+*Still* having problems? There are probably multiple
 versions of Python on your machine interfering with each other. Solve
-that problem first (see `here <https://github.com/landlab/landlab/wiki/Correcting-Install-Paths>`_ for some help.), then return to trying to install Landlab.
+that problem first (see `here <https://github.com/landlab/landlab/wiki/Correcting-Install-Paths>`_ for some help), then return to trying to install Landlab.
 
