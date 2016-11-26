@@ -6,7 +6,7 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
-[[ Next topic: the Landlab Grid  → | Grid ]]
+[[ ← Previous topic: User Guide | User-Guide ]] | [[ Next topic: the Landlab Grid  → | Grid ]]
 
 Why Python?
 ===========
