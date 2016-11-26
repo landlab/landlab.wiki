@@ -6,6 +6,8 @@
 [[Tutorials| Tutorials ]] |
 [[FAQs |FAQs]]
 
+[[ Next topic: Intro to Python → | Python,-NumPy,-SciPy,-Cython ]]
+
 ## Installation
  - [[ Instructions for a standard install | Installing-Landlab ]]
  - [[ Installing from source code, "developer install" | Installing-Landlab-from-source-code-("developer-install") ]]
