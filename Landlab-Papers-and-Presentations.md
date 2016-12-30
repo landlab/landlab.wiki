@@ -32,17 +32,21 @@ November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-b
 ## Presentations
 ###2016
 
-Adams, J.M., Gasparini, N.M., Tucker, G.E., and Istanbulluoglu, E. (2016) Nonsteady flow routing in Landlab: implications for modeling watershed evolution. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/135152]]
+Adams, J.M., Gasparini, N.M., Tucker, G.E., and Istanbulluoglu, E. (2016) Nonsteady flow routing in Landlab: implications for modeling watershed evolution. Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/135152]]
 
-Gasparini, N.M., Adams, J.M., Hobley, D.E.J., Hutton, E.W.H., Nudurupati, S.S., Istanbulluoglu, E., and Tucker, G.E. (2016) Landlab: an Open-Source Python Library for Modeling Earth Surface Dynamics. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/149398]]
+Gasparini, N.M., Adams, J.M., Hobley, D.E.J., Hutton, E.W.H., Nudurupati, S.S., Istanbulluoglu, E., and Tucker, G.E. (2016) Landlab: an Open-Source Python Library for Modeling Earth Surface Dynamics. Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/149398]]
 
-Glaubius, J., and Maerker, M. (2016) Integrating Geomorphic and Social Dynamics in the Analysis of Anthropogenic Landforms: Examining Landscape Evolution of Terrain Modified by Agricultural Terracing. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/195142]]
+Gelb, L., Nudurupati, S.S., Yager, E., Glenn, N.F., Pierce, J., and Flores, A.N. (2016) Assessing the sensitivity of a water-limited, mixed tree-grass-shrub ecosystem to climate change and geomorphic controls using a community modeling framework. Talk presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/129255]]
 
-Langston, A.L., and Tucker, G.E.(2016) Developing and Evaluating a Theory for Lateral Erosion by Bedrock Channels in a Landscape Evolution Model. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/144788]]
+Glaubius, J., and Maerker, M. (2016) Integrating Geomorphic and Social Dynamics in the Analysis of Anthropogenic Landforms: Examining Landscape Evolution of Terrain Modified by Agricultural Terracing. Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/195142]]
 
-Lai, J., and Anders, A.M. (2016) Numerical modeling of the evolution of fluvial networks on glaciated landscapes. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/168276]] | [[poster | images/JingtaoLai_AGU_2016.jpg]] | [[dowload poster PDF | images/JingtaoLai_AGU_2016.pdf]]
+Langston, A.L., and Tucker, G.E.(2016) Developing and Evaluating a Theory for Lateral Erosion by Bedrock Channels in a Landscape Evolution Model. Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/144788]]
 
-Lynch, B., Yanites, B., Shen, H., and Poulsen, C.J. (2016) Modeling Landscape Evolution and Climate: How Erosion and Precipitation are Linked in Active Orogens (Preliminary Results). Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/126631]]
+Lai, J., and Anders, A.M. (2016) Numerical modeling of the evolution of fluvial networks on glaciated landscapes. Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/168276]] | [[poster | images/JingtaoLai_AGU_2016.jpg]] | [[dowload poster PDF | images/JingtaoLai_AGU_2016.pdf]]
+
+Lynch, B., Yanites, B., Shen, H., and Poulsen, C.J. (2016) Modeling Landscape Evolution and Climate: How Erosion and Precipitation are Linked in Active Orogens (Preliminary Results). Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/126631]]
+
+Tucker, G.E., Adams, J.M., Doty, S.G, Gasparini, N.M, Hill, M.C., Hobley, D.E.J., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Using the Landlab toolkit to evaluate and compare alternative geomorphic and hydrologic model formulations. Invited talk at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/118620]]
 
 Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S. and Istanbulluoglu, E. (2016) Flooding and erosion after the Buffalo Creek fire: a modeling approach using Landlab. The Geological Society of American Annual Meeting, Denver, Colorado, Sept 2016. [[abstract | https://gsa.confex.com/gsa/2016AM/webprogram/Paper285844.html]]
 
