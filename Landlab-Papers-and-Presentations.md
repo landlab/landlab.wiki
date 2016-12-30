@@ -31,15 +31,28 @@ November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-b
 
 ## Presentations
 ###2016
-Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S. and Istanbulluoglu, E. (2016). Flooding and erosion after the Buffalo Creek fire: a modeling approach using Landlab. The Geological Society of American Annual Meeting, Denver, Colorado, Sept 2016. [[abstract | https://gsa.confex.com/gsa/2016AM/webprogram/Paper285844.html]]
+
+Adams, J.M., Gasparini, N.M., Tucker, G.E., and Istanbulluoglu, E. (2016) Nonsteady flow routing in Landlab: implications for modeling watershed evolution. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/135152]]
+
+Gasparini, N.M., Adams, J.M., Hobley, D.E.J., Hutton, E.W.H., Nudurupati, S.S., Istanbulluoglu, E., and Tucker, G.E. (2016) Landlab: an Open-Source Python Library for Modeling Earth Surface Dynamics. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/149398]]
+
+Glaubius, J., and Maerker, M. (2016) Integrating Geomorphic and Social Dynamics in the Analysis of Anthropogenic Landforms: Examining Landscape Evolution of Terrain Modified by Agricultural Terracing. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/195142]]
+
+Langston, A.L., and Tucker, G.E.(2016) Developing and Evaluating a Theory for Lateral Erosion by Bedrock Channels in a Landscape Evolution Model. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/144788]]
+
+Lai, J., and Anders, A.M. (2016) Numerical modeling of the evolution of fluvial networks on glaciated landscapes. Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/168276]] | [[poster | images/JingtaoLai_AGU_2016.jpg]] | [[dowload poster PDF | images/JingtaoLai_AGU_2016.pdf]]
+
+Lynch, B., Yanites, B., Shen, H., and Poulsen, C.J. (2016) Modeling Landscape Evolution and Climate: How Erosion and Precipitation are Linked in Active Orogens (Preliminary Results). Poster presented at AGU Fall Meeting, San Francisco, California, December 2106. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/126631]]
+
+Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S. and Istanbulluoglu, E. (2016) Flooding and erosion after the Buffalo Creek fire: a modeling approach using Landlab. The Geological Society of American Annual Meeting, Denver, Colorado, Sept 2016. [[abstract | https://gsa.confex.com/gsa/2016AM/webprogram/Paper285844.html]]
 
 Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Integrating a 2-D hydrodynamic model into the Landlab modeling framework. Paper presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-086]] 
 
 Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D., Gasparini, N.M., Tucker, G.E., and Hutton, E.W.H. (2016) Mechanisms of Shrub Encroachment explored in Southwestern United States using Landlab Ecohydrology. Poster presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016. [[abstract | https://csdms.colorado.edu/wiki/Meeting:Abstract_2016_jointed_SEN-CSDMS_meeting-108]] | [[poster | images/SaiNudurupati_CSDMS_2016.jpg]] | [[dowload poster PDF | images/SaiNudurupati_CSDMS_2016.pdf]]
 
-Nudurupati, S.S., Are All Forest Fires Evil? Lightning talk presented at the Puget Sound Programming Python (PuPPy) monthly meetup, Seattle, WA, May 2016.
+Nudurupati, S.S. (2016) Are All Forest Fires Evil? Lightning talk presented at the Puget Sound Programming Python (PuPPy) monthly meetup, Seattle, WA, May 2016.
 
-Hobley, D., Adams, J.M., Gasparini, N.M., Hutton, E.W.H., Istanbulluoglu, E., Nudurupati, S.S., and Tucker, G.E. (2016) Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics. Poster presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9981.pdf]]  | [[poster | images/EGU_poster_2016.jpg]]
+Hobley, D., Adams, J.M., Gasparini, N.M., Hutton, E.W.H., Istanbulluoglu, E., Nudurupati, S.S., and Tucker, G.E. (2016) Landlab: a new, open-source, modular, Python-based tool for modeling Earth surface dynamics. Poster presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9981.pdf]]  | [[poster | images/EGU_poster_2016.jpg]]
 | [[pdf download | images/EGU_poster_2016.pdf]]
 
 Hobley, D., Gasparini, N.M., and Tucker, G.E. (2016) Tools-and-cover effects in transiently responding mountain rivers: hallmarks and consequences. Paper presented at EGU General Assembly Meeting, Vienna, Austria, April 2016. [[abstract | http://meetingorganizer.copernicus.org/EGU2016/EGU2016-9889.pdf]]
@@ -62,19 +75,19 @@ Adams, J.M., Rengers, F.K., Gasparini, N.M., Tucker, G.E., Nudurupati, S.S., Ist
 
 Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Istanbulluoglu, E., Adams, J.M., Nudurupati, S.S., and Hutton, E. (2014) A Comparison of the CHILD and Landlab Computational Landscape Evolution Models and Examples of Best Practices in Numerical Modeling of Surface Processes. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014. [[abstract | http://bit.ly/1OpODIf]]
 
-Hobley, D.E.J., Sinclair, H., Gasparini, N.M., Tucker, G.E., Cowie, P., Adams, J.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S. (2014) Elevated Channel Concavities Arising from Sediment-Flux Effects in Natural Rivers. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
+Hobley, D.E.J., Sinclair, H., Gasparini, N.M., Tucker, G.E., Cowie, P., Adams, J.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2014) Elevated Channel Concavities Arising from Sediment-Flux Effects in Natural Rivers. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
 
-Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D.E.J., Gasparini, N.M., Tucker, G.E., Hutton, E. (2014) Modeling Elevation and Aspect Controls on Emerging Ecohydrologic Processes and Ecosystem Patterns Using the Component-based Landlab Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J.M., Hobley, D.E.J., Gasparini, N.M., Tucker, G.E., and Hutton, E. (2014) Modeling Elevation and Aspect Controls on Emerging Ecohydrologic Processes and Ecosystem Patterns Using the Component-based Landlab Framework. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
 
 Tucker, G.E., Hobley, D.E.J., and McCoy, S.W. (2014) A model for the geomorphic development of normal-fault facets. Invited paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2014.
 
 Tucker, G.E., Hobley, D.E.J., Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E., and Hutton, E. (2014) Modeling critical-zone processes with Landlab. Paper presented at Critical Zone Observatories Annual Meeting, Fish Camp, California, Sept 2014.
 
-Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2014) Modeling hydrologic and erosional responses of landscapes to fire using the Landlab modeling environment. 2014: Community Surface Dynamics Modeling System Annual Meeting, Boulder, Colorado, May 2014. [[abstract | http://bit.ly/1RkIK55]] | [[poster | http://bit.ly/1RkIT8y]]
+Adams, J., Gasparini, N.M., Tucker, G.E., Istanbulluoglu, E., Hutton, E., Hobley, D., and Nudurupati, S.S. (2014) Modeling hydrologic and erosional responses of landscapes to fire using the Landlab modeling environment. 2014: Community Surface Dynamics Modeling System Annual Meeting, Boulder, Colorado, May 2014. [[abstract | http://bit.ly/1RkIK55]] | [[poster | http://bit.ly/1RkIT8y]]
 
 ###2013
 
-Adams, J., N. Gasparini, G. Tucker, E. Istanbulluoglu, E. Hutton, D. Hobley and S. S. Nudurupati. (2013) Modeling wildfire and hydrologic response to global climate change using the Landlab numerical model. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2013. [[abstract | http://bit.ly/1UNcDJ9]]
+Adams, J., Gasparini, N.M., Tucker, G.E., Istanbulluoglu, E., Hutton, E., Hobley, D., and Nudurupati, S.S. (2013) Modeling wildfire and hydrologic response to global climate change using the Landlab numerical model. Paper presented at American Geophysical Union Fall Meeting, San Francisco, Dec 2013. [[abstract | http://bit.ly/1UNcDJ9]]
 
 Hobley, D.E.J., Tucker, G.E., Adams, J.M., Gasparini, N.M., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2013) Modeling impact cratering as a geomorphic process using the novel landscape evolution model Landlab. Paper presented at American Geophysical Union fall meeting, San Francisco, Dec 2013.
 
@@ -88,4 +101,4 @@ Gasparini, N.M., Tucker, G.E., Istanbulluoglu, E., Hutton, E., Hobley, D.E.J., a
 
 Nudurupati, S.S., Istanbulluoglu, E., Tucker, G.E., Gasparini, N.M., Hutton, E., and Hobley, D.E.J. (2013) Integration of an ‘Eco-hydrologic Component’ to a Generic Gridding Engine for 2D Modeling of Earth-Surface Dynamics. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, Mar 2013.
 
-Tucker, G.E., Gasparini, N.M., Istanbulluoglu, E., Hutton, E., Hobley, D.E.J. (2013) A generic “gridding engine” for 2D modeling of earth-surface dynamics. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, Mar 2013.
+Tucker, G.E., Gasparini, N.M., Istanbulluoglu, E., Hutton, E., and Hobley, D.E.J. (2013) A generic “gridding engine” for 2D modeling of earth-surface dynamics. Paper presented at Community Surface Dynamics Modeling System annual meeting, Boulder, Colorado, Mar 2013.
