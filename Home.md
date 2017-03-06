@@ -15,4 +15,4 @@ Landlab provides components to compute flows (such as water, sediment, glacial i
 Please contribute to this wiki as you see fit. Until GitHub adds a search bar for wikis, you can try this Chrome extension: 
 [GitHub Wiki Search](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en)
 
-Dive in to using Landlab with the [[User Guide | User-Guide]]
+Dive in to using Landlab with the [[User Guide | User-Guide]] and [this overview manuscript](http://www.earth-surf-dynam.net/5/21/2017/).
