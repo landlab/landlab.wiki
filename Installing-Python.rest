@@ -52,8 +52,7 @@ The Test
 ----------
 
 Once you have a full Python distribution on your machine, it is vital to check that
-it has been successfully set as the default copy of Python on your system. Open a command
-prompt (Terminal on a Mac, or Command Prompt on a PC) and type the lines below (note the ``>`` indicates that you are on a command line)::
+it has been successfully set as the default copy of Python on your system. On Linux or Mac, open a Terminal window and and type the lines below (note the ``>`` indicates that you are on a command line)::
 
   > which python
   > which ipython
@@ -62,6 +61,8 @@ This will show your default path to Python and iPython. In each case the path to
 operating system. For instance, Dan's Macbook Pro shows ``python`` on the path::
 
    /anaconda/bin/python
+
+On a PC, run `python` from your Command Prompt window. You should see a reference to anaconda when it is running. 
 
 If you *don't* see reference to your newly installed distribution or the file is not found, click [[ here | Correcting-Install-Paths]] to resolve the problem.
 
