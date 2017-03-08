@@ -62,7 +62,7 @@ operating system. For instance, Dan's Macbook Pro shows ``python`` on the path::
 
    /anaconda/bin/python
 
-On a PC, run `python` from your Command Prompt window. You should see a reference to anaconda when it is running. 
+On a PC, run ``python`` from your Command Prompt window. You should see a reference to anaconda when it is running. 
 
 If you *don't* see reference to your newly installed distribution or the file is not found, click [[ here | Correcting-Install-Paths]] to resolve the problem.
 
