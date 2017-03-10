@@ -52,7 +52,9 @@ The Test
 ----------
 
 Once you have a full Python distribution on your machine, it is vital to check that
-it has been successfully set as the default copy of Python on your system. On Linux or Mac, open a Terminal window and and type the lines below (note the ``>`` indicates that you are on a command line)::
+it has been successfully set as the default copy of Python on your system. 
+
+On Linux or Mac, open a Terminal window and and type the lines below (note the ``>`` indicates that you are on a command line)::
 
   > which python
   > which ipython
