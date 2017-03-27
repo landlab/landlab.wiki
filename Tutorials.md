@@ -43,7 +43,10 @@ Getting an ARC ESRI ASCII into Landlab; getting the boundary conditions set righ
 What makes up a Landlab Component Standard Interface; how to make one for your process model.
 
 Notebook tutorials on Landlab's components include:
-
+* Flow Direction and Accumulation
+* * [Introduction to the FlowDirectors](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flow_direction_and_accumulation/Comparison%20of%20FlowDirectors.ipynb)
+* * [Introduction to the FlowAccumulator](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flow_direction_and_accumulation/Introduction%20to%20the%20FlowAccumulator.ipynb)
+* * [Comparison of Flow Directors](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flow_direction_and_accumulation/Comparison%20of%20FlowDirectors.ipynb)
 * [Flexure](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/flexure/lots_of_loads.ipynb)
 * [Overland flow](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/overland_flow/overland_flow_driver.ipynb)
 * [Diffusion, stream power, and the storm generator](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb)
