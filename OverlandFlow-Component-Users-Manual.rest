@@ -240,7 +240,7 @@ The key part of any Landlab model driver is the time loop, where components reca
   
 	of.overland_flow()
         
-	rmg.at_node['surface_water__discharge'] = (map_max_of_inlinks_to_node(rmg, np.abs(of.q)) * rmg.dx))
+	rmg.at_node['surface_water__discharge'] = of.discharge_mapper(of.q, convert_to_volume=True)
 																			
 	elapsed_time += of.dt
 
@@ -256,7 +256,7 @@ This code snippet is described here:
 
 - After the rainfall intensity is set, the actual process method ``overland_flow()`` is called. This method calculate discharge as a function of the de Almeida et al., (2012) algorithm and updates the Landlab data fields for ``surface_water__discharge`` and ``surface_water__depth`` on links and nodes respectively.
 
-- To demonstrate Landlab's mapper functionality, here the absolute value ``surface_water__discharge`` values ``of.q`` are calculated and mapped to their node neighbors. For simplicity, these discharge values are converted from units of [m\ :sup:`2` s\ :sup:`-1`] to [m\ :sup:`3` s\ :sup:`-1`].
+- To translate the discharge values calculated on Landlab links to nodes, values on links (``of.q``) are summed and mapped to their node neighbors using the method ``of.discharge_mapper``. Using the ``convert_to_volume`` flag, these discharge values are converted from units of [m\ :sup:`2` s\ :sup:`-1`] to [m\ :sup:`3` s\ :sup:`-1`].
 
 - At the end of each loop, ``elapsed_time`` is updated with the adaptive time step. 
 
