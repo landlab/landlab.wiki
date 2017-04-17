@@ -347,6 +347,6 @@ Coulthard, T. J., Neal, J. C., Bates, P. D., Ramirez, J., Almeida, G. A., and Ha
 
 de Almeida, G. A., Bates, P., Freer, J. E., & Souvignet, M. (2012). Improving the stability of a simple formulation of the shallow water equations for 2‐D flood modeling. *Water Resources Research*, 48(5).
 
-Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Gasparini, N. M.,  Hutton, E. W. H., Istanbulluoglu, E. and Tucker, G. E.: Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics, in submission to *Earth Surface Dynamics*.
+Hobley, D. E. J., Adams, J. M., Nudurupati, S. S., Gasparini, N. M.,  Hutton, E. W. H., Istanbulluoglu, E. and Tucker, G. E. (2017) Landlab: a new, open-source, modular, Python-based tool for modelling Earth surface dynamics. *Earth Surface Dynamics*, 5(1), 21–46.
 
 Hunter, N. M., Horritt, M. S., Bates, P. D., Wilson, M. D., & Werner, M. G. (2005). An adaptive time step solution for raster-based storage cell modelling of floodplain inundation. *Advances in Water Resources*, 28(9), 975-991.
