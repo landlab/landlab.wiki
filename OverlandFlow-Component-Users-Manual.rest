@@ -71,7 +71,6 @@ To build an OverlandFlow model, first the necessary Landlab components and utili
         ## Landlab utilities
         from landlab.io import read_esri_ascii # OR from landlab import RasterModelGrid
         from landlab.plot import imshow_grid  # plotter functions are optional
-        from landlab.grid.raster_mappers import map_max_of_inlinks_to_node
 
         ## Additional Python packages
         import numpy as np
@@ -81,7 +80,7 @@ To run the test case presented here, two components are needed. First is the req
 
 To create a model domain, a Landlab RasterModelGrid instance must be initialized. In this example, the Landlab input/output suite of tools is used to read in a DEM that is formatted as an ESRI ASCII file ``read_esri_ascii``). Alternatively, a model domain can be manually created by the user. Both of these methods are described in detail in **Step 2** of this Users Manual. 
 
-Other Landlab utilities used in this example are the plotting library ``imshow_grid``, which is a utility that can plot a Landlab grid instance and data field in map view, as described in the **Plotting and visualization** section in this Users Manual. Also used are Landlab mapper functions, which can take data from one grid element (e.g.  links) and map that data to other grid elements (e.g. nodes). Here, the mapper method ``map_max_of_inlinks_to_node()`` is used to map the ``OverlandFlow`` component discharge values from grid links to nodes. Occasionally, the user will need to transfer data calculated on links onto nodes. There are numerous mapping methods that can transfer data from one grid element to another. This method simply takes the maximum value on the south or west link and maps it to the node. Other examples are described below in **Step 7**.
+Other Landlab utilities used in this example are the plotting library ``imshow_grid``, which is a utility that can plot a Landlab grid instance and data field in map view, as described in the **Plotting and visualization** section in this Users Manual. 
 
 Finally, additional Python packages are imported. In this example, both packages are dependencies of Landlab, which means they are required for Landlab installation and as such, should already be present on the user's machine. The scientific computing library NumPy is used for mathematical operations, and the matplotlib library is used for plotting model output.
 
