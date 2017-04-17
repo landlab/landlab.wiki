@@ -330,7 +330,7 @@ The Landlab plotting library includes a utility ``imshow__grid`` which can easil
 
 In this example, the water depths are plotted after 2 hours of model run time ``model_run_time`` = 7200 s in **Step 6**). The method ``imshow__grid`` takes a grid instance and data field by default. Optional methods displayed here include plot title, color bar title (``var__name``), color bar units (``var__units``), grid dimension units (``grid_units``), and matplotlib color map (``cmap``).
 
-**Note**: As of right now, ``imshow__grid`` plots data on nodes and cells. If the user wants to plot data from link elements, a mapper from link to cell or link to node must be used first. An extensive list of Landlab mapper_ methods is available on the documentation: 
+**Note**: As of right now, ``imshow__grid`` plots data on nodes and cells. If the user wants to plot data from link elements, a mapper from link to cell or link to node must be used first. An extensive list of Landlab mapper_ methods is available in the documentation.
 
 .. _mapper: http://landlab.readthedocs.io/en/latest/landlab.grid.base.html#mappers
 
