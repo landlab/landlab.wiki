@@ -26,8 +26,7 @@ A short overview of some of the things Landlab can do.
 Grid topology; how landlab represents data; connectivity of grid elements.
 * [Introduction to Landlab data fields](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/fields/working_with_fields.ipynb).
 How Landlab stores spatial data on the grid; a little on naming conventions.
-* [Introduction to plotting output with Landlab]
-(https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/plotting/landlab-plotting.ipynb).
+* [Introduction to plotting output with Landlab](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/plotting/landlab-plotting.ipynb).
 The basics of plotting with Landlab; combining matplotlib and out plots; the all-powerful `imshow_grid()` function.
 * [Introduction to using the Landlab component library](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb).
 The basics of working with and coupling components, using _diffusion_, _stream power_, and a _storm generator_ as examples.
