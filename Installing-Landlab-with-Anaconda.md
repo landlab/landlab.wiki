@@ -112,6 +112,10 @@
   <p>
     <code>
       > import landlab
+    </code>
+  </p>
+  <p>
+    <code>
       > landlab.test()
     </code>
   </p>
