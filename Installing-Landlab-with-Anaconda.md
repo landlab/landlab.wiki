@@ -120,8 +120,9 @@
     </code>
   </p>
 
-<p> There should be zero errors and zero failures. Note that this will not work if you run
-    test from a spyder iPython console.
+<p> There should be zero errors and zero failures. Not that if you run the
+    tests from a spyder iPython console, they will fail. This does not mean that
+    Landlab is not working. The tests should be run by starting Python from a command prompt.
   </p>
 
    <p>
