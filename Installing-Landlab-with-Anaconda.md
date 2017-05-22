@@ -106,6 +106,20 @@
      The version number should be greater than 1. You can check the version number of the most recent release <a href= "https://github.com/landlab/landlab/releases">here</a>.
    </p>
 
+<p> You can also run the Landlab tests. On a Python (or iPython) shell line type:
+  </p>
+
+  <p>
+    <code>
+      > import landlab
+      > landlab.test()
+    </code>
+  </p>
+
+<p> There should be zero errors and zero failures. Note that this will not work if you run
+    test from a spyder iPython console.
+  </p>
+
    <p>
      If you are having problems with Landlab, check with the Landlab
      development team to make sure you have the latest version.
