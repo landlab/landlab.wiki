@@ -63,51 +63,6 @@
   </p>
 
   <p>
-    Ensure that your version of pip (a package installer) is up-to-date by typing:
-  </p>
-
-  <p>
-    <code>
-      > pip install --upgrade pip
-    </code>
-  </p>
-
-  <p>
-    Next, make sure the necessary dependencies are
-    up-to-date. The following <code>conda</code> command will update (almost) all Anaconda packages
-    (Note the conda command below handles Anaconda-supported package
-    installation and updates):
-  </p>
-
-  <p>
-    <code>
-      > conda update --all
-    </code>
-  </p>
-  <p>
-    Installing also requires a fully up-to-date version of
-    <code>setuptools</code>, which (irritatingly) is not updated by the <code>update --all</code> command above. So
-    also run:
-  </p>
-
-  <p>
-    <code>
-      > conda update setuptools
-    </code>
-  </p>
-
-  <p>
-    Once the Anaconda packages are updated and the
-    correct version of pip is installed, now install <code>netCDF4</code>:
-  </p>
-
-  <p>
-    <code>
-      > conda install netCDF4
-    </code>
-  </p>
-
-  <p>
     Now to install Landlab! You can either install with the conda or the pip package managers. Conda is recommended, as it reduces the chances of versioning conflicts. Try to remember which you choose to avoid confusion when updating later! (If you installed landlab prior to May 19th 2016, you will have used pip).
   </p>
 
@@ -124,13 +79,9 @@
     ...or (for pip install, not recommended for entry level users):
     <p>
         <code> 
-            > pip install landlab==1.0.0b3 
+            > pip install landlab 
         </code>
     </p>
-  </p>
-
-  <p>
-    NB: Landlab is currently running on our version 1 beta. These install instructions will be simplified a little once we move beyond beta!
   </p>
 
   <h3>Test Landlab install</h3>
