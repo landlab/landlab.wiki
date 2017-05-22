@@ -91,7 +91,7 @@ To check you have correctly installed Landlab, run the Landlab tests. The easies
     > import landlab
     > landlab.test()
 
-This will run a series of tests and print our the result of each test. If there are any failures, you can report that at the [Landlab issue tracker](https://github.com/landlab/landlab/issues).
+This will run a series of tests and print our the result of each test. If there are any errors or failures, you can report that at the [Landlab issue tracker](https://github.com/landlab/landlab/issues). Note that the tests will not pass if you run them in a spyder iPython console. That does not necessarily mean that Landlab is not working. The tests need to be run by starting Python or iPython from a command line.
 
 # 3. Updating your Landlab install
 
