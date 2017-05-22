@@ -121,7 +121,7 @@
   </p>
 
 <p> There should be zero errors and zero failures. Not that if you run the
-    tests from a spyder iPython console, they will fail. This does not mean that
+    tests from a spyder iPython console, they will fail. This does not necessarily mean that
     Landlab is not working. The tests should be run by starting Python from a command prompt.
   </p>
 
