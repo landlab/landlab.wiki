@@ -62,8 +62,8 @@
     problems, make sure you have <a href="https://github.com/landlab/landlab/wiki/Correcting-Install-Paths">resolved your path issues.</a>
   </p>
 
-  <p>
-    Now to install Landlab! You can either install with the conda or the pip package managers. Conda is recommended, as it reduces the chances of versioning conflicts. Try to remember which you choose to avoid confusion when updating later! (If you installed landlab prior to May 19th 2016, you will have used pip).
+<h3>Now to install Landlab!</h3>
+  <p>You can either install with the conda or the pip package managers. Conda is recommended, as it reduces the chances of versioning conflicts. Try to remember which you choose to avoid confusion when updating later! (If you installed landlab prior to May 19th 2016, you will have used pip).
   </p>
 
   <p>
