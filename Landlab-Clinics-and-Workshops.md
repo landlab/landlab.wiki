@@ -8,10 +8,17 @@
 
 ## 2017
 
-### (title)
+### CSDMS May 2017: Modeling Earth-Surface Dynamics with Landlab 1.0 
 
-* [[ CSDMS 2017 on Landlab | https://www.hydroshare.org/resource/2610b5c20e9049b4b6d8c11505d931b5/ ]]
-* [[ CSDMS 2017 on Landlab and Dakota | https://www.hydroshare.org/resource/ea0952c7a16b42468822a78db3de5a4b/]]
+Gasparini, N.M. (2017) Modeling Earth-Surface Dynamics with Landlab 1.0. Clinic presented at CSDMS Annual Meeting: Modeling Coupled Earth and Human Systems - the Dynamic Duo, Boulder, Colorado, May 2017.
+
+* [[ CSDMS 2017 Landlab clinic materials on HydroShare | https://www.hydroshare.org/resource/2610b5c20e9049b4b6d8c11505d931b5/ ]]
+
+### CSDMS May 2017: Model sensitivity analysis and optimization with Dakota and Landlab
+
+Barnhart, K.R. (2017) Model sensitivity analysis and optimization with Dakota and Landlab. Clinic presented at CSDMS Annual Meeting: Modeling Coupled Earth and Human Systems - the Dynamic Duo, Boulder, Colorado, May 2017.
+
+* [[ CSDMS 2017 Landlab and Dakota clinic materials on HydroShare | https://www.hydroshare.org/resource/ea0952c7a16b42468822a78db3de5a4b/]]
 
 ## 2016
 
@@ -19,7 +26,7 @@
 
 Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, N.M., and Istanbulluoglu, E.
 
-Cinic presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016 
+Clinic presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016 
 
 * [[download the clinic slides | images/landlab_clinic_csdms_may2016.pdf ]]
 
