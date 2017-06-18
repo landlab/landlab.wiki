@@ -1,4 +1,4 @@
-[[Landlab | (http://landlab.github.io)]] |
+[Landlab](http://landlab.github.io) |
 [[ About | About ]] |
 [[ Examples | Examples ]] |
 [[ User Guide | User-Guide ]] |
