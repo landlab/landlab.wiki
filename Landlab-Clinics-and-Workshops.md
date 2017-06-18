@@ -6,7 +6,7 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
-###Modeling Earth-Surface Dynamics with LandLab
+### Modeling Earth-Surface Dynamics with LandLab
 
 Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, N.M., and Istanbulluoglu, E.
 
