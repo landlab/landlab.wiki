@@ -22,11 +22,9 @@ Barnhart, K.R. (2017) Model sensitivity analysis and optimization with Dakota an
 
 ## 2016
 
-### Modeling Earth-Surface Dynamics with LandLab
+### CSDMS May 2016: Modeling Earth-Surface Dynamics with Landlab
 
-Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, N.M., and Istanbulluoglu, E.
-
-Clinic presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016 
+Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, N.M., and Istanbulluoglu, E. (2016) Modeling Earth-Surface Dynamics with Landlab. Clinic presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016.
 
 * [[download the clinic slides | images/landlab_clinic_csdms_may2016.pdf ]]
 
