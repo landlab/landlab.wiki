@@ -12,7 +12,7 @@ Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, 
 
 Cinic presented at CSDMS Annual Meeting: Capturing Climate Change, Boulder, Colorado, May 2016 
 
-[[download the clinic slides | images/landlab_clinic_csdms_may2016.pdf ]]
+* [[download the clinic slides | images/landlab_clinic_csdms_may2016.pdf ]]
 
 * [[ CUAHSI 2016 | https://github.com/landlab/CUAHSI_Biennial_July_2016 ]]
 * [[ CSDMS 2017 on Landlab | https://www.hydroshare.org/resource/2610b5c20e9049b4b6d8c11505d931b5/ ]]
