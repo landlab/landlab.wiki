@@ -73,7 +73,7 @@ _This assumes **you have never put Landlab on your machine before**. If you’ve
 
 Now that you have a working copy of the Landlab code on you computer, you need to install it. To install Landlab in developer mode, navigate to the root Landlab folder (it will be landlab with a small `l` and will contain the file `setup.py`) and run the following commands:
 
-    > conda install --file=requirements.txt
+    > conda install --yes --file=requirements.txt
     > python setup.py develop
 
 This first installs all of the dependencies necessary for Landlab and then installs Landlab on your computer in such a way that Python always imports Landlab from the working copy you just cloned. This ensures that any changes you make to your copy of the code is seen by Python the _next_ time you import Landlab.
