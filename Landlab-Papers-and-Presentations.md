@@ -32,6 +32,16 @@ November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-b
 ## Presentations
 ### 2017
 
+Tucker, G., Adams, J.M., Bandaragoda, C., Barnhart, K.R., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Istanbulluoglu, E., Knuth, J., Mouchene, M., Nudurupati, S.S. (2017) Landlab: Plug-and-play numerical modeling of Earth-surface dynamics, NSF SI2 PI meeting, Arlington, Virginia, February 2017 [[poster | https://figshare.com/articles/Landlab_Plug-and-play_numerical_modeling_of_Earth-surface_dynamics/4621546 ]]
+
+Adams, J. (2017) Nonsteady flow routing in Landlab: implications for modeling watershed evolution, Tulane Science and Engineering Research Days, New Orleans, Louisiana, April, 2017. [[ Poster tied for top graduate contribution | http://news.tulane.edu/news/outstanding-researchers-recognized-sse-research-day ]]
+
+Bandaragoda, C.J., Castronova, A., Phuong, J., Strauch, R., Istanbulluoglu, E., Nudurupati, S.S., Tarboton, D., Yin, D., Wang, S, Barnhart, K., Tucker, G.E., Hutton, E.W.H., Hobley D.E.J., Gasparini, N.M., Adams, J.M. (2017) Reproducible Earth-surface modeling with Landlab on HydroShare, EarthCube All-Hands Meeting 2017, Seattle, Washington, June, 2017 [[abstract | https://www.hydroshare.org/resource/38002ee4bf594901a29055bdf20b13da/ ]] [[poster | https://www.hydroshare.org/django_irods/download/38002ee4bf594901a29055bdf20b13da/data/contents/Bandaragoda_ECAHM2017_HydroShare_Landlab_Poster.pdf ]]
+
+Langston, A., Tucker, G. (2017) Using a landscape evolution model to evaluate the role of pulses of uplift on bedrock valley width and channel mobility,  Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-128]]
+
+Glaubius J., Li, X., Maerker, M. (2017) The Agricultural Terraces Model (AgrTerrModel): Exploring Human-Environment Interactions in Terraced Landscapes, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-005]]
+
 Nudurupati, S.S., Istanbulluoglu, E., Adams, J., Hobley, D., Gasparini, N., Tucker, G., Hutton, E., Studying the Role of Disturbances on Woody Plant Encroachment in Southwestern US using a Coupled Landlab Ecohydrology Model, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-019]]
 
 Lyons, N., Gasparini, N. (2017) Numerical simulations of transient landscape adjustment along the Mendocino Triple Junction, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-014]]
