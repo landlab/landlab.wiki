@@ -10,7 +10,7 @@
 
 ### CSDMS May 2017: Modeling Earth-Surface Dynamics with Landlab 1.0 
 
-Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E. and Barnhart, K.R. (2017) Modeling Earth-Surface Dynamics with Landlab 1.0. Clinic presented at CSDMS Annual Meeting: Modeling Coupled Earth and Human Systems - the Dynamic Duo, Boulder, Colorado, May 2017.
+Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E., Barnhart, K.R. and Mouchene, M. (2017) Modeling Earth-Surface Dynamics with Landlab 1.0. Clinic presented at CSDMS Annual Meeting: Modeling Coupled Earth and Human Systems - the Dynamic Duo, Boulder, Colorado, May 2017.
 
 * [[ CSDMS 2017 Landlab clinic materials on HydroShare | https://www.hydroshare.org/resource/2610b5c20e9049b4b6d8c11505d931b5/ ]]
 * [[ CSDMS 2017 Landlab clinic materials on GitHub | https://github.com/landlab/csdms_model_clinic_may_2017 ]]
