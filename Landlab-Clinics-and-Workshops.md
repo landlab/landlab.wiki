@@ -10,11 +10,11 @@
 
 ### CSDMS May 2017: Modeling Earth-Surface Dynamics with Landlab 1.0 
 
-Gasparini, N.M. (2017) Modeling Earth-Surface Dynamics with Landlab 1.0. Clinic presented at CSDMS Annual Meeting: Modeling Coupled Earth and Human Systems - the Dynamic Duo, Boulder, Colorado, May 2017.
+Gasparini, N.M., Adams, J.M., Nudurupati, S.S., Istanbulluoglu, E. and Barnhart, K.R. (2017) Modeling Earth-Surface Dynamics with Landlab 1.0. Clinic presented at CSDMS Annual Meeting: Modeling Coupled Earth and Human Systems - the Dynamic Duo, Boulder, Colorado, May 2017.
 
 * [[ CSDMS 2017 Landlab clinic materials on HydroShare | https://www.hydroshare.org/resource/2610b5c20e9049b4b6d8c11505d931b5/ ]]
-* [[ CSDMS 2017 Landlab clinic materials on GitHub |
-https://github.com/landlab/csdms_model_clinic_may_2017/ ]]
+* [[ CSDMS 2017 Landlab clinic materials on GitHub | 
+ https://github.com/landlab/csdms_model_clinic_may_2017 ]]
 
 ### CSDMS May 2017: Model sensitivity analysis and optimization with Dakota and Landlab
 
@@ -35,3 +35,9 @@ Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, 
 (reference for CUAHSI 2016)
 
 * [[ CUAHSI 2016 Landlab workshop resources | https://github.com/landlab/CUAHSI_Biennial_July_2016 ]]
+
+### U Houston, September 2016, Modeling Earth-Surface Dynamics with Landlab
+
+Gasparini, N.M. and Adams, J.M. (2016) Modeling Earth-Surface Dynamics with Landlab. Clinic presented at the University of Houston, Department of Earth and Atmospheric Sciences, Houston, Texas, September 2016.
+
+* [[download the clinic slides | images/landlab_clinic_houston_sep2016.pdf ]]
