@@ -32,7 +32,11 @@ November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-b
 ## Presentations
 ### 2017
 
-Barnhart, K., Tucker, G., Hobley, D., Hutton, E., (2017) Landlab components for surface hydrology: the FlowAccumulator and the FlowDirectors, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017.
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J., Hobley, D., Gasparini, N., Tucker, G., Hutton, E., Studying the Role of Disturbances on Woody Plant Encroachment in Southwestern US using a Coupled Landlab Ecohydrology Model, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-019]]
+
+Lyons, N., Gasparini, N. (2017) Numerical simulations of transient landscape adjustment along the Mendocino Triple Junction, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-014]]
+
+Barnhart, K., Tucker, G., Hobley, D., Hutton, E. (2017) Landlab components for surface hydrology: the FlowAccumulator and the FlowDirectors, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-053]]
 
 Gasparini, N.M., Lyons, N., Brocard, G., Wehrs, K., Willenbring, J., Crosby, B., Adams, J.M., Hobley, D.E.J., Hutton, E.W.H., Nudurupati, S.S., Istanbulluoglu, E., Tucker, G.E., Knuth, J., Barnhart, K., Mouchene, M., Strauch, R., Bandaragoda, C. (2017) Using the Landlab modeling toolkit to undertand earth surface dynamics in CZOs, Critical Zone Science: Current Advances and Future Opportunities, Arlington, VA, June, 2017.
 
