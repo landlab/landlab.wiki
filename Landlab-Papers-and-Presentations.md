@@ -30,6 +30,16 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-build-model-study-wildfires]]
 
 ## Presentations
+### 2017
+
+Barnhart, K., Tucker, G., Hobley, D., Hutton, E., (2017) Landlab components for surface hydrology: the FlowAccumulator and the FlowDirectors, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017.
+
+Gasparini, N.M., Lyons, N., Brocard, G., Wehrs, K., Willenbring, J., Crosby, B., Adams, J.M., Hobley, D.E.J., Hutton, E.W.H., Nudurupati, S.S., Istanbulluoglu, E., Tucker, G.E., Knuth, J., Barnhart, K., Mouchene, M., Strauch, R., Bandaragoda, C. (2017) Using the Landlab modeling toolkit to undertand earth surface dynamics in CZOs, Critical Zone Science: Current Advances and Future Opportunities, Arlington, VA, June, 2017.
+
+Gasparini, N.M., Adams, J.M. (2017) Integrating and applying a 2-D hydrodynamic model in a landscape evolution framework. Indiana University Bloomington, Department of Earth and Atmospheric Sciences, February, 2017.
+
+Adams, J.M. (2017) Integrating and applying a 2-D hydrodynamic model in a landscape evolution framework. United States Naval Research Laboratory, National Aeronautics and Space Administration (NASA) John C. Stennis Space Center, Mississippi, January 2017.
+
 ### 2016
 
 Adams, J.M., Gasparini, N.M., Tucker, G.E., and Istanbulluoglu, E. (2016) Nonsteady flow routing in Landlab: implications for modeling watershed evolution. Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/135152]]
@@ -47,6 +57,8 @@ Lai, J., and Anders, A.M. (2016) Numerical modeling of the evolution of fluvial 
 Lynch, B., Yanites, B., Shen, H., and Poulsen, C.J. (2016) Modeling Landscape Evolution and Climate: How Erosion and Precipitation are Linked in Active Orogens (Preliminary Results). Poster presented at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/126631]]
 
 Tucker, G.E., Adams, J.M., Doty, S.G, Gasparini, N.M, Hill, M.C., Hobley, D.E.J., Hutton, E., Istanbulluoglu, E., and Nudurupati, S.S. (2016) Using the Landlab toolkit to evaluate and compare alternative geomorphic and hydrologic model formulations. Invited talk at AGU Fall Meeting, San Francisco, California, December 2016. [[abstract | https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/118620]]
+
+Adams, J.M. (2016) Integrating a 2-D hydrodynamic model into the Landlab modeling framework. The Water Institute of the Gulf Seminar Series, Baton Rouge, Louisiana, September, 2016.
 
 Adams, J.M., Gasparini, N.M., Hobley, D., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S. and Istanbulluoglu, E. (2016) Flooding and erosion after the Buffalo Creek fire: a modeling approach using Landlab. The Geological Society of American Annual Meeting, Denver, Colorado, Sept 2016. [[abstract | https://gsa.confex.com/gsa/2016AM/webprogram/Paper285844.html]]
 
