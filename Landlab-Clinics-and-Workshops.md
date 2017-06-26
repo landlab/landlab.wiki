@@ -40,3 +40,12 @@ Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, 
 Gasparini, N.M. and Adams, J.M. (2016) Modeling Earth-Surface Dynamics with Landlab. Clinic presented at the University of Houston, Department of Earth and Atmospheric Sciences, Houston, Texas, September 2016.
 
 * [[download the clinic slides | images/landlab_clinic_houston_sep2016.pdf ]]
+
+## 2015
+
+### CSDMS May 2015: Landlab: A Python library for 2D numerical modeling
+
+Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, N.M., and Istanbulluoglu, E. (2015) Landlab: A Python library for 2D numerical modeling. Clinic presented at CSDMS Annual Meeting: Models meet Data, Data meet Models, Boulder, Colorado, May 2015.
+
+* [[ CSDMS 2015 Landlab clinic materials on GitHub | https://github.com/landlab/csdms_meeting_may_2015 ]]
+
