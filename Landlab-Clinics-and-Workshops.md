@@ -29,7 +29,7 @@ Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, 
 
 * [[download the clinic slides | images/landlab_clinic_csdms_may2016.pdf ]]
 
-### (title of CUAHSI 2016)
+### Modeling landscape response using big data with Landlab
 
 (reference for CUAHSI 2016)
 
