@@ -29,7 +29,7 @@ Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, 
 
 * [[download the clinic slides | images/landlab_clinic_csdms_may2016.pdf ]]
 
-### CUAHSI Biennial 2016 workshop: Modeling landscape response using big data with Landlab
+### CUAHSI Biennial Meeting, July 2016: Modeling landscape response using big data with Landlab
 
 Istanbulluoglu E., Nudurupati S.S., Strauch R., and Bandaragoda C. (2016). Modeling Landscape Response using Big Data with Landlab. Workshop presented at CUAHSI Biennial Symposium, July 24-27, Shepherdstown, WV
 
