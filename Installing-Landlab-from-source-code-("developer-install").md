@@ -112,6 +112,12 @@ If you didn't get the green "able to merge" button, it means some of your local 
 Obviously, feel free to just dive into modifying the code, but your life in the future will be a bit easier if you follow some basic recommendations for good work flow with git forks and branches. See [[this section|Developing with github and git]] of the documentation. For information about our in-house code formatting conventions and standards, see [[here|Style-conventions]].
 
 # Troubleshooting
+### I updated my working version and now it is broken. What do I do?
+
+One possibility is that the landlab requirements changed between when you originally installed landlab and when you updated landlab. To address this, re-run the following lines and then test the installation.
+
+    > conda install --yes --file=requirements.txt
+    > python setup.py develop
 
 ### What do I do if my pull request cannot be automatically merged?
 
