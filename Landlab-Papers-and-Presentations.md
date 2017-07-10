@@ -9,9 +9,9 @@
 ## Peer-reviewed journal articles
 
 Adams, J.M., Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. 
-**The Landlab OverlandFlow component: a Python library for computing shallow-water flow across watersheds.** _Geoscientific Model Development_, November 2016. [[abstract | http://www.geosci-model-dev-discuss.net/gmd-2016-277/]]  | [[paper | http://www.geosci-model-dev-discuss.net/gmd-2016-277/gmd-2016-277.pdf]]
+**The Landlab v1.0 OverlandFlow component: a Python tool for computing shallow-water flow across watersheds.** _Geoscientific Model Development_, 2017, doi:10.5194/gmd-10-1645-2017. [[abstract | http://www.geosci-model-dev.net/10/1645/2017/gmd-10-1645-2017.html]]  | [[paper | http://www.geosci-model-dev.net/10/1645/2017/gmd-10-1645-2017.pdf]]
 
-Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E, and Tucker, G.E. **Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics.** _Earth Surface Dynamics_, September 2016. [[abstract | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/]]  | [[paper | http://www.earth-surf-dynam-discuss.net/esurf-2016-45/esurf-2016-45.pdf]]
+Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E, and Tucker, G.E. **Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics.** _Earth Surface Dynamics_, 2017, doi:10.5194/esurf-5-21-2017. [[abstract | http://www.earth-surf-dynam.net/5/21/2017/]]  | [[paper | http://www.earth-surf-dynam.net/5/21/2017/esurf-5-21-2017.pdf]]
 
 Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. **CellLab-CTS 2015: continuous-time stochastic cellular automaton**
 **modeling using Landlab.** _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf]]
