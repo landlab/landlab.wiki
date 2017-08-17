@@ -109,7 +109,7 @@ If you didn't get the green "able to merge" button, it means some of your local 
 
 # Working with your local version of Landlab
 
-Obviously, feel free to just dive into modifying the code, but your life in the future will be a bit easier if you follow some basic recommendations for good work flow with git forks and branches. See [[this section|Developing with github and git]] of the documentation. For information about our in-house code formatting conventions and standards, see [[here|Style-conventions]].
+Obviously, feel free to just dive into modifying the code, but your life in the future will be a bit easier if you follow some basic recommendations for good work flow with git forks and branches. Even if you have a working knowledge of using git in a collaborative project, we highly recommend that you review [[this section|Developing with github and git]] of the documentation to get a sense of how to track modifications to your version of Landlab in a way that makes it easy to (a) get updates to Landlab made by the development team and other contributors and (b) contribute improvements and new features you develop back to the community. For information about our in-house code formatting conventions and standards, see [[here|Style-conventions]].
 
 # Troubleshooting
 ### I updated my working version and now it is broken. What do I do?
