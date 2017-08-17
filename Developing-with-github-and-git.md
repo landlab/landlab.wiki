@@ -43,11 +43,11 @@ or with the "Update from master" button in the app.
 
 ## Pushing changes from your local machine to your fork on Github
 
-If you want to keep your branches on you public GitHub page for Landlab (you probably do) you need to tell git to push changes to your github repo. This is done with the following command:
+If you want to keep a copy of the files you have modified or created on your branches on your public GitHub page for Landlab (you probably do as this will serve as a file backup) you need to tell git to push changes to your github repo. This is done with the following command:
 
     > git push --set-upstream origin name-of-branch
 
-In the app, the same functionality is achieved by first "publishing" your branch (creating it on the github.com central repository), then using the "sync" button.
+In the app, the same functionality is achieved by first "publishing" your branch (creating it on your page within the github.com central repository), then using the "sync" button to send the files to the central github.com servers.
 
 On your Landlab GitHub page you will now be able to toggle between your various branches to see the code you have committed. The app also lets you see the structure of your branches on your local machine.
 
@@ -58,6 +58,8 @@ Changes you make to your code are "saved" in git when you commit them to your br
     > git commit -m "Text describing the changes"
 
 Again, the app provides the same functionality, but with the added bonus that it shows you what the changes you've made since your last commit actually are. Click on the "X Uncommitted Changes" button at the top centre, and see which files have changed and what's happened. Pick the files for which you want to store the changes as part of this commit, type text describing the change in the boxes, then hit "Commit to my-branch-name". If you go to History, you can see a record of all past changes in the branch. You can then use git to travel "back in time" and review what the code was like at any time in the past!
+
+Note that files that you do not explicitly ask git to track (either by clicking the checkbox next to the file in the GUI or by using `git add`) are not tracked --- and thus not sent to the github.com central servers when you push changes. 
 
 Once you're happy with your branch, and the code is fully functional again, it's time to merge it back into the master. This procedure generally works best if you first pull any changes from the main Landlab master branch (not just the master branch on your fork) into your active branch, and resolve any conflicts there (so you don't mess up the master). To do this, refer to the documentation on [[updating your fork from the master fork|https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-%28%22developer-install%22%29#3-updating-your-landlab-install]]. Once you've done that pull, in git at the command line, make the master your active branch again then _merge_ the branch:
 
