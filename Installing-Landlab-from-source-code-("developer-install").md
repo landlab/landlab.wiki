@@ -157,4 +157,4 @@ If you see errors referring to Cython when you try to run `python setup.py devel
 
 ### I’m still confused
 
-The Landlab development team will be happy to hear from you. Post a question to the [[ Landlab User Group | User-Guide#landlab-user-group]], email one of us, or create an issue request, and we’ll try to resolve your problem.
+The Landlab development team will be happy to hear from you. We recommend that you either post a question to the [[ Landlab User Group | User-Guide#landlab-user-group]], or [[create an new issue request|https://github.com/landlab/landlab/issues/new]], and we’ll try to resolve your problem.
