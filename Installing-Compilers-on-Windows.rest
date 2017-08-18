@@ -1,10 +1,10 @@
-[Landlab](http://landlab.github.io) | 
+`Landlab <http://landlab.github.io>`_ |
 [[ About | About ]] |
 [[ Examples | Examples ]] |
 [[ User Guide | User-Guide ]] |
-[ Reference Manual](http://landlab.readthedocs.org/en/latest/#developer-documentation) |
+`Reference Manual <http://landlab.readthedocs.org/en/latest/#developer-documentation>`_ |
 [[ Tutorials| Tutorials ]] |
-[[ FAQs | FAQs ]] 
+[[ FAQs | FAQs ]]
 
 .. _compile_in_windows:
 
