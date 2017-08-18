@@ -25,7 +25,7 @@ Getting the compilers
 
 Anaconda provides some of the necessary compilers. Install it first.
 
-The easiest way to discover if you have other compiler issues is to attempt an install! Follow the [[ main instructions | Installing-Landlab-from-source-code-("developer-install") ]]` until you attempt to perform the main install::
+The easiest way to discover if you have other compiler issues is to attempt an install! Follow the [[ main instructions | Installing-Landlab-from-source-code-("developer-install") ]] until you attempt to perform the main install::
 
   > python setup.py develop
 
