@@ -67,9 +67,13 @@ Use the following commands from a terminal of your choice.
 # 2. Installing Landlab in developer mode
 
 **Before you start:** Ensure you have installed with Xcode from the Apple app store (macs) or [[installed a working C++ compiler on your machine (PCs) | Installing-Compilers-on-Windows ]] before proceeding with your developer install. **You should also update your Python distribution!** For Anaconda, use 
+
 ```conda update --all``` 
+
 (two dashes), and then separately, 
+
 ```conda update setuptools``` 
+
 (the second being essential!) from your terminal.
 
 _**Note:**_
