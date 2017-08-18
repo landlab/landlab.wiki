@@ -77,28 +77,28 @@ Use the following commands from a terminal of your choice.
 (the second being essential!) from your terminal.
 
 _**Note:**_
-_This assumes **you have never put Landlab on your machine before**. If you’ve previously used pip to install Landlab, we recommmend you take that version off first. At a command prompt, use the command
+_This assumes **you have never put Landlab on your machine before**. If you’ve previously used pip to install Landlab, we recommend you take that version off first. At a command prompt, use the command
 
 ```pip uninstall landlab```
 
-If you're not sure whether you have or not in the past, there's no harm in trying this to check._
+If you're not sure whether you have or not in the past, there's no harm in uninstalling it.
 
 Now that you have a working copy of the Landlab code on you computer, you need to install it. To install Landlab in developer mode, navigate to the root Landlab folder (it will be landlab with a small `l` and will contain the file `setup.py`) and run the following commands:
 
     > conda install --yes --file=requirements.txt
     > python setup.py develop
 
-This first installs all of the dependencies necessary for Landlab and then installs Landlab on your computer in such a way that Python always imports Landlab from the working copy you just cloned. This ensures that any changes you make to your copy of the code is seen by Python the _next_ time you import Landlab.
+This first command installs all of the dependencies necessary for Landlab. The second command installs Landlab on your computer in such a way that Python always imports Landlab from the working copy you just cloned. This ensures that any changes you make to your copy of the code is seen by Python the _next_ time you import Landlab.
 
-To uninstall your development version of Landlab (again from the root landlab folder) run the following command:
+To uninstall your development version of Landlab (again from the root `landlab/` folder) run the following command:
 
     > python setup.py develop -u
 
-With Landlab uninstalled, you will no longer be able to import Landlab from outside to root folder of your working copy.
+With Landlab uninstalled, you will no longer be able to import Landlab from outside the root folder of your working copy.
 
 ## Testing your install
 
-To check you have correctly installed Landlab, run the Landlab tests. The easiest way to do this is by importing landlab in an interactive Python shell, then calling the `landlab.test()` function. i.e., 
+To check you have correctly installed Landlab, run the Landlab tests. The easiest way to do this is by importing Landlab in an interactive Python shell, then calling the `landlab.test()` function. i.e., 
 
     > import landlab
     > landlab.test()
@@ -113,9 +113,9 @@ Through the command line, you can do this with the following command:
 
     > git fetch upstream
 
-You can't do the equivalent in the GitHub app, but you can do it through the website—though it is a bit more involved. Navigate to the master Landlab fork, http://github.com/landlab/landlab. Hit the big green "new pull request" button. Hit the "compare across forks" hyperlink. You now want to set the _base fork_ dropdown menu to your local landlab (`UserName/landlab`), and leave the _head fork_ as it is (`landlab/landlab`). Leave both the _base_ and _compare_ boxes set to `master`, as they should already be. The site will then have a think, then report back to you whether it can perform an automatic merge (in green or yellow, just below the dropdown boxes), and also what the differences between these two versions are (scroll down).
+You can't do the equivalent in the GitHub app, but you can do it through the website—though it is a bit more involved. Navigate to the master Landlab fork, http://github.com/landlab/landlab. Hit the big green "new pull request" button. Hit the "compare across forks" hyperlink. You now want to set the _base fork_ dropdown menu to your local Landlab (`UserName/landlab`), and leave the _head fork_ as it is (`landlab/landlab`). Leave both the _base_ and _compare_ boxes set to `master`, as they should already be. The site will then have a think, then report back to you whether it can perform an automatic merge (in green or yellow, just below the dropdown boxes), and also what the differences between these two versions are (scroll down).
 
-Take a quick look at the commits list to reassure yourself you got the "base" and "head" versions the right way round (DH struggles with this every time…). Presuming you got the green "able to merge" dialogue, now just fill in the pull request box with a title (e.g., "updating local Landlab fork from master") and hit "Create pull request." This will take you to a page showing the open request; confirm it and actually perform the code update in your fork by scrolling down and hitting the green "Merge pull request" button. You'll then need to sync your local version with the fork that just updated on the Github servers—easiest through the app, using the "Sync" button in the top right (make sure you're in the local master branch).
+Take a quick look at the commits list to reassure yourself you got the "base" and "head" versions the right way round (DH struggles with this every time…). Presuming you got the green "able to merge" dialogue, now just fill in the pull request box with a title (e.g., "updating local Landlab fork from master") and hit "Create pull request." This will take you to a page showing the open request. Confirm it and actually perform the code update in your fork by scrolling down and hitting the green "Merge pull request" button. You'll then need to sync your local version with the fork that just updated on the Github servers—easiest through the app, using the "Sync" button in the top right (make sure you're in the local master branch).
 
 If you didn't get the green "able to merge" button, it means some of your local changes conflict with what's in the main Landlab repo. Don't panic! This is fine. Just follow the instructions to press ahead. Conflicts can be resolved manually later in the process—conflicting sections of the code will be tagged with a distinctive >>>>>>> symbology, and you can find and modify them by hand. See [[here|Installing-Landlab-from-source-code-("developer-install")#what-do-i-do-if-my-pull-request-cannot-be-automatically-merged]] for more documentation on this.
 
