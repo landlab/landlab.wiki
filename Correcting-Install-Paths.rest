@@ -119,7 +119,7 @@ PC
 ------------
 
 On a PC, the same principle of modifying your environment variables applies, but
-you access them differently. Go to the Control Panel, then System. On Windows 8, you then
+you access them differently. Go to the Control Panel, then System. On **Windows 8**, you then
 want Advanced System Settings, though this will be similar on older OSes. Go to
 Advanced, then to the `Environment Variables...` button. Under User Variables, see if
 there is an entry called PATH. If there is, we will modify it. If there isn't, we will
@@ -147,6 +147,10 @@ add the above string. For Canopy, use the "Set Canopy as default" option ("the e
 which really should work.
 See `this page <http://docs.enthought.com/canopy/quick-start/install_windows.html>`_ for
 more information on the PATHs used by Canopy if you're still struggling.
+
+If you are on **Windows 10**, you need to make sure you see these paths::
+    C:\Users\your_user_name\Anaconda3
+    C:\Users\your_user_name\Anaconda3\Scripts
 
 Note that modifying the User Variables will only affect the current user account. Add the
 text—carefully!!—to the System Variables if you want the changes for all users.
