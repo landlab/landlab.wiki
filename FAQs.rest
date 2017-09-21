@@ -71,7 +71,7 @@ It's also possible to set the boundary conditions "by hand", if you know the ID 
 
 See also:
 
-  `landlab.grid.raster.RasterModelGrid.set_fixed_value_boundaries_at_grid_edges <http://landlab.readthedocs.org/en/latest/manual_index_alt_format.html#landlab.grid.raster.RasterModelGrid.set_fixed_value_boundaries_at_grid_edges>`_,
+  `landlab.grid.raster.RasterModelGrid.set_fixed_value_boundaries_at_grid_edges <http://landlab.readthedocs.io/en/latest/landlab.grid.html#landlab.grid.raster.RasterModelGrid.set_fixed_value_boundaries_at_grid_edges>`_,
   `landlab.grid.base.ModelGrid.set_nodata_nodes_to_closed <http://landlab.readthedocs.org/en/latest/landlab.grid.html#landlab.grid.base.ModelGrid.set_nodata_nodes_to_closed>`_
 
 
