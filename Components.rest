@@ -19,6 +19,8 @@ Landlab components exist as classes, and can be imported from *landlab.component
 
     We emphasize that at the moment most Landlab components are under active development, and it is possible that    changes may occur to things such as input argument format with little or no warning. Please let the Landlab development team know if you’re making heavy use of a component so we can avoid unnecessarily breaking your code in future Landlab releases! Components are presented as-is in this beta release and we don't make any guarantees about the stability or otherwise of the implementations.
 
+To develop your own Landlab component, see `this tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_. 
+
 Component Library Tutorial
 ----------------------------
 For a tutorial introduction to using the component library, see `here <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/component_tutorial/component_tutorial.ipynb>`_.
