@@ -28,6 +28,10 @@ For a tutorial introduction to using the component library, see `here <https://n
 Available Landlab components
 ----------------------------
 
+For the complete list of Landlab components type the following command in a command prompt:
+ 
+``landlab list``
+
 The current library includes the following components in essentially full working order:
 
 * linear diffusion: `landlab.components.LinearDiffuser <http://landlab.readthedocs.io/en/latest/landlab.components.diffusion.html>`_
