@@ -20,8 +20,8 @@ List of Standard names in Landlab
 +---------------------------------------------------+------------------------------+------------------------------------+ 
 | area_exponent                                     | 'DrainageDensity'            |                                    | 
 +---------------------------------------------------+------------------------------+------------------------------------+ 
-| bedrock__elevation                                |                              | - 'DepthDependentDiffuser'         |
-|                                                   |                              | - 'DepthDependentCubicDiffuser'    | 
+| bedrock__elevation                                |                              | 'DepthDependentDiffuser'           |
+|                                                   |                              | 'DepthDependentCubicDiffuser'      | 
 +---------------------------------------------------+------------------------------+------------------------------------+ 
 | channel__bed_shear_stress                         |                              | 'SedDepEroder'                     | 
 +---------------------------------------------------+------------------------------+------------------------------------+ 
@@ -189,18 +189,68 @@ List of Standard names in Landlab
 | surface__potential_evapotranspiration_rate        | 'SoilMoisture'               | 'PotentialEvapotranspiration'      |
 |                                                   | 'Vegetation'                 |                                    | 
 +---------------------------------------------------+------------------------------+------------------------------------+ 
+| surface__runoff                                   |                              | 'SoilMoisture'                     | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| surface_load__stress                              | 'gFlex'                      |                                    | 
++---------------------------------------------------+------------------------------+------------------------------------+ 
+| surface_to_channel__minimum_distance              |                              | 'DrainageDensity'                  | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| surface_water__depth                              | 'OverlandFlowBates'          | 'OverlandFlowBates'                |
+|                                                   | 'OverlandFlow'               | 'OverlandFlow'                     |
+|                                                   | 'SoilInfiltrationGreenAmpt'  | 'KinwaveImplicitOverlandFlow'      |
+|                                                   | 'DepthSlopeProductErosion'   | 'PotentialityFlowRouter'           | 
+|                                                   |                              | 'SoilInfiltrationGreenAmpt'        | 
++---------------------------------------------------+------------------------------+------------------------------------+ 
+| surface_water__discharge                          | 'DetachmentLtdErosion'       | 'FlowRouter'                       |
+|                                                   |                              | 'OverlandFlowBates'                |
+|                                                   |                              | 'OverlandFlow'                     |
+|                                                   |                              | 'PotentialityFlowRouter'           | 
+|                                                   |                              | 'FlowAccumulator'                  | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| surface_water_inflow__discharge                   |                              | 'KinwaveImplicitOverlandFlow'      | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| topographic__elevation                            |'ChiFinder'                   | 'LinearDiffuser'                   |
+|                                                   | 'LinearDiffuser'             | 'PerronNLDiffuse'                  |
+|                                                   | 'FlowRouter'                 | 'SinkFiller'                       |
+|                                                   | 'DepressionFinderAndRouter'  | 'StreamPowerEroder'                |
+|                                                   | 'PerronNLDiffuse'            | 'StreamPowerSmooth...              |
+|                                                   | 'OverlandFlowBates'          | ...ThresholdEroder'                |
+|                                                   | 'OverlandFlow'               | 'FastscapeEroder'                  |
+|                                                   | 'KinwaveImplicitOverlandFlow'| 'SedDepEroder'                     |
+|                                                   | 'PotentialityFlowRouter'     | 'DetachmentLtdErosion'             |
+|                                                   | 'Radiation'                  | 'gFlex'                            |
+|                                                   | 'SinkFiller'                 | 'DepthDependentDiffuser'           |
+|                                                   | 'StreamPowerEroder'          | 'CubicNonLinearDiffuser'           |
+|                                                   | 'StreamPowerSmooth...        | 'DepthSlopeProductErosion'         |
+|                                                   | ...ThresholdEroder'          | 'DepthDependentCubicDiffuser'      |
+|                                                   | 'FastscapeEroder'            |                                    |
+|                                                   | 'SedDepEroder'               |                                    |
+|                                                   | 'SteepnessFinder'            |                                    |
+|                                                   | 'DetachmentLtdErosion'       |                                    |
+|                                                   | 'DepthDependentDiffuser'     |                                    |
+|                                                   | 'CubicNonLinearDiffuser'     |                                    |
+|                                                   | 'DepthSlopeProductErosion'   |                                    |
+|                                                   | 'FlowDirectorD8'             |                                    |
+|                                                   | 'FlowDirectorSteepest'       |                                    |
+|                                                   | 'FlowDirectorMFD'            |                                    |
+|                                                   | 'FlowDirectorDINF'           |                                    |
+|                                                   | 'FlowAccumulator'            |                                    |
+|                                                   | 'DepthDependentCubicDiffuser'|                                    |
++---------------------------------------------------+------------------------------+------------------------------------+
+| body row 1                                        |                              |                                    | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| body row 1                                        |                              |                                    | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| body row 1                                        |                              |                                    | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| body row 1                                        |                              |                                    | 
++---------------------------------------------------+------------------------------+------------------------------------+
+| body row 1                                        |                              |                                    | 
++---------------------------------------------------+------------------------------+------------------------------------+
 | body row 1                                        |                              |                                    | 
 +---------------------------------------------------+------------------------------+------------------------------------+
 | body row 1                                        |                              |                                    | 
 +---------------------------------------------------+------------------------------+------------------------------------+ 
-| body row 1                                        |                              |                                    | 
-+---------------------------------------------------+------------------------------+------------------------------------+
-| body row 1                                        |                              |                                    | 
-+---------------------------------------------------+------------------------------+------------------------------------+ 
-| body row 1                                        |                              |                                    | 
-+---------------------------------------------------+------------------------------+------------------------------------+
-| body row 1                                        |                              |                                    | 
-+---------------------------------------------------+------------------------------+------------------------------------+  
 
 
 
