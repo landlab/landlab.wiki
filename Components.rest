@@ -234,7 +234,7 @@ e.g., *topographic__elevation*, *water_surface__gradient*, *water__volume_flux*
 
  You can see a list of the names currently in use here: `Landlab Standard Names <https://github.com/landlab/landlab/wiki/Standard-names>`_
 
-See `here <https://github.com/landlab/landlab/wiki/Standard-names>`_ for a list of recent changes
+See `here <https://github.com/landlab/landlab/wiki/Standard-names#changes-to-standard-names-in-landlab>`_ for a list of recent changes
 to the standard name list.
 
 
