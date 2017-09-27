@@ -209,7 +209,7 @@ List of Standard names in Landlab
 +---------------------------------------------------+------------------------------+------------------------------------+
 | surface_water_inflow__discharge                   |                              | 'KinwaveImplicitOverlandFlow'      | 
 +---------------------------------------------------+------------------------------+------------------------------------+
-| topographic__elevation                            | 'ChiFinder'                   | 'LinearDiffuser'                   |
+| topographic__elevation                            | 'ChiFinder'                  | 'LinearDiffuser'                   |
 |                                                   | 'LinearDiffuser'             | 'PerronNLDiffuse'                  |
 |                                                   | 'FlowRouter'                 | 'SinkFiller'                       |
 |                                                   | 'DepressionFinderAndRouter'  | 'StreamPowerEroder'                |
