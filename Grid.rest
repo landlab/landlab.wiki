@@ -214,7 +214,7 @@ As you can see, fields are convenient because you don't have to keep track of ho
 there are on the grid. It is easy for any part of the code to query what data are already associated with the grid and operate on these data.
 
 You are free to call your fields whatever you want. However, field names are more useful if standardized across components. If you are writing a Landlab component
-you should use `Landlab’s standard names <http://landlab.readthedocs.org/en/latest/standard_names.html>`_.
+you should use `Landlab’s standard names <https://github.com/landlab/landlab/wiki/Standard-names>`_.
 Standard names for fields in a particular component can be
 accessed individually through the properties
 *component_instance._input_var_names* and *component_instance._output_var_names*
@@ -229,9 +229,8 @@ accessed individually through the properties
 >>> flexer._output_var_names
 {'lithosphere__elevation', 'lithosphere__elevation_increment'}
 
-We also maintain this list of all the `Landlab standard names <http://landlab.readthedocs.org/en/latest/standard_names.html>`_.
+We also maintain this list of all the `Landlab standard names <https://github.com/landlab/landlab/wiki/Standard-names>`_.
 
-.. We don't have a standard list yet. We should.
 
 .. internal link goes on "direct compatibility"
 Our fields also offer direct compatibility with `CSDMS’s standard naming system for
