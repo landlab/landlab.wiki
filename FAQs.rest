@@ -161,7 +161,7 @@ There are several ways to get help:
 
 (1) Add your own questions to this wiki page using the ``Edit`` button above.
 (2) Join the Landlab User Group on Slack 
-     <knuth@colorado.edu?subject=Landlab%20User%20Group&body=Invite%20to%20Slack>
+  <knuth@colorado.edu?subject=Landlab%20User%20Group&body=Invite%20to%20Slack>
 (3) File an issue at `https://github.com/landlab/landlab <https://github.com/landlab/landlab/issues>`_ using the ``New issue`` button in the upper right. Tell us about your issue, and we'll be in touch.
 
 .. raw:: html
