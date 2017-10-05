@@ -33,8 +33,8 @@ Files structure
 For your new component, you should create a folder in landlab/landlab/components that contains:
 
 - Your Python script `my_component_name.py`
-- `_init_.py` which is structured as:
-..code::
+- `_init_.py` which is structured as::
+
 
    from .my_component_name import MyComponent
    
