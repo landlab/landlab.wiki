@@ -34,6 +34,7 @@ For your new component, you should create a folder in landlab/landlab/components
 
 - Your Python script `my_component_name.py`
 - `_init_.py` which is structured as:
+..code::
 
    from .my_component_name import MyComponent
    
