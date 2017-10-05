@@ -155,7 +155,7 @@ And then you can cd to landlab and this works:
     python setup.py develop
 
 Support: How can I ask more questions and get help?
-__________________________________________________________
+--------------------------------------------------------------------------------------
 
 There are several ways to get help:
 
