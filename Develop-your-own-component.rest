@@ -51,4 +51,4 @@ This will trigger integration `testing <http://landlab.readthedocs.io/en/latest/
 
 I’m still confused
 ----------------------------
-The Landlab development team will be happy to hear from you. Email one of us or create an issue request and we’ll try to resolve your problem.
+The Landlab development team will be happy to hear from you. Email one of us or [create an issue request](https://github.com/landlab/landlab/issues) and we’ll try to resolve your problem.
