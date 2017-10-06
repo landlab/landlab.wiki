@@ -50,3 +50,4 @@ The Landlab Team:
   - Jenny Knuth (CU)
   - Katy Barnhart (CU)
   - Margaux Mouchene (Tulane)
+  - Christina Bandaragoda (UW)
