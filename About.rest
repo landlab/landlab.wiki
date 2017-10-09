@@ -44,7 +44,7 @@ The Landlab Team:
   - Nicole Gasparini (Tulane)
   - Erkan Istanbulluoglu (UW)
   - Daniel Hobley (Cardiff)
-  - Sai Nudurupati (UW)
+  - Sai S. Nudurupati (UW)
   - Jordan Adams (Tulane)
   - Eric Hutton (CU)
   - Jenny Knuth (CU)
