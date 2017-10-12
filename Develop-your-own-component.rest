@@ -14,7 +14,7 @@ Develop your own component
 
 The Landlab component library grows thanks to user contributions and we encourage you to develop your own component!
 
-Once you have installed Landlab (`developer install <https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)>`_) and created your own fork, you can start writing a Python script for your component.
+Once you have installed Landlab (`developer install <https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)>`_) and `created your own branch <https://github.com/landlab/landlab/wiki/Developing-with-github-and-git>`_, you can start writing a Python script for your component.
 
 See `this tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_ for instructions on the structure and content of your component code.
 
@@ -46,10 +46,10 @@ For your new component, you should create a folder in landlab/landlab/components
 
 - a folder called ‘tests’ containing unit tests. The unit tests are run every time changes are pushed to the Landlab repository. They should go through every line of your code (e.g. test every possible scenario in if/else loops, exceptions, etc.).
 
-Once everything is working, you can create a pull request to have your branch merged into the master so that your component can be included in the Landlab library and used by others.
+Once everything is working, you can `create a pull request <https://github.com/landlab/landlab/wiki/Developing-with-github-and-git>`_ to have your branch merged into the master so that your component can be included in the Landlab library and used by others.
 
 This will trigger integration `testing <http://landlab.readthedocs.io/en/latest/dev_guide_install.html#testing>`_ of your branch (doc tests and unit tests) to ensure its compatibility on all supported environments. You can find the results of these tests on the GitHub page of your pull request. If the tests fail, edit your files and commit your changes to re-run the tests (you don’t need to make another pull request).
 
 I’m still confused
 ----------------------------
-The Landlab development team will be happy to hear from you. Email one of us or [create an issue request](https://github.com/landlab/landlab/issues) and we’ll try to resolve your problem.
+The Landlab development team will be happy to hear from you. Email one of us or `create an issue <https://github.com/landlab/landlab/issues>`_ and we’ll try to resolve your problem.
