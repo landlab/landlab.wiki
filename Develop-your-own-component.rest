@@ -62,6 +62,8 @@ For the new `.rst` file, use e.g. `landlab.components.diffusion.rst` as a templa
 
 For the update to `index.rst`, just copy what has been done for the others, where the path specification now points at the new `.rst` file you made, i.e., `landlab.components.[short_name_for_your_component]` (leaving off the `.rst`).
 
+Note your component won't appear on the user-facing part of the website until it's included in a Landlab release.
+
 I’m still confused
 ------------------
 The Landlab development team will be happy to hear from you. Email one of us or `create an issue <https://github.com/landlab/landlab/issues>`_ and we’ll try to resolve your problem.
