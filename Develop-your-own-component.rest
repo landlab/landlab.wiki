@@ -21,7 +21,7 @@ See `this tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/
 See `Standard Naming conventions <https://github.com/landlab/landlab/wiki/Standard-names>`_ for good practice on parameters and variables naming.
 
 Recommendations on coding style
-----------------------------
+-------------------------------
 - Please stick to the coding style described by `PEP8 <https://www.python.org/dev/peps/pep-0008/>`_.
 - Class and function docstrings should follow the `numpydoc conventions <https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt>`_.
 - Further, Landlab-specific advice for developing your own components can be found in the `tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_.
@@ -29,7 +29,7 @@ Recommendations on coding style
 If you want to check how well you are doing, please look at our `Landscape page <https://landscape.io>`_. Landscape will grade the health of the landlab code with every push to GitHub.
 
 Files structure
-----------------------------
+---------------
 For your new component, you should create a folder in landlab/landlab/components that contains:
 
 - Your Python script `my_component_name.py`
@@ -50,6 +50,18 @@ Once everything is working, you can `create a pull request <https://github.com/l
 
 This will trigger integration `testing <http://landlab.readthedocs.io/en/latest/dev_guide_install.html#testing>`_ of your branch (doc tests and unit tests) to ensure its compatibility on all supported environments. You can find the results of these tests on the GitHub page of your pull request. If the tests fail, edit your files and commit your changes to re-run the tests (you don’t need to make another pull request).
 
+Getting your component into the documentation
+---------------------------------------------
+Landlab uses the third party Sphinx code documentation tool to automatically build the Reference Manual webpages that list our user-facing components. This means your new component won't appear on the webpages unless you also make some changes to files you'll find in `landlab/docs`.
+
+You need to modify `index.rst`, and also create a new file in the folder, called `landlab.components.[short_name_for_your_component].rst`.
+
+The best advice for both of these is to follow an existing example.
+
+For the new `.rst` file, use e.g. `landlab.components.diffusion.rst` as a template. The first line with the path specification needs to be changed to give the same name as the `.py` file in which your component lives; the rest of the code text stays the same.
+
+For the update to `index.rst`, just copy what has been done for the others, where the path specification now points at the new `.rst` file you made, i.e., `landlab.components.[short_name_for_your_component]` (leaving off the `.rst`).
+
 I’m still confused
-----------------------------
+------------------
 The Landlab development team will be happy to hear from you. Email one of us or `create an issue <https://github.com/landlab/landlab/issues>`_ and we’ll try to resolve your problem.
