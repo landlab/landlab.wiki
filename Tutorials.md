@@ -36,7 +36,7 @@ Landlab as solving environment for staggered grid finite difference differential
 Options for getting data on links to nodes, nodes to links, etc.; min, max, and mean; upwinding and downwinding schemes; one-to-one, one-to-many, and many-to-one mappings.
 * [Setting boundary conditions on Landlab grids (several tutorials)](https://nbviewer.jupyter.org/github/landlab/tutorials/tree/master/boundary_conds/)
 How Landlab conceptualises boundary conditions; various ways to interact and work with them.
-* [reading DEMs into Landlab](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/reading_dem_into_landlab/reading_dem_into_landlab.ipynb)
+* [Reading DEMs into Landlab](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/reading_dem_into_landlab/reading_dem_into_landlab.ipynb)
 Getting an ARC ESRI ASCII into Landlab; getting the boundary conditions set right.
 * [How to write a Landlab component](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb)
 What makes up a Landlab Component Standard Interface; how to make one for your process model.
