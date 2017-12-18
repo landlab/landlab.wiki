@@ -10,7 +10,7 @@
 
 Strauch, R., Istanbulluoglu, E., Nudurupati, S.S., Bandaragoda, C., Gasparini, N.M., and Tucker, G.E. **A hydro-climatological approach to predicting regional landslide probability using Landlab.** _Earth Surface Dynamics_ (discussion paper), 2017. [[abstract | http://www.earth-surf-dynam-discuss.net/esurf-2017-39/]]  | [[paper | http://www.earth-surf-dynam-discuss.net/esurf-2017-39/esurf-2017-39.pdf]]
 
-Shobe, C.M., Tucker, G.E., and Barnhart, K.R. **The SPACE 1.0 model: A Landlab component for 2-D calculation of sediment transport, bedrock erosion, and landscape evolution.** _Geoscientific Model Development_, 2017, doi:10.5194/gmd-10-4577-2017. [[abstract | https://www.geosci-model-dev.net/10/4577/2017/]]  | [[paper | https://www.geosci-model-dev.net/10/4577/2017/gmd-10-4577-2017.pdf]]
+Shobe, C.M., Tucker, G.E., and Barnhart, K.R. **The SPACE 1.0 model: a Landlab component for 2-D calculation of sediment transport, bedrock erosion, and landscape evolution.** _Geoscientific Model Development_, 2017, doi:10.5194/gmd-10-4577-2017. [[abstract | https://www.geosci-model-dev.net/10/4577/2017/]]  | [[paper | https://www.geosci-model-dev.net/10/4577/2017/gmd-10-4577-2017.pdf]]
 
 Adams, J.M., Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. 
 **The Landlab v1.0 OverlandFlow component: a Python tool for computing shallow-water flow across watersheds.** _Geoscientific Model Development_, 2017, doi:10.5194/gmd-10-1645-2017. [[abstract | http://www.geosci-model-dev.net/10/1645/2017/gmd-10-1645-2017.html]]  | [[paper | http://www.geosci-model-dev.net/10/1645/2017/gmd-10-1645-2017.pdf]]
