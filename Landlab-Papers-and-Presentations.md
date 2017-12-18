@@ -35,7 +35,7 @@ November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-b
 
 ## Presentations
 ### 2017
-Shobe, C.M., Tucker, G.E., Barnhart, K.R. (2017) Exploring river response to tectonic perturbations with the open source, 2-D SPACE model, GSA annual meeting, Seattle, Washington, October 2017. [[abstract | https://gsa.confex.com/gsa/2017AM/webprogram/Paper296922.html]]
+Shobe, C.M., Tucker, G.E., Barnhart, K.R. (2017) Exploring river response to tectonic perturbations with the open source, 2-D SPACE model, GSA annual meeting, Seattle, Washington, October 2017. [[abstract | https://gsa.confex.com/gsa/2017AM/webprogram/Paper296922.html]] [[poster | https://doi.org/10.6084/m9.figshare.5547637]]
 
 Tucker, G., Adams, J.M., Bandaragoda, C., Barnhart, K.R., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Istanbulluoglu, E., Knuth, J., Mouchene, M., Nudurupati, S.S. (2017) Landlab: Plug-and-play numerical modeling of Earth-surface dynamics, NSF SI2 PI meeting, Arlington, Virginia, February 2017 [[poster | https://figshare.com/articles/Landlab_Plug-and-play_numerical_modeling_of_Earth-surface_dynamics/4621546 ]]
 
