@@ -66,11 +66,11 @@ Note your component won't appear on the user-facing part of the website until it
 
 Your component is accepted to Landlab. What's next? 
 ---------------------------------------------
-Congrats on all your hard work! Once you know your component has been accepted and is included in a Landlab release, please `add it to the CSDMS Model Repository <http://csdms.colorado.edu/wiki/Contribute_model>`_. You can link directly to the source code on Github! Just fill out the questionnaire.
+Congrats on all your hard work! Once you know your component has been accepted and is included in a Landlab release, please `add it to the CSDMS Model Repository <http://csdms.colorado.edu/wiki/Contribute_model>`_. You can link directly to the source code on Github. Just fill out the questionnaire.
 
-Have you written up some tutorials or Jupyter notebooks to help teach new users about your component? Consider submitting to the `Landlab tutorials <https://github.com/landlab/tutorials>`_ repository. Contact a Landlab developer for more information on how to share your teaching tools!
+Have you written up some tutorials or Jupyter notebooks to help teach new users about your component? Consider submitting to the `Landlab tutorials <https://github.com/landlab/tutorials>`_ repository. Contact a Landlab developer for more information on how to share your teaching tools.
 
-If you've presented a poster or submitted a paper about your Landlab component, advertise your work on the `Landlab Papers and Presentations <https://github.com/landlab/landlab/wiki/Landlab-Papers-and-Presentations>`_ wiki page! E-mail your request to a member of the Landlab development team. If you'd like, also attach an abstract or poster PDF. 
+If you've presented a poster or submitted a paper about your Landlab component, advertise your work on the `Landlab Papers and Presentations <https://github.com/landlab/landlab/wiki/Landlab-Papers-and-Presentations>`_ wiki page. E-mail your request to a member of the Landlab development team. If you'd like, also attach an abstract or poster PDF. 
 
 I’m still confused
 ------------------
