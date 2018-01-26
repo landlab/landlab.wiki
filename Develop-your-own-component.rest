@@ -16,17 +16,17 @@ The Landlab component library grows thanks to user contributions and we encourag
 
 Once you have installed Landlab (`developer install <https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)>`_) and `created your own branch <https://github.com/landlab/landlab/wiki/Developing-with-github-and-git>`_, you can start writing a Python script for your component.
 
-See `this tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_ for instructions on the structure and content of your component code.
+See `this tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_ for instructions on the structure and content of your component code.
 
 See `Standard Naming conventions <https://github.com/landlab/landlab/wiki/Standard-names>`_ for good practice on parameters and variables naming.
 
 Recommendations on coding style
 -------------------------------
-- Please stick to the coding style described by `PEP8 <https://www.python.org/dev/peps/pep-0008/>`_.
-- Class and function docstrings should follow the `numpydoc conventions <https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt>`_.
-- Further, Landlab-specific advice for developing your own components can be found in the `tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_.
+- Please stick to the coding style described by `PEP8 <https://www.python.org/dev/peps/pep-0008/>`_.
+- Class and function docstrings should follow the `numpydoc conventions <https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt>`_.
+- Further, Landlab-specific advice for developing your own components can be found in the `tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_.
 
-If you want to check how well you are doing, please look at our `Landscape page <https://landscape.io>`_. Landscape will grade the health of the landlab code with every push to GitHub.
+If you want to check how well you are doing, please look at our `Landscape page <https://landscape.io>`_. Landscape will grade the health of the landlab code with every push to GitHub.
 
 Files structure
 ---------------
@@ -63,6 +63,14 @@ For the new `.rst` file, use e.g. `landlab.components.diffusion.rst` as a templa
 For the update to `index.rst`, just copy what has been done for the others, where the path specification now points at the new `.rst` file you made, i.e., `landlab.components.[short_name_for_your_component]` (leaving off the `.rst`).
 
 Note your component won't appear on the user-facing part of the website until it's included in a Landlab release.
+
+Your component is accepted to Landlab. What's next? 
+---------------------------------------------
+Congrats on all your hard work! Once you know your component has been accepted and is included in a Landlab release, please `add it to the CSDMS Model Repository <http://csdms.colorado.edu/wiki/Contribute_model>`_. You can link directly to the source code on Github! Just fill out the questionnaire.
+
+Have you written up some tutorials or Jupyter notebooks to help teach new users about your component? Consider submitting to the `Landlab tutorials <https://github.com/landlab/tutorials>`_ repository. Contact a Landlab developer for more information on how to share your teaching tools!
+
+If you've presented a poster or submitted a paper about your Landlab component, advertise your work on the `Landlab Papers and Presentations <https://github.com/landlab/landlab/wiki/Landlab-Papers-and-Presentations>`_ wiki page! E-mail your request to a member of the Landlab development team. If you'd like, also attach an abstract or poster PDF. 
 
 I’m still confused
 ------------------
