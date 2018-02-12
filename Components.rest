@@ -32,75 +32,7 @@ For the complete list of Landlab components type the following command in a comm
  
 ``landlab list``
 
-The current library includes the following components in essentially full working order:
-
-
-**Hillslope geomorphology**
-
-* linear diffusion: `landlab.components.LinearDiffuser <http://landlab.readthedocs.io/en/latest/landlab.components.diffusion.html>`_
-* nonlinear hillslope diffusion: `landlab.components.PerronNLDiffuse <http://landlab.readthedocs.io/en/latest/landlab.components.nonlinear_diffusion.html>`_
-
-**Fluvial geomorphology**
-
-* simple stream power (pure detachment limited) fluvial components, which all work slightly differently: `landlab.components.StreamPowerEroder <http://landlab.readthedocs.io/en/latest/landlab.components.stream_power.html#module-landlab.components.stream_power.stream_power>`_, or `landlab.components.FastscapeEroder <http://landlab.readthedocs.io/en/latest/landlab.components.stream_power.html>`_, or `landlab.components.DetachmentLtdErosion <http://landlab.readthedocs.io/en/latest/landlab.components.detachment_ltd_erosion.html>`_
-* a sediment-flux dependent shear stress based fluvial incision component (experimental): `landlab.components.SedDepEroder <http://landlab.readthedocs.io/en/latest/landlab.components.stream_power.html#module-landlab.components.stream_power.sed_flux_dep_incision>`_
-
-**Flow routing**
-
-* a single-direction (“D8 generalized” or “Dn”) flow router: `landlab.components.FlowRouter <http://landlab.readthedocs.io/en/latest/landlab.components.flow_routing.html>`_
-* a lake filler, that can route flow across depressions: `landlab.components.DepressionFinderAndRouter <http://landlab.readthedocs.io/en/latest/landlab.components.flow_routing.html#module-landlab.components.flow_routing.lake_mapper>`_
-* a sink filler, that modifies topography to remove depressions: `landlab.components.sink_fill.fill_sinks.SinkFiller <http://landlab.readthedocs.org/en/latest/users_guide.html#landlab.components.sink_fill.fill_sinks.SinkFiller>`_
-* a flow router using potential-field theory: `landlab.components.PotentialFlowRouter <http://landlab.readthedocs.io/en/latest/landlab.components.flow_routing.html#module-landlab.components.potentiality_flowrouting>`_
-
-**Shallow water hydrodynamics**
-
-* a shallow overland flow approximation (following de Almeida et al., 2012): `landlab.components.OverlandFlow <http://landlab.readthedocs.io/en/latest/landlab.components.overland_flow.html>`_
-* a shallow overland flow approximation (following de Bates et al., 2010): `landlab.components.OverlandFlowBates <http://landlab.readthedocs.io/en/latest/landlab.components.overland_flow.html#module-landlab.components.overland_flow.generate_overland_flow_Bates>`_
-
-**Land surface hydrology**
-
-* a potential evapotranspiration module: `landlab.components.PotentialEvapotranspiration <http://landlab.readthedocs.io/en/latest/landlab.components.pet.html>`_
-* a solar total incident shortwave radiation calculator: `landlab.components.Radiation <http://landlab.readthedocs.io/en/latest/landlab.components.radiation.html>`_
-* a soil moisture saturation module: `landlab.components.SoilMoisture <http://landlab.readthedocs.io/en/latest/landlab.components.soil_moisture.html>`_
-* a surface water infiltration module (Green-Ampt equation): `landlab.components.SoilInfiltrationGreenAmpt <http://landlab.readthedocs.io/en/latest/landlab.components.greenampt.html>`_
-
-**Landslides**
-
-* a shallow landslide failure module: `landlab.components.Landslides <http://landlab.readthedocs.io/en/latest/landlab.components.landslides.html>`_
-
-**Vegetation**
-
-* a plant dynamics model using multiple representative plant species: `landlab.components.Vegetation <http://landlab.readthedocs.io/en/latest/landlab.components.vegetation_dynamics.html>`_
-* a plant competition simulation with cellular automaton model for grass, shrubs, and trees: `landlab.components.VegCA <http://landlab.readthedocs.io/en/latest/landlab.components.plant_competition_ca.html>`_
-
-**Precipitation**
-
-* a generator for storms over a landscape: `landlab.components.PrecipitationDistribution <http://landlab.readthedocs.io/en/latest/landlab.components.uniform_precip.html>`_
-
-**Terrain analysis**
-
-* a calculator for channel steepness indices: `landlab.components.SteepnessFinder <http://landlab.readthedocs.io/en/latest/landlab.components.steepness_index.html>`_
-* a calculator for the channel metric "chi": `landlab.components.ChiFinder <http://landlab.readthedocs.io/en/latest/landlab.components.chi_index.html>`_
-
-**Tectonics**
-
-* a simple lithospheric flexure model: `landlab.components.Flexure <http://landlab.readthedocs.io/en/latest/landlab.components.flexure.html>`_
-* a more complex flexural model, incorporating A. Wickert’s gFlex code: `landlab.components.gFlex <http://landlab.readthedocs.io/en/latest/landlab.components.gflex.html>`_
-
-**Fire**
-
-* a fire generator (random sequence): `landlab.components.FireGenerator <http://landlab.readthedocs.io/en/latest/landlab.components.fire_generator.html>`_
-
-
-**Cellular Automata (CA)**
-
-* A powerful, generalized, continuous-time stochastic cellular automaton, that can be specialized for many other tasks, AKA "`CellLab-CTS <https://github.com/landlab/landlab/wiki/CellLab-CTS-2015-Users-Manual>`_": `landlab.ca.CellLabCTSModel <https://github.com/landlab/landlab/wiki/CellLab-CTS-2015-Users-Manual>`_
-
-Under active development are:
-
-* an impact cratering simulator
-* divergent and mixed convergent-divergent flow routers
-* a deltaic simulator
+See the `Components section <http://landlab.readthedocs.io/en/release/#components>`_ of the Landlab reference manual for a list of all Landlab components currently available.
 
 
 Landlab component classes, their import, and their instantiation
