@@ -51,7 +51,7 @@ e.g., to get the linear diffusion component, we would do::
 
 >>> from landlab.components import LinearDiffuser
 
-The available components are listed both above on this page and also
+The available components are listed 
 in the `Landlab Reference Manual <http://landlab.readthedocs.io/en/latest/#components>`_.
 
 Component classes always take a copy of the grid as their first argument. They then take a
