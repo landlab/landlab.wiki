@@ -39,6 +39,8 @@ BibTeX format:
 
 If you are working with existing Landlab components, please also read the `component documentation <http://landlab.readthedocs.io/en/latest/#components>`_ to see if there are also specific publications linked to them. An example might be `Adams et al. (2017) <http://www.geosci-model-dev-discuss.net/gmd-2016-277/>`_ for the OverlandFlow components. Table 5 in Hobley et al. (2017) also lists many of these papers, as of the start of 2017.
 
+A relatively new interface also automates the process of extracting citations for landlab. `import landlab` when you write your model, then a call to `landlab.registry.format_citations()` will list Bibtex-formatted citations for all Landlab components that you currently have instantiated.
+
 The Landlab Team:
   - Greg Tucker (CU)
   - Nicole Gasparini (Tulane)
