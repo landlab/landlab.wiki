@@ -1,0 +1,82 @@
+# Troubleshooting Installation/Testing Problems
+
+## First, make sure you:
+* Follow the installation instructions that match your use of Landlab:
+  * [Install Landlab using Anaconda](https://github.com/landlab/landlab/wiki/Installing-Landlab-with-Anaconda) if you are just going to __use__ Landlab
+  * [Install from source code ('Developer install')](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)) if you are going to __use and modify__ Landlab
+* Follow the instructions relating to the system you are using (Mac/Linux or Windows)
+* Install the correct dependencies if you are doing the Developer install: they are listed in the requirements.txt file and you should [point to this file when installing](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)#2-installing-landlab-in-developer-mode))
+* Make Anaconda your default Python (when installing Anaconda, or [edit path afterwards](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)): the following commands
+
+ `> which python` 
+
+`> which ipython` 
+
+should both show the same path and clearly refer to Anaconda, looking something like `/anaconda/bin/python`
+* Update: Python, Landlab…
+
+---
+
+## MOST COMMON ISSUES:
+### 1. Landlab install fails
+#### Specifications / dependencies conflicts:
+ * Symptoms: when launching the install an error message shows something like
+
+`Solving environment: failed` 
+
+`UnsatisfiableError: The following specifications were found to be in conflict:...` 
+  
+* Possible fix: create and work in a [conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html) 
+  
+* Related issues: [#625](https://github.com/landlab/landlab/issues/625), [#631](https://github.com/landlab/landlab/issues/631)
+
+#### Issues with PATH configuration 
+* Symptoms: command not found, conda not found, landlab not found,… 
+* Fix: [Correcting your install paths](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths) 
+* Related issues: [#537](https://github.com/landlab/landlab/issues/537) (Windows), [#538](https://github.com/landlab/landlab/issues/538) (Mac), [#589](https://github.com/landlab/landlab/issues/589) (Windows)
+
+#### Landlab for Linux 32-bit (Issue [#617](https://github.com/landlab/landlab/issues/617)): 
+Sorry, Landlab is not available (yet) for Linux 32-bit!
+
+
+### 2. Landlab test/run fails
+#### AttributeError
+* Symptoms: Test fails with: 
+
+`AttributeError: 'LandlabTester' object has no attribute 'check_fpu_mode'`
+
+* This is a known error, probably due to numpy version 1.14., to check your version: 
+
+`import numpy`
+
+`numpy.__version__`
+
+Although tests currently fail, you should be able to run Landlab normally, you can ignore this error.
+* Similar issues: [#616](https://github.com/landlab/landlab/issues/616), [#625](https://github.com/landlab/landlab/issues/625), [#630](https://github.com/landlab/landlab/issues/630)
+
+
+### 3. Landlab + Spyder problems
+#### Import problem 
+* Symptoms: command not found, conda not found, landlab not found,… 
+* Fix: likely a path issue, so try [Correcting your install paths](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)
+ * Similar Issues: [#538](https://github.com/landlab/landlab/issues/538)
+
+### 4. Landlab + Jupyter Notebook problems
+* Related issues: [#540](https://github.com/landlab/landlab/issues/540)
+
+### 5. Tutorial fails
+#### Import error
+* Symptom: `Cannot import name 'ModuleName'`
+This is because a module used by the tutorial is not included in the latest release: do the [developer install](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)) or wait for the next[release](https://github.com/landlab/landlab/releases). (THIS PROBLEM SHOULD NOT HAPPEN ANYMORE)
+
+### Other known pb:
+* __Cygwin__ may create some problems: see issue [#349](https://github.com/landlab/landlab/issues/349)
+* __GRASS GIS__ and Landlab might not like each other too much: [Install GRASS GIS after installing Landlab](https://github.com/landlab/landlab/wiki/Installing-GRASS-after-installing-Landlab)
+
+---
+## If this does not solve your issue:
+
+* Try a clean install: uninstall and reinstall conda, etc.
+* Use a [conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html) 
+* Contact the Landlab development team: [create an issue on GitHub](https://github.com/landlab/landlab/issues/new). Please provide all the information you can: the system you are operating on, the install you have done, the command that produced the error, what the error message is... We will get back to you quickly!
+
