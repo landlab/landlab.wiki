@@ -1,4 +1,4 @@
-![Landlab_logo](https://github.com/landlab/landlab-logo/blob/master/landlab_logo_picture.jpg)
+[![Landlab_logo](https://github.com/landlab/landlab-logo/blob/master/landlab_logo_picture.jpg)](http://landlab.github.io/#/)
 
 __[Home](https://github.com/landlab/landlab/wiki)__
 
