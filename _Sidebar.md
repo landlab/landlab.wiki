@@ -15,13 +15,13 @@ __[Landlab User Guide](https://github.com/landlab/landlab/wiki/User-Guide)__
 ---
 
 __[Installing Landlab](https://github.com/landlab/landlab/wiki/Installing-Landlab)__
-* [Installing Landlab with Anaconda](https://github.com/landlab/landlab/wiki/Installing-Landlab-with-Anaconda)
-* [Installing Landlab from source code ("developer install")](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22))
-* [Installing Python](https://github.com/landlab/landlab/wiki/Installing-Python)
-* [Installing compilers on Windows](https://github.com/landlab/landlab/wiki/Installing-Compilers-on-Windows)
-* [Correcting Install Paths](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)
-* [Updating Landlab](https://github.com/landlab/landlab/wiki/Updating-Landlab)
-* [Troubleshooting Install/Test problems](https://github.com/landlab/landlab/wiki/Troubleshooting-(IN-PROGRESS))
+* [Install Landlab with Anaconda](https://github.com/landlab/landlab/wiki/Installing-Landlab-with-Anaconda)
+* [Install Landlab from source code ("developer install")](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22))
+* [Install Python](https://github.com/landlab/landlab/wiki/Installing-Python)
+* [Install compilers on Windows](https://github.com/landlab/landlab/wiki/Installing-Compilers-on-Windows)
+* [Correct Install Paths](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)
+* [Update Landlab](https://github.com/landlab/landlab/wiki/Updating-Landlab)
+* [Troubleshoot Install/Test problems](https://github.com/landlab/landlab/wiki/Troubleshooting-(IN-PROGRESS))
 
 ---
 
@@ -58,7 +58,7 @@ __Landlab Resources:__
 Other resources:
 * [Python, Numpy, SciPy, Cython](https://github.com/landlab/landlab/wiki/Python,-NumPy,-SciPy,-Cython)
 * [Rough guide to Python on Linux](https://github.com/landlab/landlab/wiki/Rough-Guide-to-Python-on-Linux)
-* [Installing GRASS GIS after installing Landlab](https://github.com/landlab/landlab/wiki/Installing-GRASS-after-installing-Landlab)
+* [Install GRASS GIS after installing Landlab](https://github.com/landlab/landlab/wiki/Installing-GRASS-after-installing-Landlab)
 
 
 
