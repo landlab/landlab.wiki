@@ -20,9 +20,7 @@ __[Installing Landlab](https://github.com/landlab/landlab/wiki/Installing-Landla
 * [Installing Python](https://github.com/landlab/landlab/wiki/Installing-Python)
 * [Installing compilers on Windows](https://github.com/landlab/landlab/wiki/Installing-Compilers-on-Windows)
 * [Correcting Install Paths](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)
-
 * [Updating Landlab](https://github.com/landlab/landlab/wiki/Updating-Landlab)
-
 * [Troubleshooting Install/Test problems](https://github.com/landlab/landlab/wiki/Troubleshooting-(IN-PROGRESS))
 
 ---
