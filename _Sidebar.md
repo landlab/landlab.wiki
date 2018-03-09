@@ -1,4 +1,5 @@
 [![Landlab_logo](https://github.com/landlab/landlab-logo/blob/master/landlab_logo_picture.jpg)](http://landlab.github.io/#/)
+[![CSDMS_logo](https://csdms.colorado.edu/mediawiki/images/CSDMS_low_res.jpg)](https://csdms.colorado.edu/wiki/Main_Page)
 
 __[Home](https://github.com/landlab/landlab/wiki)__
 
