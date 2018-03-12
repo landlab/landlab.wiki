@@ -134,5 +134,5 @@
 <h3> Install/Test problems</h3>
 
   <p>
-     If you are having problems when installing, testing or running Landlab, please visit our <a href= "https://github.com/landlab/landlab/wiki/Troubleshooting-(IN-PROGRESS)">Troubleshooting page</a>.
+     If you are having problems when installing, testing or running Landlab, please visit our <a href= "https://github.com/landlab/landlab/wiki/Troubleshooting">Troubleshooting page</a>.
    </p>
