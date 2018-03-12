@@ -169,6 +169,6 @@ If you see errors referring to Cython when you try to run `python setup.py devel
 
 ### I’m still confused
 
-If you are having problems when installing, testing or running Landlab, please visit our [Troubleshooting page](https://github.com/landlab/landlab/wiki/Troubleshooting-(IN-PROGRESS)).
+If you are having problems when installing, testing or running Landlab, please visit our [Troubleshooting page](https://github.com/landlab/landlab/wiki/Troubleshooting).
 
 The Landlab development team will be happy to hear from you. We recommend that you either post a question to the [[ Landlab User Group | User-Guide#landlab-user-group]], or [[create an new issue request|https://github.com/landlab/landlab/issues/new]], and we’ll try to resolve your problem. When reporting your problem (in either place) we recommend that you provide a minimal, complete, and verifiable example which will help the development team and involved users reproduce your problem and determine a solution. [[This page from Stack Overflow|https://stackoverflow.com/help/mcve]] provides some background on how to make a minimal, complete, and verifiable example. 
