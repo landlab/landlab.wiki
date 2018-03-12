@@ -6,7 +6,7 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
-* [[I can't install/test/run Landlab, what should I do? | https://github.com/landlab/landlab/wiki/FAQs/_edit#i-cant-installtestrun-landlab-what-should-i-do]]
+* [[I can't install/test/run Landlab, what should I do? | https://github.com/landlab/landlab/wiki/FAQs/#i-cant-installtestrun-landlab-what-should-i-do]]
 * [[ What is the difference between a cell and a node? | FAQs#What-is-the-difference-between-a-cell-and-a-node ]]
 * [[ Why is my node data a 1d array? | FAQs#why-is-my-node-data-a-1d-array-im-using-a-raster ]]
 * [[ How do I set the boundary codes for the edges of a grid? | FAQs#how-do-i-set-the-boundary-codes-for-the-edges-of-a-grid ]]
