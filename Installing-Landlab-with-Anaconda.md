@@ -129,3 +129,10 @@
      If you are having problems with Landlab, check with the Landlab
      development team to make sure you have the latest version.
    </p>
+
+
+<h3> Install/Test problems</h3>
+
+  <p>
+     If you are having problems when installing, testing or running Landlab, please visit our <a href= "https://github.com/landlab/landlab/wiki/Troubleshooting-(IN-PROGRESS)">Troubleshooting page</a>.
+   </p>
