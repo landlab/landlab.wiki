@@ -6,6 +6,7 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
+* [[I can't install/test/run Landlab, what should I do? | https://github.com/landlab/landlab/wiki/FAQs/_edit#i-cant-installtestrun-landlab-what-should-i-do]]
 * [[ What is the difference between a cell and a node? | FAQs#What-is-the-difference-between-a-cell-and-a-node ]]
 * [[ Why is my node data a 1d array? | FAQs#why-is-my-node-data-a-1d-array-im-using-a-raster ]]
 * [[ How do I set the boundary codes for the edges of a grid? | FAQs#how-do-i-set-the-boundary-codes-for-the-edges-of-a-grid ]]
@@ -17,6 +18,11 @@
 * [[ How do I install Landlab on Ubuntu? | FAQs#i-am-having-trouble-installing-landlab-on-ubuntu-without-anaconda-what-is-the-fix ]]
 * [[ Support: How can I ask more questions and get help? | FAQs#support-how-can-i-ask-more-questions-and-get-help ]]
 * [[ How do I keep in touch with Landlab developments? | FAQs#how-do-i-keep-in-touch-with-landlab-developments ]]
+
+
+I can't install/test/run Landlab, what should I do?
+-----------------------------------------------------
+If you are having trouble when installing, testing or running Landlab, please visit our [Troubleshooting page](https://github.com/landlab/landlab/wiki/Troubleshooting).
 
 
 What is the difference between a cell and a node?
