@@ -14,6 +14,8 @@ Your **fork** of Landlab is your starting point for all modifications to the cod
 
 [This](http://rogerdudler.github.io/git-guide/) is a nice, simple guide to the git command line tools. All this functionality is also available through the Github app.
 
+_Note: Github provides a nice GUI interface for using git called "Github Desktop". This provides all the functionality described below in a form that avoids the command line, if that sounds like something you'd prefer._
+
 # Branching with git
 
 ## Making a new branch
