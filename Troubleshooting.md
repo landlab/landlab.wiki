@@ -28,7 +28,7 @@ should both show the same path and clearly refer to Anaconda, looking something 
   
 * Possible fix: create and work in a [conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html) 
   
-* Related issues: [#625](https://github.com/landlab/landlab/issues/625), [#631](https://github.com/landlab/landlab/issues/631)
+* Related issues: [#625](https://github.com/landlab/landlab/issues/625), [#631](https://github.com/landlab/landlab/issues/631), [#635](https://github.com/landlab/landlab/issues/635)
 
 #### Issues with PATH configuration 
 * Symptoms: command not found, conda not found, landlab not found,… 
