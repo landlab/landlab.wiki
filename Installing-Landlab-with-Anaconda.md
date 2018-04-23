@@ -98,7 +98,7 @@
   </p>
   <p>
     <code>
-      > landlab.\_\_version\_\_
+      > landlab.__version__
     </code>
   </p>
 
