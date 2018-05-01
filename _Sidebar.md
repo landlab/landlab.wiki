@@ -52,6 +52,7 @@ __Develop and contribute to Landlab:__
 
 __Landlab Resources:__
 * [Tutorials](https://github.com/landlab/landlab/wiki/Tutorials)
+* [Landlab Teaching Tools](https://github.com/landlab/landlab_teaching_tools)
 * [Landlab Clinics and Workshops](https://github.com/landlab/landlab/wiki/Landlab-Clinics-and-Workshops)
 * [Landlab Papers and Presentations](https://github.com/landlab/landlab/wiki/Landlab-Papers-and-Presentations)
 * [Landlab Curriculum](https://github.com/landlab/landlab/wiki/Landlab-Curriculum)
