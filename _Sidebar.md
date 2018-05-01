@@ -1,4 +1,4 @@
-[![Landlab_logo](https://github.com/landlab/landlab-logo/blob/master/landlab_logo_picture.jpg)](http://landlab.github.io/#/)
+
 [![CSDMS_logo](https://csdms.colorado.edu/mediawiki/images/CSDMS_low_res.jpg)](https://csdms.colorado.edu/wiki/Main_Page)
 
 __[Home](https://github.com/landlab/landlab/wiki)__
@@ -60,6 +60,8 @@ Other resources:
 * [Python, Numpy, SciPy, Cython](https://github.com/landlab/landlab/wiki/Python,-NumPy,-SciPy,-Cython)
 * [Rough guide to Python on Linux](https://github.com/landlab/landlab/wiki/Rough-Guide-to-Python-on-Linux)
 * [Install GRASS GIS after installing Landlab](https://github.com/landlab/landlab/wiki/Installing-GRASS-after-installing-Landlab)
+
+[![Landlab_logo](https://github.com/landlab/landlab-logo/blob/master/landlab_logo_picture.jpg)](http://landlab.github.io/#/)
 
 
 
