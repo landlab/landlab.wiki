@@ -6,7 +6,7 @@ __[Home](https://github.com/landlab/landlab/wiki)__
 
 [About](https://github.com/landlab/landlab/wiki/About)
 
-[Introducing Landlab 1.0beta](https://github.com/landlab/landlab/wiki/Introducing-Landlab-1.0beta)
+[Landlab User Guide](https://github.com/landlab/landlab/wiki/User-Guide)
 
 [Examples](https://github.com/landlab/landlab/wiki/Examples)
 
