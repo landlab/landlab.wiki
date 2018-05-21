@@ -12,7 +12,7 @@
 
 Standard naming in Landlab
 ------------------------------------
-.. _See this page: https://github.com/landlab/landlab/wiki/Components#landlab-standard-naming-conventions
+See this page: https://github.com/landlab/landlab/wiki/Components#landlab-standard-naming-conventions
 for information on the naming conventions.
 
 .. _standard_name_list:
