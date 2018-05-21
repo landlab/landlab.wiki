@@ -8,12 +8,14 @@
 
 [[ ← Previous topic: Components | Components ]]
 
-.. _standard_name_list:
+
 
 Standard naming in Landlab
 ------------------------------------
-See [this page]( https://github.com/landlab/landlab/wiki/Components#landlab-standard-naming-conventions) for information on the naming conventions.
+.. _See this page: https://github.com/landlab/landlab/wiki/Components#landlab-standard-naming-conventions
+for information on the naming conventions.
 
+.. _standard_name_list:
 List of Standard names in Landlab
 ------------------------------------
 
