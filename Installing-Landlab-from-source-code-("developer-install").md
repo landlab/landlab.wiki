@@ -107,17 +107,9 @@ This will run a series of tests and print our the result of each test. If there 
 
 # 3. Updating your Landlab install
 
-From time to time you should fetch commits to the "trunk" version of Landlab that you don’t have in your forked working copy. This is important to keep your branch up to date with improvements/bug elimination happening as part of core Landlab development.
+It is very important to regularly update your code to keep up with bug fixes, new features and improvements!
 
-Through the command line, you can do this with the following command:
-
-    > git fetch upstream
-
-You can't do the equivalent in the GitHub app, but you can do it through the website—though it is a bit more involved. Navigate to the master Landlab fork, http://github.com/landlab/landlab. Hit the big green "new pull request" button. Hit the "compare across forks" hyperlink. You now want to set the _base fork_ dropdown menu to your local Landlab (`UserName/landlab`), and leave the _head fork_ as it is (`landlab/landlab`). Leave both the _base_ and _compare_ boxes set to `master`, as they should already be. The site will then have a think, then report back to you whether it can perform an automatic merge (in green or yellow, just below the dropdown boxes), and also what the differences between these two versions are (scroll down).
-
-Take a quick look at the commits list to reassure yourself you got the "base" and "head" versions the right way round (DH struggles with this every time…). Presuming you got the green "able to merge" dialogue, now just fill in the pull request box with a title (e.g., "updating local Landlab fork from master") and hit "Create pull request." This will take you to a page showing the open request. Confirm it and actually perform the code update in your fork by scrolling down and hitting the green "Merge pull request" button. You'll then need to sync your local version with the fork that just updated on the Github servers—easiest through the app, using the "Sync" button in the top right (make sure you're in the local master branch).
-
-If you didn't get the green "able to merge" button, it means some of your local changes conflict with what's in the main Landlab repo. Don't panic! This is fine. Just follow the instructions to press ahead. Conflicts can be resolved manually later in the process—conflicting sections of the code will be tagged with a distinctive >>>>>>> symbology, and you can find and modify them by hand. See [[here|Installing-Landlab-from-source-code-("developer-install")#what-do-i-do-if-my-pull-request-cannot-be-automatically-merged]] for more documentation on this.
+See [the Update page](https://github.com/landlab/landlab/wiki/Updating-Landlab) for instructions.
 
 # Working with your local version of Landlab
 
