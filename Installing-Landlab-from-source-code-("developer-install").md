@@ -98,12 +98,26 @@ With Landlab uninstalled, you will no longer be able to import Landlab from outs
 
 ## Testing your install
 
-To check you have correctly installed Landlab, run the Landlab tests. The easiest way to do this is by importing Landlab in an interactive Python shell, then calling the `landlab.test()` function. i.e., 
+<p> Once Landlab has been successfully installed, on the
+    Python shell line, check to make sure it is up-to-date (note that those are
+    double underscores around version; also note that you may need to close and
+    reopen Anaconda before typing the below commands):
+  </p>
 
-    > import landlab
-    > landlab.test()
+  <p>
+    <code>
+      > import landlab
+    </code>
+  </p>
+  <p>
+    <code>
+      > landlab.__version__
+    </code>
+  </p>
 
-This will run a series of tests and print our the result of each test. If there are any errors or failures, you can report that at the [Landlab issue tracker](https://github.com/landlab/landlab/issues). Note that the tests will not pass if you run them in a spyder iPython console. That does not necessarily mean that Landlab is not working. The tests need to be run by starting Python or iPython from a command line.
+   <p>
+     The version number should be greater than 1. You can check the version number of the most recent release <a href= "https://github.com/landlab/landlab/releases">here</a>.
+   </p>
 
 # 3. Updating your Landlab install
 
