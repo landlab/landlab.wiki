@@ -53,3 +53,4 @@ The Landlab Team:
   - Katy Barnhart (CU)
   - Margaux Mouchene (CU)
   - Christina Bandaragoda (UW)
+  - Nathan Lyons (Tulane)
