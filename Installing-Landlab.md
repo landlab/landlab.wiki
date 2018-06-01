@@ -10,4 +10,4 @@ For a quick install, go here: <https://landlab.github.io/#/#install>
 
 If you need to first install a complete Python distribution, go [[here|Installing Python]]
 
-#To install Landlab with Anaconda, go [[here|Installing Landlab with Anaconda]]
+<!--To install Landlab with Anaconda, go [[here|Installing Landlab with Anaconda]]-->
