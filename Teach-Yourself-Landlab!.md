@@ -4,7 +4,7 @@ WARNING! WARNING! THIS SELF STUDY COURSE IS UNDER DEVELOPMENT AND INITIAL TESTIN
 THIS WILL BE REMOVED WHEN TESTING IS COMPLETE. UNTIL THEN... LINKS MAY BE BROKEN, ORDER OF ACTIVITIES CHANGED, INSTRUCTIONS WRONG, COMMENTS INCOMPLETE AND MISSPELLED.
 
 ## Introduction and scope
-The following set of steps is intended as a self guided journey in which you 
+The following set of steps is intended as a self-guided journey in which you 
 will learn how to use Landlab for your research. 
 
 You will :
@@ -21,11 +21,11 @@ You will not :
 After completion, you may consider the following continuation: Learning to develop with Landlab [Link once this exists].
 
 This is a self-study course, so you should work through it at your own pace. As
-with most self-studies, you will get into it what you put in. 
+with most self-studies, you will get out of it what you put in. 
 
-Finally, a paper has been written describing Landlab. It is Open Access and a 
+Finally, a paper has been written describing Landlab. It is Open Access, and a 
 link to the PDF is [here](https://www.earth-surf-dynam.net/5/21/2017/esurf-5-21-2017.pdf). \
-Read it before beginning.
+**Read this paper before beginning.**
 
 ## Basic Outline
 
