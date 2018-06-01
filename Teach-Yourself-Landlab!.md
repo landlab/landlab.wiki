@@ -24,8 +24,7 @@ This is a self-study course, so you should work through it at your own pace. As
 with most self-studies, you will get out of it what you put in. 
 
 Finally, a paper has been written describing Landlab. It is Open Access, and a 
-link to the PDF is [here](https://www.earth-surf-dynam.net/5/21/2017/esurf-5-21-2017.pdf). \
-**Read this paper before beginning.**
+link to the PDF is [here](https://www.earth-surf-dynam.net/5/21/2017/esurf-5-21-2017.pdf). **We highly recommend reading it before starting on the steps below.**
 
 ## Basic Outline
 
@@ -55,9 +54,9 @@ _Learn about:_ The very basics of Python.
 ### Introduction to Landlab
 
 This is the core of this self study course. You will alternate between reading 
-documentation on the User Guide, the Reference Manual, and the Tutorials.
+documentation on the User Guide, finding information in the Reference Manual, and working through the Tutorials.
 
-When you look at the tutorials, don't just read then. Clear the results by selecting "Kernel"
+When you look at the tutorials, don't just read them. Clear the results by selecting "Kernel," then go ahead and try runing each code block as you come to it.
 
 #### A motivating example
 
