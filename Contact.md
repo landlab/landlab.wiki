@@ -6,8 +6,11 @@ Need an improvement/addition to Landlab?
 
 Want to contribute?
 
-Here are a few ways you can contact the Landlab development team:
+You can contact the Landlab development team here:
 
 * Make an [Issue](https://github.com/landlab/landlab/issues)
+
+To keep in touch with the latest Landlab news:
+
 * Join the [Landlab Slack channel](landlab.slack.com)
 * Landlab is on [Twitter](https://twitter.com/landlabtoolkit)!
