@@ -6,6 +6,14 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
+
+## 2018
+
+### CSDMS May 2018: Landlab with Hydroshare
+Mouchene, M., Gasparini, N.M. and Adams, J.M. (2018) Landlab with Hydroshare. Clinic presented at CSDMS Annual Meeting: Geoprocesses, Geohazards, Boulder, Colorado, May 2017.
+
+[[CSDMS 2018 slides and files on Hydroshare | https://www.hydroshare.org/resource/4c74e1630fef4f55b94c8645be63ae9d/]]
+
 ## 2017
 
 ### CSDMS May 2017: Modeling Earth-Surface Dynamics with Landlab 1.0 
