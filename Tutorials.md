@@ -58,10 +58,6 @@ Notebook tutorials on Landlab's components include:
 
 ### Landlab clinics and workshops
 
-* [[ CSDMS 2016 | Landlab-Clinics-and-Workshops#modeling-earth-surface-dynamics-with-landlab ]]
-* [[ CUAHSI 2016 | https://github.com/landlab/CUAHSI_Biennial_July_2016 ]]
-* [[ CSDMS 2017 on Landlab | https://www.hydroshare.org/resource/2610b5c20e9049b4b6d8c11505d931b5/ ]]
-* [[ CSDMS 2017 on Landlab and Dakota | https://www.hydroshare.org/resource/ea0952c7a16b42468822a78db3de5a4b/]]
-* [[ GSA 2017 on Landlab | https://www.hydroshare.org/resource/3ab2e7d190c44a70b62f96a3c0b1b627/ ]]
+For more examples and tutorials, see also our [Clinics & workshops page](https://github.com/landlab/landlab/wiki/Landlab-Clinics-and-Workshops)
 
 If you write a Landlab tutorial or Gist, please add a link to it here:
