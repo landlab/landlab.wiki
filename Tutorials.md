@@ -10,9 +10,10 @@ The [Landlab tutorials](https://github.com/landlab/tutorials) repository contain
 
 ### IPython notebook tutorials
 
-Instructions on how to run an IPython notebook can be found here: https://github.com/landlab/tutorials/blob/master/README.md
+Instructions on how to run an IPython notebook can be found [here](https://github.com/landlab/tutorials/blob/master/README.md).
 
-A short IPython notebook tutorial along with a screencast can be found here (the tutorial uses an example with statistics, but you can substitute Landlab!): http://www.randalolson.com/2012/05/12/a-short-demo-on-how-to-use-ipython-notebook-as-a-research-notebook/
+A short IPython notebook tutorial along with a screencast can be found [here](http://www.randalolson.com/2012/05/12/a-short-demo-on-how-to-use-ipython-notebook-as-a-research-notebook/) 
+(the tutorial uses an example with statistics, but you can substitute Landlab!)
 
 [**Click here to download all the tutorials**](https://github.com/landlab/tutorials/archive/master.zip)
 
