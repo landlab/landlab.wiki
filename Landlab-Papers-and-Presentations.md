@@ -39,30 +39,50 @@ Adams, J.M., Nudurupati, S.S., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Tuck
 November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-build-model-study-wildfires]]
 
 ## Presentations
-### 2017
-Shobe, C.M., Tucker, G.E., Barnhart, K.R. (2017) Exploring river response to tectonic perturbations with the open source, 2-D SPACE model, GSA annual meeting, Seattle, Washington, October 2017. [[abstract | https://gsa.confex.com/gsa/2017AM/webprogram/Paper296922.html]] | [[poster | https://doi.org/10.6084/m9.figshare.5547637]]
 
-Tucker, G., Adams, J.M., Bandaragoda, C., Barnhart, K.R., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Istanbulluoglu, E., Knuth, J., Mouchene, M., Nudurupati, S.S. (2017) Landlab: Plug-and-play numerical modeling of Earth-surface dynamics, NSF SI2 PI meeting, Arlington, Virginia, February 2017 [[poster | https://figshare.com/articles/Landlab_Plug-and-play_numerical_modeling_of_Earth-surface_dynamics/4621546 ]]
+### 2017
 
 Adams, J. (2017) Nonsteady flow routing in Landlab: implications for modeling watershed evolution, Tulane Science and Engineering Research Days, New Orleans, Louisiana, April, 2017. [[ Poster tied for top graduate contribution | http://news.tulane.edu/news/outstanding-researchers-recognized-sse-research-day ]]
 
+Adams, J.M. (2017) Integrating and applying a 2-D hydrodynamic model in a landscape evolution framework. United States Naval Research Laboratory, National Aeronautics and Space Administration (NASA) John C. Stennis Space Center, Mississippi, January 2017.
+
+Adams, J.M., Gasparini, N.M., Tucker, G.E., and Istanbulluoglu, E. (2017, May) The competition between frequent and rare flood events: the impact on erosion rates and landscape form. Poster presented at Joint CSDMS-COMSESnet-SEN Meeting: Modeling Coupled Earth and Human Systems, Boulder, Colorado.
+
 Bandaragoda, C.J., Castronova, A., Phuong, J., Strauch, R., Istanbulluoglu, E., Nudurupati, S.S., Tarboton, D., Yin, D., Wang, S, Barnhart, K., Tucker, G.E., Hutton, E.W.H., Hobley D.E.J., Gasparini, N.M., Adams, J.M. (2017) Reproducible Earth-surface modeling with Landlab on HydroShare, EarthCube All-Hands Meeting 2017, Seattle, Washington, June, 2017 [[abstract | https://www.hydroshare.org/resource/38002ee4bf594901a29055bdf20b13da/ ]] [[poster | https://www.hydroshare.org/django_irods/download/38002ee4bf594901a29055bdf20b13da/data/contents/Bandaragoda_ECAHM2017_HydroShare_Landlab_Poster.pdf ]]
 
-Langston, A., Tucker, G. (2017) Using a landscape evolution model to evaluate the role of pulses of uplift on bedrock valley width and channel mobility,  Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-128]]
+Bandaragoda, C.J., Castronova, A., Phuong, J., Strauch, R., Istanbulluoglu, E., Nudurupati*, S.S., Barnhart**, K., Gasparini, N.M., Tarboton, D., Yin, D., Wang, S., Tucker, G.E., Hutton, E.W.H., Hobley, D.E.J., Adams, J.M. * (2017, December) Lowering the barriers to computational modeling of Earth’s surface: coupling Jupyter Notebooks with Landlab, HydroShare, and CyberGIS for research and education. Poster presented at American Geophysical Union fall meeting, New Orleans, LA.
 
-Glaubius J., Li, X., Maerker, M. (2017) The Agricultural Terraces Model (AgrTerrModel): Exploring Human-Environment Interactions in Terraced Landscapes, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-005]]
-
-Nudurupati, S.S., Istanbulluoglu, E., Adams, J., Hobley, D., Gasparini, N., Tucker, G., Hutton, E., Studying the Role of Disturbances on Woody Plant Encroachment in Southwestern US using a Coupled Landlab Ecohydrology Model, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-019]]
-
-Lyons, N., Gasparini, N. (2017) Numerical simulations of transient landscape adjustment along the Mendocino Triple Junction, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-014]]
+Bandaragoda, C.J., Phuong, J., Mooney, S., Stephens, K., Istanbulluoglu, E., Pieper, K., Rhodes, W., Edwards, M., Pruden, A., Bales, J., Clark, E., Brazil, L., Leon, M., McDowell, W.G., Horsburgh, J.S., Tarboton, D.G., Jones, A.S., Hutton, E., Tucker, G.E., McCready, L., Peckham, S.D., Lenhardt, W.C., and Idaszak, R.  (2017, December) Building infrastructure to prevent disasters like Hurricane Maria. Paper presented at American Geophysical Union fall meeting, New Orleans, LA.
 
 Barnhart, K., Tucker, G., Hobley, D., Hutton, E. (2017) Landlab components for surface hydrology: the FlowAccumulator and the FlowDirectors, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-053]]
+
+Carriere, A., Le Bouteiller, C., Tucker, G., and Naaim, M. (2017, April). Modelling the impact of vegetation on marly catchments in the Southern Alps of France. In EGU General Assembly Conference Abstracts (Vol. 19, p. 14136).
 
 Gasparini, N.M., Lyons, N., Brocard, G., Wehrs, K., Willenbring, J., Crosby, B., Adams, J.M., Hobley, D.E.J., Hutton, E.W.H., Nudurupati, S.S., Istanbulluoglu, E., Tucker, G.E., Knuth, J., Barnhart, K., Mouchene, M., Strauch, R., Bandaragoda, C. (2017) Using the Landlab modeling toolkit to undertand earth surface dynamics in CZOs, Critical Zone Science: Current Advances and Future Opportunities, Arlington, VA, June, 2017.
 
 Gasparini, N.M., Adams, J.M. (2017) Integrating and applying a 2-D hydrodynamic model in a landscape evolution framework. Indiana University Bloomington, Department of Earth and Atmospheric Sciences, February, 2017.
 
-Adams, J.M. (2017) Integrating and applying a 2-D hydrodynamic model in a landscape evolution framework. United States Naval Research Laboratory, National Aeronautics and Space Administration (NASA) John C. Stennis Space Center, Mississippi, January 2017.
+Glaubius J., Li, X., Maerker, M. (2017) The Agricultural Terraces Model (AgrTerrModel): Exploring Human-Environment Interactions in Terraced Landscapes, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-005]]
+
+Hobley, D.E.J., Sinclair, H.D., Gasparini, N.M., Tucker, G.E., Cowie, P.A., Adams*, J.M., Hutton, E.W.H., Istanbulluoglu, E., and Nudurupati*, S.S. (2017, September) How common is nonlinear control of erosion by sediment flux in natural rivers? Paper presented at British Society for Geomorphology, Hull, UK. 
+
+Langston, A., Tucker, G. (2017) Using a landscape evolution model to evaluate the role of pulses of uplift on bedrock valley width and channel mobility,  Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-128]]
+
+Langston, A.L., and Tucker, G.E. (2017, December) Working Towards Interpreting Strath Terraces as Records of Climate Change: Evaluating a Model of Lateral Bedrock Erosion. Poster presented at American Geophysical Union fall meeting, New Orleans, LA.
+
+Lyons, N., Gasparini, N. (2017) Numerical simulations of transient landscape adjustment along the Mendocino Triple Junction, CSDMS Annual Meeting, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-014]]
+
+Nudurupati, S.S., Istanbulluoglu, E., Adams, J., Hobley, D., Gasparini, N., Tucker, G., Hutton, E., Studying the Role of Disturbances on Woody Plant Encroachment in Southwestern US using a Coupled Landlab Ecohydrology Model, Modeling Coupled Earth and Human Systems - The Dynamic Duo, Boulder, Colorado, May, 2017. [[abstract | http://csdms.colorado.edu/wiki/Annualmeeting:2017_CSDMS_meeting-019]]
+
+Shobe, C.M., Tucker, G.E., Barnhart, K.R. (2017) Exploring river response to tectonic perturbations with the open source, 2-D SPACE model, GSA annual meeting, Seattle, Washington, October 2017. [[abstract | https://gsa.confex.com/gsa/2017AM/webprogram/Paper296922.html]] | [[poster | https://doi.org/10.6084/m9.figshare.5547637]]
+
+Tucker, G.E. (2017, July) Some community resources for modeling critical-zone dynamics. Webinar presented to Cross-CZO Modeling Series.
+
+Tucker, G.E. (2017, December) How do we test landscape evolution theory? An example of multi-model assessment using a case study in post-glacial drainage network incision. Invited lecture at Gilbert Club annual meeting, New Orleans, Louisiana.
+
+Tucker, G., Adams, J.M., Bandaragoda, C., Barnhart, K.R., Gasparini, N.M., Hobley, D.E.J., Hutton, E., Istanbulluoglu, E., Knuth, J., Mouchene, M., Nudurupati, S.S. (2017) Landlab: Plug-and-play numerical modeling of Earth-surface dynamics, NSF SI2 PI meeting, Arlington, Virginia, February 2017 [[poster | https://figshare.com/articles/Landlab_Plug-and-play_numerical_modeling_of_Earth-surface_dynamics/4621546 ]]
+
+Tucker, G.E., Barnhart, K.R., Glade*, R.C., Shobe, C.M., Doty, S.G., and Hill, M.C. (2017, July) Using a natural experiment in post-glacial landscape evolution as a testbed for comparing alternative geomorphic model formulations. Invited paper presented at CUAHSI HydroInformatics Conference, Tuscaloosa, AL.
 
 ### 2016
 
