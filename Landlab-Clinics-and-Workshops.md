@@ -16,7 +16,7 @@ Mouchene, M., Gasparini, N.M. and Adams, J.M. (2018) Landlab with Hydroshare. Cl
 
 ## 2017
 
-### GSA Oct 2017, Seattle: Landlab Earth Surface Modeling Toolkit: Building and Applying Models of Coupled Earth Surface Processes
+### GSA Oct 2017: Landlab Earth Surface Modeling Toolkit: Building and Applying Models of Coupled Earth Surface Processes
 Bandaragoda, C., Istanbulluoglu, E., Nudurupati, S. S., Manaster, A., Strauch, R., Lyons, N., and Phuong, J. (2017). Landlab Earth Surface Modeling Toolkit: Building and Applying Models of Coupled Earth Surface Processes. Short-course presented at GSA 2017, Seattle, Washington, October 2017
 
 * [[ GSA 2017 Landlab short-course material on HydroShare | http://www.hydroshare.org/resource/3ab2e7d190c44a70b62f96a3c0b1b627/ ]]
