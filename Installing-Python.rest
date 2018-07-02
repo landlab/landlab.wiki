@@ -27,8 +27,8 @@ up for an academic license with Enthought to take full advantage of its features
 
 Download and follow the appropriate instructions
 for your operating system/distribution. These collections already include compatible
-(and in some cases accelerated) versions of all of Landlab's dependencies. If the
-distribution asks if you want to set it as the default Python for your system, say yes.
+(and in some cases accelerated) versions of all of Landlab's dependencies. **If the
+distribution asks if you want to set it as the default Python for your system, say yes.**
 Note that both Canopy and Anaconda also provide a front-end, or GUI environment, from
 which you can work, making coding, running code, and debugging relatively easy.
 
