@@ -148,14 +148,14 @@ which really should work.
 See `this page <http://docs.enthought.com/canopy/quick-start/install_windows.html>`_ for
 more information on the PATHs used by Canopy if you're still struggling.
 
-If you are on **Windows 10**, you need to make sure you see these paths::
+If you are on **Windows 10**, you need to make sure you see these paths.
 
-If you installed for a single user:
+If you installed for a single user::
 
     C:\Users\your_user_name\Anaconda3 
     C:\Users\your_user_name\Anaconda3\Scripts
 
-If you installed for all users:
+If you installed for all users::
 
     C:\ProgramData\Anaconda3
     C:\ProgramData\Anaconda3\Scripts
