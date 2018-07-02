@@ -150,8 +150,17 @@ more information on the PATHs used by Canopy if you're still struggling.
 
 If you are on **Windows 10**, you need to make sure you see these paths::
 
+If you installed for a single user:
+
     C:\Users\your_user_name\Anaconda3 
     C:\Users\your_user_name\Anaconda3\Scripts
+
+If you installed for all users:
+
+    C:\ProgramData\Anaconda3
+    C:\ProgramData\Anaconda3\Scripts
+
+Note, if you aren't sure how you installed, just search for 'Anaconda3' on the main drive to find where it was installed.
 
 Note that modifying the User Variables will only affect the current user account. Add the
 text—carefully!!—to the System Variables if you want the changes for all users.
