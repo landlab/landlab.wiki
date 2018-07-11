@@ -40,6 +40,10 @@ November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-b
 
 ## Presentations
 
+### 2018
+
+Istanbulluoglu E., Strauch R., Nudurupati S.S., Bandaragoda C., Gasparini N.M., and G.E. Tucker (2018). A hydro-climatological approach to predicting regional landslide probability using Landlab. Community Surface Dynamics Modeling systems Annual Meeting, Boulder CO,  May, 2018.
+
 ### 2017
 
 Adams, J. (2017) Nonsteady flow routing in Landlab: implications for modeling watershed evolution, Tulane Science and Engineering Research Days, New Orleans, Louisiana, April, 2017. [[ Poster tied for top graduate contribution | http://news.tulane.edu/news/outstanding-researchers-recognized-sse-research-day ]]
