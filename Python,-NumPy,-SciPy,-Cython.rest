@@ -37,10 +37,10 @@ Python doesn’t use parentheses or brackets to delimit code blocks (functions, 
 
 >>> def myfunction(input_param):
 ...     if type(input_param) is str:
-...         print “The input to the function said: “, input_param
+...         print(“The input to the function said: “, input_param)
 ...     else:
-...         print “The input parameter wasn’t a string.”
-...         print “It was actually " + str(type(input_param))
+...         print(“The input parameter wasn’t a string.”)
+...         print(“It was actually " + str(type(input_param)))
     
 Lines don’t need to end with the semicolon to suppress output; Python won’t print output unless you explicitly call ``print``.
 
