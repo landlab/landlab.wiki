@@ -8,6 +8,10 @@
 
 ## Peer-reviewed journal articles
 
+### 2018
+
+Lai J., and Anders, A. (2018) **Modeled Postglacial Landscape Evolution at the Southern Margin of the Laurentide Ice Sheet: Hydrological Connection of Uplands Controls the Pace and Style of Fluvial Network Expansion.** _Journal of Geophysical Research_, v. 123, no. 5, p. 967-984, [[doi:10.1029/2017JF004509| https://doi.org/10.1029/2017JF004509]]
+
 Langston, A.L., and Tucker, G. E. (2018) **Developing and exploring a theory for the lateral erosion of bedrock channels for use in landscape evolution models.** _Earth Surface Dynamics_, v. 6, p. 1-27, doi:10.5194/esurf-6-1-2018. [[abstract | https://www.earth-surf-dynam.net/6/1/2018/]]  | [[paper | https://www.earth-surf-dynam.net/6/1/2018/esurf-6-1-2018.pdf]]
 
 Pelletier, J.D., Barron-Gafford, G.A., Guttierez-Jurado, H., Hinckley, E.S., Istanbulluoglu, E., McGuire, L.A., Niu G.-Y. Poulos, M.J., Rasmussen, C., Richardson, P., Swetnam, T.L., and Tucker, G.E. (2018) **Which way do you lean? Using slope aspect variations to understand Critical Zone processes and feedbacks.** _Earth Surface Processes and Landforms_, doi:10.1002/esp.4306.  [[abstract | https://onlinelibrary.wiley.com/doi/abs/10.1002/esp.4306]]  | [[paper | https://onlinelibrary.wiley.com/doi/epdf/10.1002/esp.4306]]
@@ -16,13 +20,17 @@ Strauch, R.E., Istanbulluoglu, E., Nudurupati, S.S., Bandaragoda, C., Gasparini,
 
 Tucker, G. E., McCoy, S.W., and Hobley, D.E.J. (2018) **A lattice grain model of hillslope evolution.** _Earth Surface Dynamics_, v. 6, p. 563-5823, doi: 10.5194/esurf-6-563-2018. [[abstract and paper | https://doi.org/10.5194/esurf-6-563-2018]]
 
+### 2017
+
 Adams, J.M., Gasparini, N.M., Hobley, D.E.J., Tucker, G.E., Hutton, E.W.H., Nudurupati, S.S., and Istanbulluoglu, E. **The Landlab v1.0 OverlandFlow component: a Python tool for computing shallow-water flow across watersheds.** _Geoscientific Model Development_, 2017, doi:10.5194/gmd-10-1645-2017. [[abstract | http://www.geosci-model-dev.net/10/1645/2017/gmd-10-1645-2017.html]]  | [[paper | http://www.geosci-model-dev.net/10/1645/2017/gmd-10-1645-2017.pdf]]
 
 Gray, H.J., Shobe, C.M., Hobley, D.E.J., Tucker, G.E., Duvall, A.R., Harbert, S.A., and Owen, L.A. (2017) **Off-fault deformation rate along the southern San Andreas fault at Mecca Hills, southern California, inferred from landscape modeling of curved drainages.** _Geology_, v. 46(1), p. 59-62, doi: 10.1130/G39820.1. [[abstract and paper | https://pubs.geoscienceworld.org/gsa/geology/article/46/1/59/522872/off-fault-deformation-rate-along-the-southern-san]]
 
-Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E., and Tucker, G.E. **Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics.** _Earth Surface Dynamics_, 2017, doi:10.5194/esurf-5-21-2017. [[abstract | http://www.earth-surf-dynam.net/5/21/2017/]]  | [[paper | http://www.earth-surf-dynam.net/5/21/2017/esurf-5-21-2017.pdf]]
+Hobley, D.E.J., Adams, J.M., Nudurupati, S.S., Hutton, E.W.H, Gasparini, N.M., Istanbulluoglu, E., and Tucker, G.E., **Creative computing with Landlab: an open-source toolkit for building, coupling, and exploring two-dimensional numerical models of Earth-surface dynamics.** _Earth Surface Dynamics_, 2017, doi:10.5194/esurf-5-21-2017. [[abstract | http://www.earth-surf-dynam.net/5/21/2017/]]  | [[paper | http://www.earth-surf-dynam.net/5/21/2017/esurf-5-21-2017.pdf]]
 
 Shobe, C.M., Tucker, G.E., and Barnhart, K.R. **The SPACE 1.0 model: a Landlab component for 2-D calculation of sediment transport, bedrock erosion, and landscape evolution.** _Geoscientific Model Development_, 2017, doi:10.5194/gmd-10-4577-2017. [[abstract | https://www.geosci-model-dev.net/10/4577/2017/]]  | [[paper | https://www.geosci-model-dev.net/10/4577/2017/gmd-10-4577-2017.pdf]]
+
+### 2016
 
 Tucker, G.E., Hobley, D.E.J., Hutton, E., Gasparini, N.M., Istanbulluoglu, E., Adams, J.M., and Nudurupati, S.S. **CellLab-CTS 2015: continuous-time stochastic cellular automaton**
 **modeling using Landlab.** _Geoscientific Model Development_, February 2016. [[abstract | http://www.geosci-model-dev.net/9/823/2016/]]  | [[paper | http://www.geosci-model-dev.net/9/823/2016/gmd-9-823-2016.pdf]]
