@@ -57,6 +57,8 @@ Notebook tutorials on Landlab's components include:
 
 * [How to import topography data from a grid-based digital elevation model (DEM)](https://github.com/landlab/landlab/wiki/Grid#importing-a-dem)
 
+* [OverlandFlow component User Guide](https://github.com/landlab/landlab/wiki/OverlandFlow-Component-Users-Manual)
+
 ### Landlab clinics and workshops
 
 For more examples and tutorials, see also our [Clinics & workshops page](https://github.com/landlab/landlab/wiki/Landlab-Clinics-and-Workshops)
