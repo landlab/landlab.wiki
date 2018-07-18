@@ -18,7 +18,7 @@ Pelletier, J.D., Barron-Gafford, G.A., Guttierez-Jurado, H., Hinckley, E.S., Ist
 
 Strauch, R.E., Istanbulluoglu, E., Nudurupati, S.S., Bandaragoda, C., Gasparini, N.M., & Tucker, G.E. (2018) **A hydro-climatological approach to predicting regional landslide probability using Landlab.** _Earth Surface Dynamics_, v. 6, p. 49-75, doi:10.5194/esurf-6-49-2018. [[abstract | https://doi.org/10.5194/esurf-6-49-2018]]  | [[paper | https://www.earth-surf-dynam.net/6/49/2018/esurf-6-49-2018.pdf]]
 
-Tucker, G. E., McCoy, S.W., and Hobley, D.E.J. (2018) **A lattice grain model of hillslope evolution.** _Earth Surface Dynamics_, v. 6, p. 563-5823, doi: 10.5194/esurf-6-563-2018. [[abstract and paper | https://doi.org/10.5194/esurf-6-563-2018]]
+Tucker, G. E., McCoy, S.W., and Hobley, D.E.J. (2018) **A lattice grain model of hillslope evolution.** _Earth Surface Dynamics_, v. 6, p. 563-582, doi: 10.5194/esurf-6-563-2018. [[abstract and paper | https://doi.org/10.5194/esurf-6-563-2018]]
 
 ### 2017
 
