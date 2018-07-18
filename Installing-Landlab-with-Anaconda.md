@@ -70,7 +70,7 @@
     Type either (for conda install):
     <p>
         <code>
-          > conda install landlab -c landlab -c conda-forge landlab
+          > conda install landlab -c landlab -c conda-forge
         </code>
     </p>
   </p>
