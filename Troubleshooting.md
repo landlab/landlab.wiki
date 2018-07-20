@@ -39,7 +39,15 @@ should both show the same path and clearly refer to Anaconda, looking something 
 Sorry, Landlab is not available (yet) for Linux 32-bit!
 
 
-### 2. Landlab test/run fails
+### 2. Landlab runs fail
+To test your install, use a command prompt, navigate to your landlab directory and type:
+
+`$ conda install pytest`
+
+`$ pytest`
+
+This tests whatever version of landlab you have installed. If this produces errors for which you cannot find a fix in this page, please contact the development team by [creating a GitHub issue](https://github.com/landlab/landlab/issues/new). Provide the results of the above test and all the information you can (operating system, type of install you have done, etc.)
+
 #### AttributeError
 * Symptoms: Test fails with: 
 
@@ -67,7 +75,7 @@ Although tests currently fail, you should be able to run Landlab normally, you c
 ### 5. Tutorial fails
 #### Import error
 * Symptom: `Cannot import name 'ModuleName'`
-This is because a module used by the tutorial is not included in the latest release: do the [developer install](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)) or wait for the next[release](https://github.com/landlab/landlab/releases). (THIS PROBLEM SHOULD NOT HAPPEN ANYMORE)
+This is because a module used by the tutorial is not included in the latest release: do the [developer install](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)) or wait for the next [release](https://github.com/landlab/landlab/releases). (THIS PROBLEM SHOULD NOT HAPPEN ANYMORE)
 
 ### Other known pb:
 * __Cygwin__ may create some problems: see issue [#349](https://github.com/landlab/landlab/issues/349)
