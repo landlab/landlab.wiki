@@ -9,11 +9,13 @@
 * Make Anaconda your default Python (when installing Anaconda, or [edit path afterwards](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)): the following commands
 
 On Mac: 
+
 `> which python` 
 
 `> which ipython` 
 
 On Windows: 
+
 `> which python` 
 
 `> which ipython`
