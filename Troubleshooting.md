@@ -8,11 +8,17 @@
 * Install the correct dependencies if you are doing the Developer install: they are listed in the requirements.txt file and you should [point to this file when installing](https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)#2-installing-landlab-in-developer-mode))
 * Make Anaconda your default Python (when installing Anaconda, or [edit path afterwards](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)): the following commands
 
- `> which python` 
+On Mac: 
+`> which python` 
 
 `> which ipython` 
 
-should both show the same path and clearly refer to Anaconda, looking something like `/anaconda/bin/python`
+On Windows: 
+`> which python` 
+
+`> which ipython`
+
+python and ipython should show the same path and clearly refer to Anaconda, looking something like `/anaconda/bin/python`
 * Update: Python, Landlab…
 
 ---
