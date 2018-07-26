@@ -19,7 +19,8 @@
     command line):
   </p>
 
-  <p>
+  MAC:
+<p>
    <code>
      > which python
    </code>
@@ -30,7 +31,20 @@
    </code>
   </p>
   <p>
-    In each case, the path should be the same, and it should clearly refer to Anaconda (or
+
+ WINDOWS:
+<p>
+   <code>
+     > where python
+   </code>
+  </p>
+  <p>
+   <code>
+     > where ipython
+   </code>
+  </p>
+  <p>
+    In each case, both commands should return the same path, and it should clearly refer to Anaconda (or
     Canopy). Details will depend on your operating system but it could look something like this:
   </p>
 
