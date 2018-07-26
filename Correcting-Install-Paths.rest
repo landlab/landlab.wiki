@@ -167,8 +167,8 @@ text—carefully!!—to the System Variables if you want the changes for all use
 
 Type ::
 
-     > which python
-     > which ipython
+     > where python
+     > where ipython
 
 In both cases the path should be the same and reference your distribution. 
 
