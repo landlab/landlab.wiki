@@ -74,8 +74,9 @@ Although tests currently fail, you should be able to run Landlab normally, you c
 ### 3. Landlab + Spyder problems
 
 #### Spyder does not launch
-* Symptoms: you cannot launch Spyder
+* Symptoms: you cannot launch Spyder or it crashes whenever you try to open a file
 * Fix: restart, upgrade, reset... see the [Spyder Troubleshooting page](https://github.com/spyder-ide/spyder/wiki/Troubleshooting-Guide-and-FAQ). Some security/antimalware software have been known to block Spyder from launching: try temporarily disabling it or changing your settings.
+On Windows, some launching problems may be due to conflicts with other programs that installed the Qt libraries in your computer (you can identify them searching for files with the following pattern: `Qt*.dll`): you can either uninstall these programs or `pip install pyqt5`, which should fix the Spyder launching problem.
 
 #### Import problem 
 * Symptoms: command not found, conda not found, landlab not found,… 
