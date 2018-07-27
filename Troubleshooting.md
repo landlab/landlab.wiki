@@ -16,9 +16,9 @@ On Mac:
 
 On Windows: 
 
-`> which python` 
+`> where python` 
 
-`> which ipython`
+`> where ipython`
 
 python and ipython should show the same path and clearly refer to Anaconda, looking something like `/anaconda/bin/python`
 * Update: Python, Landlab…
@@ -72,10 +72,15 @@ Although tests currently fail, you should be able to run Landlab normally, you c
 
 
 ### 3. Landlab + Spyder problems
+
+#### Spyder does not launch
+* Symptoms: you cannot launch Spyder
+* Fix: restart, upgrade, reset... see the [Spyder Troubleshooting page](https://github.com/spyder-ide/spyder/wiki/Troubleshooting-Guide-and-FAQ)
+
 #### Import problem 
 * Symptoms: command not found, conda not found, landlab not found,… 
 * Fix: likely a path issue, so try [Correcting your install paths](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths)
- * Similar Issues: [#538](https://github.com/landlab/landlab/issues/538)
+ * Related Issues: [#538](https://github.com/landlab/landlab/issues/538)
 
 ### 4. Landlab + Jupyter Notebook problems
 * Related issues: [#540](https://github.com/landlab/landlab/issues/540)
