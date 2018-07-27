@@ -59,7 +59,7 @@
   </p>
 
 </p>
-   Make sure you have the latest version installed:
+   Make sure you have the latest version installed (close anaconda before doing this):
  
 </p>
 
