@@ -58,6 +58,15 @@
     distribution (i.e., <code>/anaconda</code>), <a href="https://github.com/landlab/landlab/wiki/Correcting-Install-Paths">click here</a> to resolve the problem.
   </p>
 
+</p>
+   Make sure you have the latest version installed:
+ 
+</p>
+
+   <code>
+    conda update --all
+   </code>
+  <p>
   <p>
     Once the path to both <code>python</code> and
     <code>ipython</code> point to your new distribution, open the
