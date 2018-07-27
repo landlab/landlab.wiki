@@ -75,7 +75,7 @@ Although tests currently fail, you should be able to run Landlab normally, you c
 
 #### Spyder does not launch
 * Symptoms: you cannot launch Spyder
-* Fix: restart, upgrade, reset... see the [Spyder Troubleshooting page](https://github.com/spyder-ide/spyder/wiki/Troubleshooting-Guide-and-FAQ)
+* Fix: restart, upgrade, reset... see the [Spyder Troubleshooting page](https://github.com/spyder-ide/spyder/wiki/Troubleshooting-Guide-and-FAQ). Some security/antimalware software have been known to block Spyder from launching: try temporarily disabling it or changing your settings.
 
 #### Import problem 
 * Symptoms: command not found, conda not found, landlab not found,… 
