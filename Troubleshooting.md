@@ -43,6 +43,11 @@ python and ipython should show the same path and clearly refer to Anaconda, look
 * Fix: [Correcting your install paths](https://github.com/landlab/landlab/wiki/Correcting-Install-Paths) 
 * Related issues: [#537](https://github.com/landlab/landlab/issues/537) (Windows), [#538](https://github.com/landlab/landlab/issues/538) (Mac), [#589](https://github.com/landlab/landlab/issues/589) (Windows)
 
+#### Developer version not installing on Windows with Python 3.6.5
+* Symptoms: Installation fails and requires Visual C++ tools to be installed
+* Fix: see Issue [#768](https://github.com/landlab/landlab/issues/768)
+
+
 #### Landlab for Linux 32-bit (Issue [#617](https://github.com/landlab/landlab/issues/617)): 
 Sorry, Landlab is not available (yet) for Linux 32-bit!
 
