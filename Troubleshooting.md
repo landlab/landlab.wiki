@@ -45,7 +45,7 @@ python and ipython should show the same path and clearly refer to Anaconda, look
 
 #### Developer version not installing on Windows with Python 3.6.5
 * Symptoms: Installation fails and requires Visual C++ tools to be installed
-* Fix: see Issue [#768](https://github.com/landlab/landlab/issues/768)
+* Fix: see Issues [#768](https://github.com/landlab/landlab/issues/768)and [#773](https://github.com/landlab/landlab/issues/773)
 
 
 #### Landlab for Linux 32-bit (Issue [#617](https://github.com/landlab/landlab/issues/617)): 
