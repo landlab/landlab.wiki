@@ -391,7 +391,7 @@ Each of the four types of CTS model inherits from the base class (CellLabCTSMode
     Stores the link-state code(s) to which a particular link state can 
     transition.
 
-``trn_rate`` : 2d array of floats (x number of transitions)
+``trn_rate`` : 1d array of floats (x number of transitions)
     Rate associated with each link-state transition.
 
 Source Code Documentation for CellLab-CTS
