@@ -10,7 +10,7 @@
 
 Created: August 2015, Greg Tucker
 
-Last updated: September 2015
+Last updated: September 2018
 
 Introduction
 ------------
@@ -353,7 +353,7 @@ Reference information
 Main data structures in the CellLabCTSModel class
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Each of the four types of CTS model inherits from the base class (CellLabCTSModel) the following data structures. These are also illustrated in Figure 2.
+Each of the four types of CTS model inherits from the base class (CellLabCTSModel) the following data structures. These are also illustrated in Figure 2. (Note: some of the data structures and names have changed since the publication of Tucker et al. (2016); thus, the list below differs in some respects from the original paper and from Figure 2.)
 
 ``node_state`` : 1d array (x number of nodes in grid)    
 	Node-based grid of node-state codes. This is the grid of cell (sic) states.
@@ -363,9 +363,9 @@ Each of the four types of CTS model inherits from the base class (CellLabCTSMode
     you to look up the node states and orientation corresponding to a particular 
     link-state ID.
     
-``event_queue`` : heap of Event objects
-    Queue containing all future transition events, sorted by time of occurrence
-    (from soonest to latest).
+``priority_queue`` : object
+    Data structure that implements a priority queue. The queue contains all 
+    future transition events, sorted by time of occurrence (from soonest to latest).
     
 ``next_update`` : 1d array (x number of active links)
     Time (in the future) at which the link will undergo its next transition.
@@ -383,62 +383,31 @@ Each of the four types of CTS model inherits from the base class (CellLabCTSMode
 ``link_state`` : 1d array of ints (x number of active links)
     State code for each link.
 
-``n_xn`` : 1d array of ints (x number of possible link states)
+``n_trn`` : 1d array of ints (x number of possible link states)
     Number of transitions ("xn" stands for "transition") from a given link
     state.
 
-``xn_to`` : 2d array of ints (# possible link states x max. # transitions)
+``trn_to`` : 1d array of np.int (x number of transitions)
     Stores the link-state code(s) to which a particular link state can 
-    transition. "max. # transitions" means the maximum number of transitions
-    from a single state. For example, if each link state is associated with one
-    and only one transition, then the maximum is 1, but if there is at least
-    one link state that can have either of two different transitions, then the
-    maximum would be two.
+    transition.
 
-``xn_rate`` : 2d array of floats (# possible link states x max. # transitions)
+``trn_rate`` : 2d array of floats (x number of transitions)
     Rate associated with each link-state transition.
 
-Methods and Internal Documentation for the base class: CellLabCTSModel
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Source Code Documentation for CellLab-CTS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. autoclass:: landlab.ca.celllab_cts.CellLabCTSModel
-	:members:
+* [[Methods and Internal Documentation for the base class: CellLabCTSModel | https://landlab.readthedocs.io/en/latest/landlab.ca.html#landlab.ca.celllab_cts.CellLabCTSModel]]
 
-Methods and Internal Documentation for the RasterCTS class 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* [[Methods and Internal Documentation for the RasterCTS class | https://landlab.readthedocs.io/en/latest/landlab.ca.html#landlab.ca.raster_cts.RasterCTS]]
 
-.. autoclass:: landlab.ca.raster_cts.RasterCTS
-	:members:
+* [[Methods and Internal Documentation for the OrientedRasterCTS class | https://landlab.readthedocs.io/en/latest/landlab.ca.html#landlab.ca.oriented_raster_cts.OrientedRasterCTS]]
 
-Methods and Internal Documentation for the OrientedRasterCTS class
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* [[Methods and Internal Documentation for the HexCTS class | https://landlab.readthedocs.io/en/latest/landlab.ca.html#landlab.ca.hex_cts.HexCTS]]
 
-.. autoclass:: landlab.ca.oriented_raster_cts.OrientedRasterCTS
-	:members:
+* [[Methods and Internal Documentation for the OrientedHexCTS class | https://landlab.readthedocs.io/en/latest/landlab.ca.html#landlab.ca.oriented_hex_cts.OrientedHexCTS]]
 
-Methods and Internal Documentation for the HexCTS class 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. autoclass:: landlab.ca.hex_cts.HexCTS
-	:members:
-
-Methods and Internal Documentation for the OrientedHexCTS class
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. autoclass:: landlab.ca.oriented_hex_cts.OrientedHexCTS
-	:members:
-
-Methods and Internal Documentation for class Transition 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. autoclass:: landlab.ca.celllab_cts.Transition
-	:members:
-
-Methods and Internal Documentation for class CAPlotter 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. autoclass:: landlab.ca.celllab_cts.CAPlotter
-	:members:
 	
 References
 ----------
