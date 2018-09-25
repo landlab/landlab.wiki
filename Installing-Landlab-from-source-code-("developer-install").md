@@ -79,9 +79,17 @@ Use the following commands from a terminal of your choice.
 _**Note:**_
 _This assumes **you have never put Landlab on your machine before**. If you’ve previously used pip to install Landlab, we recommend you take that version off first. At a command prompt, use the command
 
-```pip uninstall landlab```
+```
+> pip uninstall landlab
+```
 
-If you're not sure whether you have or not in the past, there's no harm in uninstalling it.
+If you have used `conda` to install a prebuilt version of Landlab, you should uninstall that too. 
+
+```
+> conda uninstall landlab
+```
+
+If you're not sure whether you have or not in the past, there's no harm doing both of these uninstall commands.
 
 Now that you have a working copy of the Landlab code on you computer, you need to install it. To install Landlab in developer mode, navigate to the root Landlab folder (it will be landlab with a small `l` and will contain the file `setup.py`) and run the following commands:
 
@@ -98,26 +106,39 @@ With Landlab uninstalled, you will no longer be able to import Landlab from outs
 
 ## Testing your install
 
-<p> Once Landlab has been successfully installed, on the
-    Python shell line, check to make sure it is up-to-date (note that those are
-    double underscores around version; also note that you may need to close and
-    reopen Anaconda before typing the below commands):
-  </p>
+In order to test your installation you'll need to install the [`pytest`](https://docs.pytest.org/en/latest/) package that is used to run the tests. 
 
-  <p>
-    <code>
-      > import landlab
-    </code>
-  </p>
-  <p>
-    <code>
-      > landlab.__version__
-    </code>
-  </p>
+```
+> conda install pytest
+```
 
-   <p>
-     The version number should be greater than 1. You can check the version number of the most recent release <a href= "https://github.com/landlab/landlab/releases">here</a>.
-   </p>
+Once `pytest` has been installed navigate to the main Landlab directory (the one with `setup.py` in it) and type into a terminal:
+
+```
+> pytest
+``` 
+
+This command will collect and run all of the tests. If you want to only want to test one part of Landlab (perhaps a component you are working on), you would run:
+
+```
+> pytest path\to\directory\you\want\to\test
+```
+
+You may also want to see the code coverage of different parts of Landlab. To do this, you'll first need to install [`pytest-cov`](https://pytest-cov.readthedocs.io/en/latest/readme.html).
+
+```
+> conda install pytest-cov
+```
+
+Then execute
+
+```
+py.test landlab --doctest-modules --cov=landlab --cov-report term-missing
+```
+
+from the main Landlab directory. 
+
+This will run the tests and print the coverage statistics (including the missing line numbers) to the terminal. 
 
 # 3. Updating your Landlab install
 
