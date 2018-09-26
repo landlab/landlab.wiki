@@ -133,12 +133,18 @@ You may also want to see the code coverage of different parts of Landlab. To do 
 Then execute
 
 ```
-py.test landlab --doctest-modules --cov=landlab --cov-report term-missing
+> py.test landlab --doctest-modules --cov=landlab --cov-report term-missing
 ```
 
 from the main Landlab directory. 
 
 This will run the tests and print the coverage statistics (including the missing line numbers) to the terminal. 
+
+As above, you can also run the coverage tools for a more specific directory. For example, to run them for your current directory you could execute
+
+```
+> py.test . --doctest-modules --cov=. --cov-report term-missing
+```
 
 # 3. Updating your Landlab install
 
