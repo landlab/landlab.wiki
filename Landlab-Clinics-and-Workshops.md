@@ -9,7 +9,8 @@
 
 ## 2018
 
-### CSDKS Webinar (Sep 2018): Overview of the Landlab Toolkit
+### CSDKS Webinar (Sep 2018): Online recorded version available
+Tucker, G.E. (2018) [[Overview of the Landlab Toolkit | https://csdms.colorado.edu/wiki/Presenters-0407]]
 
 ### GeoHazardSilesia 2018: Building numerical models to explore geohazard hypotheses
 Lyons, N.J. (2018) Short course at GeoHazardSilesia 2018, Katowice, Poland, 5–9 June, 2018.
