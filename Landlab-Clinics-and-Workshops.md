@@ -13,6 +13,10 @@
 Presented by G. Tucker. 
 * [[View webinar online | https://csdms.colorado.edu/wiki/Presenters-0407]]
 
+### Modeling with the Landlab toolkit
+Presented by N. Gasparini at the 2018 Summer Institute on Earth-Surface Dynamics on 26 July in Minneapolis, MN.
+* [[Presentation and codes | https://github.com/landlab/nced_summer_instititute_2018]]
+
 ### GeoHazardSilesia 2018: Building numerical models to explore geohazard hypotheses
 Lyons, N.J. (2018) Short course at GeoHazardSilesia 2018, Katowice, Poland, 5–9 June, 2018.
 * [[Course website | https://sites.google.com/view/geohazard-numerical-models]]
