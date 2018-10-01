@@ -11,6 +11,10 @@
 
 ### CSDKS Webinar (Sep 2018): Overview of the Landlab Toolkit
 
+### GeoHazardSilesia 2018: Building numerical models to explore geohazard hypotheses
+Lyons, N.J. (2018) Short course at GeoHazardSilesia 2018, Katowice, Poland, 5–9 June, 2018.
+* [[Course website | https://sites.google.com/view/geohazard-numerical-models]]
+
 ### CSDMS May 2018: Landlab with Hydroshare
 Mouchene, M., Gasparini, N.M. and Adams, J.M. (2018) Landlab with Hydroshare. Clinic presented at CSDMS Annual Meeting: Geoprocesses, Geohazards, Boulder, Colorado, May 2018.
 
