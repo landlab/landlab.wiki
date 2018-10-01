@@ -46,7 +46,7 @@ Notebook tutorials on Landlab's components include:
 * Flow Direction and Accumulation
   * [Introduction to the FlowDirector Components](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/release/flow_direction_and_accumulation/the_FlowDirectors.ipynb)
   * [Introduction to the FlowAccumulator Component](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/release/flow_direction_and_accumulation/the_FlowAccumulator.ipynb)
-  * [Comparison of FlowDirector Components](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/release/flow_direction_and_accumulation/release/flow_direction_and_accumulation/the_FlowDirectors.ipynb)
+  * [Comparison of FlowDirector Components](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/release/flow_direction_and_accumulation/the_FlowDirectors.ipynb)
 * [Flexure](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/release/flexure/lots_of_loads.ipynb)
 * [Overland flow](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/release/overland_flow/overland_flow_driver.ipynb)
 * [Diffusion, stream power, and the storm generator](https://nbviewer.jupyter.org/github/landlab/tutorials/blob/release/component_tutorial/component_tutorial.ipynb)
