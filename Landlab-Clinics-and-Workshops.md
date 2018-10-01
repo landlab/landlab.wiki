@@ -10,9 +10,15 @@
 ## 2018
 
 ### CSDMS May 2018: Landlab with Hydroshare
-Mouchene, M., Gasparini, N.M. and Adams, J.M. (2018) Landlab with Hydroshare. Clinic presented at CSDMS Annual Meeting: Geoprocesses, Geohazards, Boulder, Colorado, May 2017.
+Mouchene, M., Gasparini, N.M. and Adams, J.M. (2018) Landlab with Hydroshare. Clinic presented at CSDMS Annual Meeting: Geoprocesses, Geohazards, Boulder, Colorado, May 2018.
 
 [[CSDMS 2018 slides and files on Hydroshare | https://www.hydroshare.org/resource/4c74e1630fef4f55b94c8645be63ae9d/]]
+
+### CSDMS May 2018: Model sensitivity analysis and optimization with Dakota and Landlab
+
+Barnhart, K.R. (2018) Model sensitivity analysis and optimization with Dakota and Landlab. Clinic presented at CSDMS Annual Meeting: Geoprocesses, Geohazards, Boulder, Colorado, May 2018.
+
+* [[ CSDMS 2018 Landlab and Dakota clinic materials on HydroShare | https://www.hydroshare.org/resource/ea0952c7a16b42468822a78db3de5a4b/]]
 
 ## 2017
 
@@ -61,4 +67,3 @@ Gasparini, N.M. and Adams, J.M. (2016) Modeling Earth-Surface Dynamics with Land
 Tucker, G.E., Hobley, D., Nudurupati, S.S., Adams, J.M., Hutton, E., Gasparini, N.M., and Istanbulluoglu, E. (2015) Landlab: A Python library for 2D numerical modeling. Clinic presented at CSDMS Annual Meeting: Models meet Data, Data meet Models, Boulder, Colorado, May 2015.
 
 * [[ CSDMS 2015 Landlab clinic materials on GitHub | https://github.com/landlab/csdms_meeting_may_2015 ]]
-
