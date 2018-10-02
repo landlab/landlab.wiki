@@ -6,7 +6,7 @@
 <a href="http://eepurl.com/dADtrT"> Click here to sign up to the LANDLAB LOOUKOUT newsletter!</a>
 <\p>
 
-**Keep in touch with the latest developments, publications, workshops, tips & tricks, and more.**
+**Keep in touch with the latest developments, publications, workshops, tips & tricks...**
 
 
 ***
