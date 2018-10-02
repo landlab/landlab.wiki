@@ -13,6 +13,8 @@ __[Home](https://github.com/landlab/landlab/wiki)__
 
 __[Landlab User Guide](https://github.com/landlab/landlab/wiki/User-Guide)__
 
+Keep in touch with Landlab: [The Landlab Lookout newsletter](http://eepurl.com/dADtrT)
+
 ---
 
 __[Installing Landlab](https://github.com/landlab/landlab/wiki/Installing-Landlab)__
