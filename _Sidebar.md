@@ -57,6 +57,7 @@ __Landlab Resources:__
 * [Landlab Clinics and Workshops](https://github.com/landlab/landlab/wiki/Landlab-Clinics-and-Workshops)
 * [Landlab Papers and Presentations](https://github.com/landlab/landlab/wiki/Landlab-Papers-and-Presentations)
 * [Landlab Curriculum](https://github.com/landlab/landlab/wiki/Landlab-Curriculum)
+* [Landlab Newsletter](https://github.com/landlab/landlab/wiki/The-Landlab-Lookout-Newsletter)
 ---
 
 Other resources:
