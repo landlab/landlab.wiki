@@ -12,5 +12,6 @@ You can contact the Landlab development team here:
 
 To keep in touch with the latest Landlab news:
 
+* Get the [Landlab Lookout Newsletter](http://eepurl.com/dADtrT)  
 * Join the [Landlab Slack channel](landlab.slack.com)
 * Landlab is on [Twitter](https://twitter.com/landlabtoolkit)!
