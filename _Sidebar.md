@@ -29,10 +29,9 @@ __[Installing Landlab](https://github.com/landlab/landlab/wiki/Installing-Landla
 ---
 
 __The Landlab library:__
+* [Reference Manual](http://landlab.readthedocs.io/en/latest/#developer-documentation)
 * [Grid](https://github.com/landlab/landlab/wiki/Grid)
 * [Components](https://github.com/landlab/landlab/wiki/Components)
-* [Reference Manual](http://landlab.readthedocs.io/en/latest/#developer-documentation)
-* [OverlandFlow component User Manual](https://github.com/landlab/landlab/wiki/OverlandFlow-Component-Users-Manual)
 
 ---
 
