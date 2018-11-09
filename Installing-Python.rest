@@ -20,7 +20,7 @@
 
 On all platforms (Linux, Windows 7 or greater, and MacOS X), we recommend a
 preassembled scientific python distribution such as `Continuum IO's
-Anaconda <https://store.continuum.io/cshop/anaconda/>`_. Its conda package manager
+Anaconda <https://www.anaconda.com/download/>`_. Its conda package manager
 makes controlling your Python packages easier. (It is also possible to use `Enthought's
 Canopy <https://www.enthought.com/products/canopy/>`_, but be aware you will need to sign
 up for an academic license with Enthought to take full advantage of its features.)
