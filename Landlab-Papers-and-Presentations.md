@@ -16,6 +16,8 @@ Langston, A.L., and Tucker, G. E. (2018) **Developing and exploring a theory for
 
 Pelletier, J.D., Barron-Gafford, G.A., Guttierez-Jurado, H., Hinckley, E.S., Istanbulluoglu, E., McGuire, L.A., Niu G.-Y. Poulos, M.J., Rasmussen, C., Richardson, P., Swetnam, T.L., and Tucker, G.E. (2018) **Which way do you lean? Using slope aspect variations to understand Critical Zone processes and feedbacks.** _Earth Surface Processes and Landforms_, doi:10.1002/esp.4306.  [[abstract | https://onlinelibrary.wiley.com/doi/abs/10.1002/esp.4306]]  | [[paper | https://onlinelibrary.wiley.com/doi/epdf/10.1002/esp.4306]]
 
+Schmid, M., Ehlers, T.A., Werner, C., Hickler, T., and Fuentes-Espoz, J. P. (2018). **Effect of changing vegetation and precipitation on denudation–Part 2: Predicted landscape response to transient climate and vegetation cover over millennial to million-year timescales.** _Earth Surface Dynamics_, 6(4), 859-881, [[doi:10.5194/esurf-6-859-2018|https://doi.org/10.5194/esurf-6-859-2018]].
+
 Strauch, R.E., Istanbulluoglu, E., Nudurupati, S.S., Bandaragoda, C., Gasparini, N.M., & Tucker, G.E. (2018) **A hydro-climatological approach to predicting regional landslide probability using Landlab.** _Earth Surface Dynamics_, v. 6, p. 49-75, doi:10.5194/esurf-6-49-2018. [[abstract | https://doi.org/10.5194/esurf-6-49-2018]]  | [[paper | https://www.earth-surf-dynam.net/6/49/2018/esurf-6-49-2018.pdf]]
 
 Tucker, G. E., McCoy, S.W., and Hobley, D.E.J. (2018) **A lattice grain model of hillslope evolution.** _Earth Surface Dynamics_, v. 6, p. 563-582, doi: 10.5194/esurf-6-563-2018. [[abstract and paper | https://doi.org/10.5194/esurf-6-563-2018]]
@@ -53,6 +55,8 @@ November 11, 2016. [[article | https://news.tulane.edu/news/grad-student-helps-b
 ### 2018
 
 Istanbulluoglu E., Strauch R., Nudurupati S.S., Bandaragoda C., Gasparini N.M., and G.E. Tucker (2018). A hydro-climatological approach to predicting regional landslide probability using Landlab. Community Surface Dynamics Modeling systems Annual Meeting, Boulder CO,  May, 2018.
+
+Lyons N.J., Bandaragoda C., Barnhart K.R., Gasparini N.M., Hobley D.E.J., Hutton E., Istanbulluoglu E., Mouchene M., Siddhartha Nudurupati S., Tucker G.E., (2018). Recent Advances in Landlab, a Software Toolkit for Modeling Earth Surface Dynamics. Pardee Keynote Symposia, GSA National Meeting, November 4–7, 2018, Indianapolis, IN. [[abstract|https://gsa.confex.com/gsa/2018AM/webprogram/Paper324626.html]] | [[poster|https://drive.google.com/open?id=16_hRtF6DsBKQGSHE3E2zkYUwovUQEiVZ]]
 
 ### 2017
 
