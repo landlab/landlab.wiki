@@ -14,7 +14,7 @@ Currently we check for all the [*flake8* violations](https://pycodestyle.readthe
 
 To format files to meet these standards, we recommend using [*isort*](https://pypi.org/project/isort/) + [*black*](https://github.com/ambv/black).
 
-To check if your files meet the standards, install (*flake8*)[http://flake8.pycqa.org/en/latest/] and run 
+To check if your files meet the standards, install [*flake8*](http://flake8.pycqa.org/en/latest/) and run 
 ```
 make lint
 ```
