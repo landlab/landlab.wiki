@@ -30,6 +30,9 @@ If you have any questions about the process after you have finished reading the 
 
 Recommendations on coding style
 -------------------------------
+
+See `this page <https://github.com/landlab/landlab/wiki/Style-conventions#style-enforcement>`_ for recommendations on coding style.
+
 - Please stick to the coding style described by `PEP8 <https://www.python.org/dev/peps/pep-0008/>`_.
 - Class and function docstrings should follow the `numpydoc conventions <https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt>`_.
 - Further, Landlab-specific advice for developing your own components can be found in the `tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_.
