@@ -12,7 +12,7 @@ Currently we check for all the [*flake8* violations](https://pycodestyle.readthe
 * E501: line too long (n > 88 characters)
 * W503: line break before binary operator
 
-To format files for PEP8, I like to use [*isort*](https://pypi.org/project/isort/) + [*black*](https://github.com/ambv/black).
+To format files to meet these standards, we recommend using [*isort*](https://pypi.org/project/isort/) + [*black*](https://github.com/ambv/black).
 
 # General Coding Style
 
