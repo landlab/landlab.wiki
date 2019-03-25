@@ -12,13 +12,20 @@ Currently we check for all the [*flake8* violations](https://pycodestyle.readthe
 * E501: line too long (n > 88 characters)
 * W503: line break before binary operator
 
-To format files to meet these standards, we recommend using [*isort*](https://pypi.org/project/isort/) + [*black*](https://github.com/ambv/black).
+To format files to meet these standards, we recommend using [isort](https://pypi.org/project/isort/) + [black](https://github.com/ambv/black).
 
-To check if your files meet the standards, install [*flake8*](http://flake8.pycqa.org/en/latest/) and run 
+You can run 
+```
+make pretty
+```
+
+from the main landlab directory to run both [isort](https://pypi.org/project/isort/) and [black](https://github.com/ambv/black) on your code.
+
+To check if your files meet the standards that are enforced under continuous integration, install [*flake8*](http://flake8.pycqa.org/en/latest/) and run 
 ```
 make lint
 ```
-or
+from the top level directory or
 ```
 flake8 <file-to-check>
 ```
