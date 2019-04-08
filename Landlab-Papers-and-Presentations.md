@@ -8,6 +8,10 @@
 
 ## Peer-reviewed journal articles
 
+### 2019
+
+Barnhart, K. R., Glade, R. C., Shobe, C. M., and Tucker, G. E. (2019) **Terrainbento 1.0: a Python package for multi-model analysis in long-term drainage basin evolution.** _Geosci. Model Dev._, v. 12, p. 1267-1297, [[doi:10.5194/gmd-12-1267-2019| https://doi.org/10.5194/gmd-12-1267-2019]]. 
+
 ### 2018
 
 Lai J., and Anders, A. (2018) **Modeled Postglacial Landscape Evolution at the Southern Margin of the Laurentide Ice Sheet: Hydrological Connection of Uplands Controls the Pace and Style of Fluvial Network Expansion.** _Journal of Geophysical Research_, v. 123, no. 5, p. 967-984, [[doi:10.1029/2017JF004509| https://doi.org/10.1029/2017JF004509]]
