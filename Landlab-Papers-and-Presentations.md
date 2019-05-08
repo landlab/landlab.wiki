@@ -9,7 +9,7 @@
 ## Peer-reviewed journal articles
 
 ### 2019
-Glade, R.C.*, Shobe, C.M.*, Anderson, R.S., and Tucker, G.E. (2019) **Canyon shape and erosion dnamics governed by channel-hillslope feedbacks.** _Geology_, [[doi:10.1130/G46219.1| https://doi.org/10.1130/G46219.1
+Glade, R.C.\*, Shobe, C.M.\*, Anderson, R.S., and Tucker, G.E. (2019) **Canyon shape and erosion dnamics governed by channel-hillslope feedbacks.** _Geology_, [[doi:10.1130/G46219.1| https://doi.org/10.1130/G46219.1
 ]]. *Equal contributions
 
 Barnhart, K. R., Glade, R. C., Shobe, C. M., and Tucker, G. E. (2019) **Terrainbento 1.0: a Python package for multi-model analysis in long-term drainage basin evolution.** _Geosci. Model Dev._, v. 12, p. 1267-1297, [[doi:10.5194/gmd-12-1267-2019| https://doi.org/10.5194/gmd-12-1267-2019]]. 
