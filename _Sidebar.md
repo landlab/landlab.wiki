@@ -38,7 +38,7 @@ __The Landlab library:__
 __Build a Model with Landlab:__
 * [Build a Model](https://github.com/landlab/landlab/wiki/Build-a-Model)
 * [Time steps](https://github.com/landlab/landlab/wiki/Time-Steps)
-* [CellLab CTS 2015 User Manual](https://github.com/landlab/landlab/wiki/CellLab-CTS-2015-Users-Manual)
+* [CellLab CTS User Manual](https://github.com/landlab/landlab/wiki/CellLab-CTS-Users-Manual)
 
 ---
 
