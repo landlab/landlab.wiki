@@ -74,7 +74,7 @@ Build a model and learn how to create and use components and drivers:
 ## Cellular automaton functionality
 Build a model using Landlab's CellLab-CTS module:
 
-[[ CellLab-CTS User Guide | CellLab CTS 2015 Users Manual ]]
+[[ CellLab-CTS User Guide | CellLab-CTS-Users-Manual ]]
 - [[ Introduction | CellLab-CTS-2015-Users-Manual#introduction ]]
 - [[ Writing a Celllab CTS model | CellLab-CTS-2015-Users-Manual#writing-a-celllab-cts-model ]]
   - [[ What is a Celllab CTS model? | CellLab-CTS-2015-Users-Manual#what-is-a-celllab-cts-model ]]
