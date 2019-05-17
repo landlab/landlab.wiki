@@ -93,14 +93,16 @@ If you're not sure whether you have or not in the past, there's no harm doing bo
 
 Now that you have a working copy of the Landlab code on you computer, you need to install it. To install Landlab in developer mode, navigate to the root Landlab folder (it will be landlab with a small `l` and will contain the file `setup.py`) and run the following commands:
 
-    > conda install --yes --file=requirements.txt
-    > python setup.py develop
 
-This first command installs all of the dependencies necessary for Landlab. The second command installs Landlab on your computer in such a way that Python always imports Landlab from the working copy you just cloned. This ensures that any changes you make to your copy of the code is seen by Python the _next_ time you import Landlab.
+    > conda env create --file=environment-dev.yml
+    > conda activate landlab_dev
+    > pip install -e .
+
+This first command installs all of the dependencies required by Landlab into a new environment called *landlab_dev*. The second command activates that environment so that you will be using that version of python and all of the dependencies you just installed. The third command installs Landlab on your computer in such a way that Python always imports Landlab from the working copy you just cloned. This ensures that any changes you make to your copy of the code is seen by Python the _next_ time you import Landlab.
 
 To uninstall your development version of Landlab (again from the root `landlab/` folder) run the following command:
 
-    > python setup.py develop -u
+    > pip unintall landlab
 
 With Landlab uninstalled, you will no longer be able to import Landlab from outside the root folder of your working copy.
 
