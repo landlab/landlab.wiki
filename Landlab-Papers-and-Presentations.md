@@ -9,9 +9,12 @@
 ## Peer-reviewed journal articles
 
 ### 2019
-Glade, R.C.\*, Shobe, C.M.\*, Anderson, R.S., and Tucker, G.E. (2019) **Canyon shape and erosion dynamics governed by channel-hillslope feedbacks.** _Geology_, [doi:10.1130/G46219.1](https://doi.org/10.1130/G46219.1). *Equal contributions
 
 Barnhart, K. R., Glade, R. C., Shobe, C. M., and Tucker, G. E. (2019) **Terrainbento 1.0: a Python package for multi-model analysis in long-term drainage basin evolution.** _Geosci. Model Dev._, v. 12, p. 1267-1297, [[doi:10.5194/gmd-12-1267-2019| https://doi.org/10.5194/gmd-12-1267-2019]]. 
+
+Glade, R.C.\*, Shobe, C.M.\*, Anderson, R.S., and Tucker, G.E. (2019) **Canyon shape and erosion dynamics governed by channel-hillslope feedbacks.** _Geology_, [doi:10.1130/G46219.1](https://doi.org/10.1130/G46219.1). *Equal contributions
+
+Zebari, M., Grützner, C., Navabpour, P., & Ustaszewski, K. (2019). **Relative timing of uplift along the Zagros Mountain Front Flexure (Kurdistan Region of Iraq): Constrained by geomorphic indices and landscape evolution modeling.** _Solid Earth_, 10(3), 663-682 [[doi:10.5194/se-10-663-2019| https://doi.org/10.5194/se-10-663-2019]].
 
 ### 2018
 
