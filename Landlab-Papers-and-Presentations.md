@@ -10,6 +10,8 @@
 
 ### 2019
 
+Bandaragoda, C. J., Castronova, A., Istanbulluoglu, E., Strauch, R., Nudurupati, S. S., Phuong, J., Adams, J.M., Gasparini, N.M., Barnhart, K.R., Hutton, E.W.H., Hobley, D.E.J., Lyons, N.J., Tucker, G.E., Tarboton, D.G., Idaszak, R., and Wang S. (2019). **Enabling collaborative numerical Modeling in Earth sciences using Knowledge Infrastructure.** _Environmental Modelling & Software_, [[doi:10.1016/j.envsoft.2019.03.020| https://doi.org/10.1016/j.envsoft.2019.03.020]].
+
 Barnhart, K. R., Glade, R. C., Shobe, C. M., and Tucker, G. E. (2019) **Terrainbento 1.0: a Python package for multi-model analysis in long-term drainage basin evolution.** _Geosci. Model Dev._, v. 12, p. 1267-1297, [[doi:10.5194/gmd-12-1267-2019| https://doi.org/10.5194/gmd-12-1267-2019]]. 
 
 Glade, R.C.\*, Shobe, C.M.\*, Anderson, R.S., and Tucker, G.E. (2019) **Canyon shape and erosion dynamics governed by channel-hillslope feedbacks.** _Geology_, [doi:10.1130/G46219.1](https://doi.org/10.1130/G46219.1). *Equal contributions
