@@ -14,6 +14,8 @@ Barnhart, K. R., Glade, R. C., Shobe, C. M., and Tucker, G. E. (2019) **Terrainb
 
 Glade, R.C.\*, Shobe, C.M.\*, Anderson, R.S., and Tucker, G.E. (2019) **Canyon shape and erosion dynamics governed by channel-hillslope feedbacks.** _Geology_, [doi:10.1130/G46219.1](https://doi.org/10.1130/G46219.1). *Equal contributions
 
+Sharman, G. R., Sylvester, Z., & Covault, J. A. (2019). **Conversion of tectonic and climatic forcings into records of sediment supply and provenance.** _Scientific Reports_, 9(1), 4115, [[doi:10.1038/s41598-019-39754-6| https://doi.org/10.1038/s41598-019-39754-6]].
+
 Zebari, M., Grützner, C., Navabpour, P., & Ustaszewski, K. (2019). **Relative timing of uplift along the Zagros Mountain Front Flexure (Kurdistan Region of Iraq): Constrained by geomorphic indices and landscape evolution modeling.** _Solid Earth_, 10(3), 663-682 [[doi:10.5194/se-10-663-2019| https://doi.org/10.5194/se-10-663-2019]].
 
 ### 2018
