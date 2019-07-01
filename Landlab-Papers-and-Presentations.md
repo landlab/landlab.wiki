@@ -22,6 +22,8 @@ Zebari, M., Grützner, C., Navabpour, P., & Ustaszewski, K. (2019). **Relative t
 
 ### 2018
 
+Barnhart, K. R., Hutton, E. W., Gasparini, N. M., & Tucker, G. E. (2018). **Lithology: A Landlab submodule for spatially variable rock properties.** _J. Open Source Software_, 3(30), 979, [[doi:10.21105/joss.00979| https://doi.org/10.21105/joss.00979]]
+
 Lai J., and Anders, A. (2018) **Modeled Postglacial Landscape Evolution at the Southern Margin of the Laurentide Ice Sheet: Hydrological Connection of Uplands Controls the Pace and Style of Fluvial Network Expansion.** _Journal of Geophysical Research_, v. 123, no. 5, p. 967-984, [[doi:10.1029/2017JF004509| https://doi.org/10.1029/2017JF004509]]
 
 Langston, A.L., and Tucker, G. E. (2018) **Developing and exploring a theory for the lateral erosion of bedrock channels for use in landscape evolution models.** _Earth Surface Dynamics_, v. 6, p. 1-27, doi:10.5194/esurf-6-1-2018. [[abstract | https://www.earth-surf-dynam.net/6/1/2018/]]  | [[paper | https://www.earth-surf-dynam.net/6/1/2018/esurf-6-1-2018.pdf]]
