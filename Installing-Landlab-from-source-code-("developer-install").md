@@ -135,7 +135,7 @@ You may also want to see the code coverage of different parts of Landlab. To do 
 Then execute
 
 ```
-> py.test landlab --doctest-modules --cov=landlab --cov-report term-missing
+> pytest landlab --doctest-modules --cov=landlab --cov-report term-missing
 ```
 
 from the main Landlab directory. 
@@ -145,9 +145,15 @@ This will run the tests and print the coverage statistics (including the missing
 As above, you can also run the coverage tools for a more specific directory. For example, to run them for your current directory you could execute
 
 ```
-> py.test . --doctest-modules --cov=. --cov-report term-missing
+> pytest . --doctest-modules --cov=. --cov-report term-missing
 ```
 
+or to run them for a specific directory (for example, the erosion_deposition submodule) stored as an environment variable you would do the following: 
+
+```
+> TEST_DIR=landlab/components/erosion_deposition/
+> pytest $TEST_DIR --doctest-modules --cov=$TEST_DIR --cov-report term-missing
+```
 # 3. Updating your Landlab install
 
 It is very important to regularly update your code to keep up with bug fixes, new features and improvements!
