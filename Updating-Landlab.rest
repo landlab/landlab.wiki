@@ -19,15 +19,18 @@ Through the command line, you should be able to update your Landlab repository f
 
 A common reason why this might not work is if you haven't set the remotes correctly. This `GitHub page <https://help.github.com/categories/managing-remotes/>`_ on managing remotes might be helpful. 
 
-If we have added a dependency, you may see an import error. A likely fix is to ensure you have all the requirements specified in the `requirements.txt` file::
+If we have added a dependency, you may see an import error. Similarly, if we have added a dependency, you may see some tests break. A likely fix is to ensure you have all the requirements specified in the `requirements-dev.txt` file::
 
-   > conda install --yes --file=requirements.txt
+   > conda install --yes --file=requirements-dev.txt
+   > pip install -e .
+
+The first of these installs any new requirements for development (in requirements-dev.txt). The second will install any additional requirements for landlab (which are indicated in the setup.py file used by pip install). 
 
 If the Cython code has changed since you last updated, you will probably see errors associated with files named `cfuncs.pyx` (or similar). These changes require that you recompile your code. This can be done by executing the following from within the top level landlab folder (which contains the `setup.py` file)::
 
-   > python setup.py develop
+   > pip install -e .
 
-If neither of these work, please make an issue. 
+If none of these options work, please make an issue. 
 
 Additional issues
 -----------------
