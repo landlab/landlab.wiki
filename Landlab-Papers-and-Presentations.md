@@ -20,7 +20,7 @@ Sharman, G. R., Sylvester, Z., & Covault, J. A. (2019). **Conversion of tectonic
 
 Zebari, M., Grützner, C., Navabpour, P., & Ustaszewski, K. (2019). **Relative timing of uplift along the Zagros Mountain Front Flexure (Kurdistan Region of Iraq): Constrained by geomorphic indices and landscape evolution modeling.** _Solid Earth_, 10(3), 663-682 [[doi:10.5194/se-10-663-2019| https://doi.org/10.5194/se-10-663-2019]].
 
-Phuong J., C. Bandaragoda, E. Istanbulluoglu, C. Beveridge, R. Strauch, L. Setiawan, and S. D. Mooney (2019). Automated retrieval, preprocessing, and visualization of gridded hydrometeorology data products for spatial-temporal exploratory analysis and intercomparison. Environmental Modeling and Software.  Vol 116. p. 119-30: https://doi.org/10.1016/j.envsoft.2019.01.007.
+Phuong J., C. Bandaragoda, E. Istanbulluoglu, C. Beveridge, R. Strauch, L. Setiawan, and S. D. Mooney (2019). **Automated retrieval, preprocessing, and visualization of gridded hydrometeorology data products for spatial-temporal exploratory analysis and intercomparison.** Environmental Modeling and Software.  Vol 116. p. 119-30: https://doi.org/10.1016/j.envsoft.2019.01.007.
 
 ### 2018
 
