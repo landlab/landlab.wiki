@@ -6,6 +6,12 @@
 [[ Tutorials| Tutorials ]] |
 [[ FAQs | FAQs ]]
 
+## 2019
+
+### UW Waterhackweek (Mar 2019): Landlab Modeling Framework and Use Cases
+Presented by S.S. Nudurupati, A. Manaster, C. Bandaragoda, and E. Istanbulluoglu 
+* [[View cyberseminar online | https://www.youtube.com/watch?v=m10UA5_gsuM&feature=youtu.be]]
+* [[ Waterhackweek 2019 Landlab materials on HydroShare | https://www.hydroshare.org/resource/0e005873929f41818dd1371da292ba07/]] 
 
 ## 2018
 
