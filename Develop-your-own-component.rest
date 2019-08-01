@@ -21,7 +21,7 @@ In addition to components, Landlab has many utilities useful in creating compone
 
 Once you have installed Landlab (`developer install <https://github.com/landlab/landlab/wiki/Installing-Landlab-from-source-code-(%22developer-install%22)>`_) and `created your own branch <https://github.com/landlab/landlab/wiki/Developing-with-github-and-git>`_, you can start writing a Python script for your component.
 
-See `this tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_ for instructions on the structure and content of your component code.
+See `this tutorial <https://nbviewer.jupyter.org/github/landlab/tutorials/blob/master/making_components/making_components.ipynb>`_ for instructions on the structure and content of your component code. See also `this example pull request <https://github.com/landlab/landlab/pull/678>`_, which shows you the common set of files (such as ``__init__.py`` and documentation files) that get added or modified when a component is added to Landlab.
 
 See `Standard Naming conventions <https://github.com/landlab/landlab/wiki/Standard-names>`_ for good practice on parameters and variables naming.
 
@@ -81,9 +81,8 @@ Unit tests must be discoverable by `pytest <https://docs.pytest.org/en/latest/>`
 Thus, a file to provide the unit tests for your component would be called ``test_my_component_name.py`` file, located in the directory ``landlab\components_my_component_name\tests\``. The inside of it might look like::
 
    # test_my_component_name.py
-   from numpy.testing import assert_array_equal, assert_array_almost_equal # import all modules you need for testing
-   from nose.tools import assert_raises
-    
+   # numpy.testing and pytest are two modules commonly used 
+   # for testing whether your code behaves as expected.
    # import what you need from landlab
 
    def test_something_about_my_component():
